@@ -1,0 +1,50 @@
+{
+  "original_count": 764137,
+  "remaining_count": 751064,
+  "steps": [
+    {
+      "step": "Missing incident IDs",
+      "before": 764137,
+      "removed": 0,
+      "remaining": 764137
+    },
+    {
+      "step": "Duplicate incident IDs",
+      "before": 764137,
+      "removed": 0,
+      "remaining": 764137
+    },
+    {
+      "step": "Missing or invalid dates",
+      "before": 764137,
+      "removed": 0,
+      "remaining": 764137
+    },
+    {
+      "step": "Dates outside 2022-2024",
+      "before": 764137,
+      "removed": 0,
+      "remaining": 764137
+    },
+    {
+      "step": "Invalid community areas",
+      "before": 764137,
+      "removed": 1097,
+      "remaining": 763040
+    },
+    {
+      "step": "Missing or invalid coordinates",
+      "before": 763040,
+      "removed": 9450,
+      "remaining": 753590
+    },
+    {
+      "step": "Outside Chicago boundaries",
+      "before": 753590,
+      "removed": 2526,
+      "remaining": 751064
+    }
+  ],
+  "community_area_mismatches": 17333,
+  "boundary_retrieved_at": "2026-12-04T02:55:01.068481+00:00"
+}
