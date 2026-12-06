@@ -1,0 +1,38 @@
+{
+  "retrieved_at": "2026-12-06T01:16:09.275447+00:00",
+  "data": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-03-12",
+      "chk_out": "2027-03-14",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "Marriott1",
+          "name": "Renaissance Hotels",
+          "rate": 184,
+          "tax": null
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 184,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 184,
+          "tax": null
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 184,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796519769010
+  }
+}

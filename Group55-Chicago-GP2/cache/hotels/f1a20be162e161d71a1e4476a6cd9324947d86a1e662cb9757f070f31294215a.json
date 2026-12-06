@@ -1,0 +1,32 @@
+{
+  "retrieved_at": "2026-12-06T01:05:02.665754+00:00",
+  "data": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-03-12",
+      "chk_out": "2027-03-14",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 381,
+          "tax": null
+        },
+        {
+          "code": "HiltonImages",
+          "name": "Hilton",
+          "rate": 381,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 377,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796519102381
+  }
+}

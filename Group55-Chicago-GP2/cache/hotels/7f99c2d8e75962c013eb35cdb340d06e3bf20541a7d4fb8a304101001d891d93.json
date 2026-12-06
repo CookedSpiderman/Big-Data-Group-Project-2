@@ -1,0 +1,1774 @@
+{
+  "retrieved_at": "2026-12-06T01:11:09.726673+00:00",
+  "data": {
+    "error": null,
+    "result": {
+      "total_count": 475,
+      "limit": 100,
+      "offset": 100,
+      "list": [
+        {
+          "name": "Home2 Suites by Hilton Chicago McCormick Place",
+          "key": "g35805-d13934112",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d13934112-Reviews-Home2_Suites_by_Hilton_Chicago_McCormick_Place-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.7,
+            "count": 509
+          },
+          "geo": {
+            "latitude": 41.85271,
+            "longitude": -87.62347
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/15/8e/33/c0/home2-suites-by-hilton.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Hilton Garden Inn Chicago Central Loop",
+          "key": "g35805-d23561951",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d23561951-Reviews-Hilton_Garden_Inn_Chicago_Central_Loop-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.7,
+            "count": 170
+          },
+          "geo": {
+            "latitude": 41.87857,
+            "longitude": -87.63513
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/55/9a/70/exterior.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "The Peninsula Chicago",
+          "key": "g35805-d225105",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d225105-Reviews-The_Peninsula_Chicago-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.7,
+            "count": 2174
+          },
+          "geo": {
+            "latitude": 41.895954,
+            "longitude": -87.6251
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/09/31/2b/88/the-peninsula-chicago.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Hyatt Regency Mccormick Place Chicago",
+          "key": "g35805-d87618",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d87618-Reviews-Hyatt_Regency_Mccormick_Place_Chicago-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.2,
+            "count": 7460
+          },
+          "geo": {
+            "latitude": 41.852142,
+            "longitude": -87.61779
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/22/db/1f/fe/hyatt-regency-mccormick.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Hyatt Centric The Loop Chicago",
+          "key": "g35805-d7146630",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d7146630-Reviews-Hyatt_Centric_The_Loop_Chicago-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.2,
+            "count": 1438
+          },
+          "geo": {
+            "latitude": 41.88092,
+            "longitude": -87.631134
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0f/b3/b9/ab/aire-rooftop-bar.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "The Blackstone, Autograph Collection",
+          "key": "g35805-d841981",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d841981-Reviews-The_Blackstone_Autograph_Collection-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.4,
+            "count": 2992
+          },
+          "geo": {
+            "latitude": 41.873924,
+            "longitude": -87.62421
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/63/c4/c6/lobby.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Hotel Chicago Downtown",
+          "key": "g35805-d90957",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d90957-Reviews-Hotel_Chicago_Downtown-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.3,
+            "count": 1968
+          },
+          "geo": {
+            "latitude": 41.888588,
+            "longitude": -87.62831
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/5f/f9/40/exterior.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Hyatt House Chicago / West Loop - Fulton Market",
+          "key": "g35805-d17394625",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d17394625-Reviews-Hyatt_House_Chicago_West_Loop_Fulton_Market-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.4,
+            "count": 1020
+          },
+          "geo": {
+            "latitude": 41.883198,
+            "longitude": -87.655426
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/3c/d8/63/west-loop-fulton-market.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Best Western Plus Hawthorne Terrace Hotel",
+          "key": "g35805-d79228",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d79228-Reviews-Best_Western_Plus_Hawthorne_Terrace_Hotel-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.4,
+            "count": 1569
+          },
+          "geo": {
+            "latitude": 41.944096,
+            "longitude": -87.645775
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/69/c7/8e/exterior.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Hampton Inn by Hilton Chicago West Loop Fulton Market Area",
+          "key": "g35805-d10632906",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d10632906-Reviews-Hampton_Inn_by_Hilton_Chicago_West_Loop_Fulton_Market_Area-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.5,
+            "count": 899
+          },
+          "geo": {
+            "latitude": 41.883854,
+            "longitude": -87.642975
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/7e/16/ba/exterior.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Hyatt Place Chicago/Midway Airport",
+          "key": "g35805-d7777923",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d7777923-Reviews-Hyatt_Place_Chicago_Midway_Airport-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.5,
+            "count": 1220
+          },
+          "geo": {
+            "latitude": 41.77266,
+            "longitude": -87.74672
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/08/54/b2/da/hyatt-place-chicago-midway.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Club Quarters Hotel Central Loop, Chicago",
+          "key": "g35805-d217510",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d217510-Reviews-Club_Quarters_Hotel_Central_Loop_Chicago-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.1,
+            "count": 3543
+          },
+          "geo": {
+            "latitude": 41.87927,
+            "longitude": -87.63119
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/0c/70/cd/adam-firman-club-quarters.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Residence Inn by Marriott Chicago Downtown/River North",
+          "key": "g35805-d674288",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d674288-Reviews-Residence_Inn_by_Marriott_Chicago_Downtown_River_North-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.5,
+            "count": 2248
+          },
+          "geo": {
+            "latitude": 41.889584,
+            "longitude": -87.62991
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/62/13/df/lobby-fireplace.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Canopy by Hilton Chicago Central Loop",
+          "key": "g35805-d23574460",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d23574460-Reviews-Canopy_by_Hilton_Chicago_Central_Loop-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.6,
+            "count": 331
+          },
+          "geo": {
+            "latitude": 41.878216,
+            "longitude": -87.63427
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/22/00/a2/9b/canopy-by-hilton-chicago.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Four Seasons Hotel Chicago",
+          "key": "g35805-d114591",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d114591-Reviews-Four_Seasons_Hotel_Chicago-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.8,
+            "count": 4901
+          },
+          "geo": {
+            "latitude": 41.89932,
+            "longitude": -87.62494
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/28/73/d9/52/four-seasons-hotel-chicago.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Homewood Suites By Hilton Chicago Downtown/Magnificent Mile",
+          "key": "g35805-d6985880",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d6985880-Reviews-Homewood_Suites_By_Hilton_Chicago_Downtown_Magnificent_Mile-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.2,
+            "count": 1390
+          },
+          "geo": {
+            "latitude": 41.895298,
+            "longitude": -87.623055
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/d7/d2/54/exterior.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Claridge House Chicago, Tapestry Collection by Hilton",
+          "key": "g35805-d90963",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d90963-Reviews-Claridge_House_Chicago_Tapestry_Collection_by_Hilton-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.3,
+            "count": 555
+          },
+          "geo": {
+            "latitude": 41.90523,
+            "longitude": -87.63029
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/16/79/ea/55/claridge-house-chicago.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Waldorf Astoria Chicago",
+          "key": "g35805-d1516481",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d1516481-Reviews-Waldorf_Astoria_Chicago-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.7,
+            "count": 3803
+          },
+          "geo": {
+            "latitude": 41.899727,
+            "longitude": -87.627495
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0e/91/64/4d/waldorf-astoria-chicago.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "The Westin Chicago River North",
+          "key": "g35805-d87659",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d87659-Reviews-The_Westin_Chicago_River_North-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.3,
+            "count": 2337
+          },
+          "geo": {
+            "latitude": 41.88794,
+            "longitude": -87.629684
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/64/9b/35/exterior-and-chicago.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Jaslin Hotel",
+          "key": "g35805-d9853570",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d9853570-Reviews-Jaslin_Hotel-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 3.8,
+            "count": 154
+          },
+          "geo": {
+            "latitude": 41.852703,
+            "longitude": -87.63437
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/80/2f/4a/lobby.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Ohio House Motel",
+          "key": "g35805-d123225",
+          "accommodation_type": "Motel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d123225-Reviews-Ohio_House_Motel-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 3.9,
+            "count": 834
+          },
+          "geo": {
+            "latitude": 41.89273,
+            "longitude": -87.6329
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/05/93/4a/9a/ohio-house-motel.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "AC Hotel Chicago Downtown",
+          "key": "g35805-d490891",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d490891-Reviews-AC_Hotel_Chicago_Downtown-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.2,
+            "count": 1012
+          },
+          "geo": {
+            "latitude": 41.8937,
+            "longitude": -87.625435
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/5c/0a/26/indoor-pool.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Hilton Garden Inn Chicago Downtown/magnificent Mile",
+          "key": "g35805-d111487",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d111487-Reviews-Hilton_Garden_Inn_Chicago_Downtown_magnificent_Mile-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.2,
+            "count": 3177
+          },
+          "geo": {
+            "latitude": 41.89194,
+            "longitude": -87.62758
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/69/ec/f7/reception.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Residence Inn by Marriott Chicago Downtown Magnificent Mile",
+          "key": "g35805-d27752642",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d27752642-Reviews-Residence_Inn_by_Marriott_Chicago_Downtown_Magnificent_Mile-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.4,
+            "count": 74
+          },
+          "geo": {
+            "latitude": 41.893967,
+            "longitude": -87.62524
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/62/13/18/king-suite-with-view.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "JW Marriott Chicago",
+          "key": "g35805-d1742256",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d1742256-Reviews-JW_Marriott_Chicago-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.4,
+            "count": 1938
+          },
+          "geo": {
+            "latitude": 41.87935,
+            "longitude": -87.632835
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/e1/40/78/suite-featuring-separate.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "The Westin Michigan Avenue Chicago",
+          "key": "g35805-d87657",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d87657-Reviews-The_Westin_Michigan_Avenue_Chicago-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.1,
+            "count": 3192
+          },
+          "geo": {
+            "latitude": 41.89948,
+            "longitude": -87.62413
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/64/c1/f4/exterior.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Fairfield by Marriott Inn & Suites Chicago Downtown/River North",
+          "key": "g35805-d3572706",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d3572706-Reviews-Fairfield_by_Marriott_Inn_Suites_Chicago_Downtown_River_North-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.6,
+            "count": 1463
+          },
+          "geo": {
+            "latitude": 41.89088,
+            "longitude": -87.63016
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/5e/ba/db/two-queen-guest-room.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Holiday Inn Chicago Dwtn - The Mart By IHG",
+          "key": "g35805-d87608",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d87608-Reviews-Holiday_Inn_Chicago_Dwtn_The_Mart_By_IHG-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.1,
+            "count": 81
+          },
+          "geo": {
+            "latitude": 41.888813,
+            "longitude": -87.63731
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/25/69/66/1a/holiday-inn-chicago-downtown.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Renaissance Chicago Downtown Hotel",
+          "key": "g35805-d87637",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d87637-Reviews-Renaissance_Chicago_Downtown_Hotel-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.3,
+            "count": 2218
+          },
+          "geo": {
+            "latitude": 41.886314,
+            "longitude": -87.62858
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/61/c5/fb/exterior.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "The Robey",
+          "key": "g35805-d10843929",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d10843929-Reviews-The_Robey-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.4,
+            "count": 1670
+          },
+          "geo": {
+            "latitude": 41.910633,
+            "longitude": -87.678185
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/27/52/e3/06/view-from-the-up-room.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Hotel Versey Chicago Lincoln Park",
+          "key": "g35805-d87571",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d87571-Reviews-Hotel_Versey_Chicago_Lincoln_Park-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.2,
+            "count": 3513
+          },
+          "geo": {
+            "latitude": 41.932915,
+            "longitude": -87.64559
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/10/e1/64/0c/guest-room-double.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Holiday Inn Chicago O'hare Area By IHG",
+          "key": "g35805-d142296",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d142296-Reviews-Holiday_Inn_Chicago_O_hare_Area_By_IHG-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 3.5,
+            "count": 812
+          },
+          "geo": {
+            "latitude": 41.98182,
+            "longitude": -87.83565
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/fb/4c/4f/hotel-exterior.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Residence Inn by Marriott Chicago Downtown/Loop",
+          "key": "g35805-d8147331",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d8147331-Reviews-Residence_Inn_by_Marriott_Chicago_Downtown_Loop-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.5,
+            "count": 716
+          },
+          "geo": {
+            "latitude": 41.881714,
+            "longitude": -87.63196
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/62/13/74/entrance.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Stay @ 424",
+          "key": "g35805-d26689128",
+          "accommodation_type": "Limited Service Property",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d26689128-Reviews-Stay_424-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.3,
+            "count": 36
+          },
+          "geo": {
+            "latitude": 41.90754,
+            "longitude": -87.66718
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/81/8c/57/caption.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Hotel Zachary, Chicago, a Tribute Portfolio Hotel",
+          "key": "g35805-d13827183",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d13827183-Reviews-Hotel_Zachary_Chicago_a_Tribute_Portfolio_Hotel-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.8,
+            "count": 587
+          },
+          "geo": {
+            "latitude": 41.947643,
+            "longitude": -87.65727
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/60/1a/b9/ballpark-king-guest-room.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Level Chicago - River North",
+          "key": "g35805-d23251977",
+          "accommodation_type": "Condominium",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d23251977-Reviews-Level_Chicago_River_North-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.1,
+            "count": 123
+          },
+          "geo": {
+            "latitude": 41.89629,
+            "longitude": -87.6401
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/23/f8/4e/82/level-chicago-river-north.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "voco Chicago Downtown - Riverwalk by IHG",
+          "key": "g35805-d24078803",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d24078803-Reviews-Voco_Chicago_Downtown_Riverwalk_by_IHG-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 3.9,
+            "count": 85
+          },
+          "geo": {
+            "latitude": 41.88806,
+            "longitude": -87.63827
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/28/67/51/d8/relax-and-unwind-in-our.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Super 8 by Wyndham Chicago IL",
+          "key": "g35805-d268665",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d268665-Reviews-Super_8_by_Wyndham_Chicago_IL-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 3.5,
+            "count": 491
+          },
+          "geo": {
+            "latitude": 42.01429,
+            "longitude": -87.664536
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/14/06/4c/a4/updated-room.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Best Western River North Hotel",
+          "key": "g35805-d114604",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d114604-Reviews-Best_Western_River_North_Hotel-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.1,
+            "count": 3332
+          },
+          "geo": {
+            "latitude": 41.89213,
+            "longitude": -87.63187
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0b/3e/6b/50/best-western-river-north.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "FOUND Hotels, Chicago, Series by Marriott",
+          "key": "g35805-d13145147",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d13145147-Reviews-FOUND_Hotels_Chicago_Series_by_Marriott-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.1,
+            "count": 42
+          },
+          "geo": {
+            "latitude": 41.89287,
+            "longitude": -87.63377
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/bb/d9/9f/caption.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "SpringHill Suites by Marriott Chicago Downtown/River North",
+          "key": "g35805-d1045286",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d1045286-Reviews-SpringHill_Suites_by_Marriott_Chicago_Downtown_River_North-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.4,
+            "count": 1909
+          },
+          "geo": {
+            "latitude": 41.889656,
+            "longitude": -87.629906
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/63/68/3e/reception-desk.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Aloft by Marriott Chicago Downtown River North",
+          "key": "g35805-d3529874",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d3529874-Reviews-Aloft_by_Marriott_Chicago_Downtown_River_North-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.3,
+            "count": 932
+          },
+          "geo": {
+            "latitude": 41.89137,
+            "longitude": -87.63081
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/5c/6a/9c/queen-guest-room.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "The RIVVY, Chicago Downtown, a Tribute Portfolio Hotel",
+          "key": "g35805-d17240522",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d17240522-Reviews-The_RIVVY_Chicago_Downtown_a_Tribute_Portfolio_Hotel-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.5,
+            "count": 561
+          },
+          "geo": {
+            "latitude": 41.89313,
+            "longitude": -87.6257
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/fa/a8/55/caption.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "The LaSalle Chicago, Autograph Collection",
+          "key": "g35805-d23610055",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d23610055-Reviews-The_LaSalle_Chicago_Autograph_Collection-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.4,
+            "count": 100
+          },
+          "geo": {
+            "latitude": 41.87916,
+            "longitude": -87.6325
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/63/f1/07/corner-suite-living-room.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Wrigley Hostel",
+          "key": "g35805-d4074562",
+          "accommodation_type": "Hostel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d4074562-Reviews-Wrigley_Hostel-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.1,
+            "count": 267
+          },
+          "geo": {
+            "latitude": 41.9459,
+            "longitude": -87.654465
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/67/61/6f/wrigley-hostel.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Level Chicago - Old Town",
+          "key": "g35805-d21199973",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d21199973-Reviews-Level_Chicago_Old_Town-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.1,
+            "count": 89
+          },
+          "geo": {
+            "latitude": 41.903324,
+            "longitude": -87.63467
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/1f/ff/25/caption.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "The Talbott, Autograph Collection",
+          "key": "g35805-d87654",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d87654-Reviews-The_Talbott_Autograph_Collection-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.1,
+            "count": 39
+          },
+          "geo": {
+            "latitude": 41.89963,
+            "longitude": -87.62746
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2c/b8/bd/d2/caption.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Chicago Parthenon Hostel",
+          "key": "g35805-d33992914",
+          "accommodation_type": "Hostel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d33992914-Reviews-Chicago_Parthenon_Hostel-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 5,
+            "count": 1
+          },
+          "geo": {
+            "latitude": 41.87752,
+            "longitude": -87.64747
+          },
+          "image": "",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Heart O' Chicago Hotel",
+          "key": "g35805-d123234",
+          "accommodation_type": "Motel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d123234-Reviews-Heart_O_Chicago_Hotel-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 3.6,
+            "count": 183
+          },
+          "geo": {
+            "latitude": 41.990353,
+            "longitude": -87.67209
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/10/a1/3f/e5/het-motel-op-een-oude.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "The Sono Chicago",
+          "key": "g35805-d8956638",
+          "accommodation_type": "Guest house",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d8956638-Reviews-The_Sono_Chicago-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.9,
+            "count": 289
+          },
+          "geo": {
+            "latitude": 41.90842,
+            "longitude": -87.641136
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0a/38/55/1b/living-room.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Home2 Suites by Hilton Chicago River North",
+          "key": "g35805-d15692902",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d15692902-Reviews-Home2_Suites_by_Hilton_Chicago_River_North-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 3.8,
+            "count": 374
+          },
+          "geo": {
+            "latitude": 41.895065,
+            "longitude": -87.631584
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/16/a0/97/48/exterior.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Hilton Grand Vacations Club Chicago Magnificent Mile",
+          "key": "g35805-d17544642",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d17544642-Reviews-Hilton_Grand_Vacations_Club_Chicago_Magnificent_Mile-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4,
+            "count": 113
+          },
+          "geo": {
+            "latitude": 41.892956,
+            "longitude": -87.61784
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/17/e8/93/16/suite-living-room.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Chicago Avenue Inn",
+          "key": "g35805-d28626172",
+          "accommodation_type": "Guest house",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d28626172-Reviews-Chicago_Avenue_Inn-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 3.8,
+            "count": 6
+          },
+          "geo": {
+            "latitude": 41.89533,
+            "longitude": -87.709305
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/6c/8e/a7/caption.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Homewood Suites By Hilton Chicago West Loop Fulton Market Area",
+          "key": "g35805-d10822906",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d10822906-Reviews-Homewood_Suites_By_Hilton_Chicago_West_Loop_Fulton_Market_Area-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.4,
+            "count": 146
+          },
+          "geo": {
+            "latitude": 41.8838,
+            "longitude": -87.64296
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/16/e2/ba/29/the-hampton-inn-chicago.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Courtyard by Marriott Chicago at Medical District/UIC",
+          "key": "g35805-d87614",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d87614-Reviews-Courtyard_by_Marriott_Chicago_at_Medical_District_UIC-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 3.9,
+            "count": 383
+          },
+          "geo": {
+            "latitude": 41.873398,
+            "longitude": -87.666504
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/59/0b/15/caption.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Level Chicago - Fulton Market",
+          "key": "g35805-d25284647",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d25284647-Reviews-Level_Chicago_Fulton_Market-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 3.8,
+            "count": 45
+          },
+          "geo": {
+            "latitude": 41.888294,
+            "longitude": -87.64628
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/1f/98/89/fulton-market-district.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Grand House 424 Capsule Hostel",
+          "key": "g35805-d33636436",
+          "accommodation_type": "Hostel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d33636436-Reviews-Grand_House_424_Capsule_Hostel-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.1,
+            "count": 7
+          },
+          "geo": {
+            "latitude": 41.891335,
+            "longitude": -87.6491
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/38/3c/04/caption.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "MOTEL EDGEBROOK CHICAGO NORTH SHORE  BY OYO",
+          "key": "g35805-d20767859",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d20767859-Reviews-MOTEL_EDGEBROOK_CHICAGO_NORTH_SHORE_BY_OYO-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 3,
+            "count": 2
+          },
+          "geo": {
+            "latitude": 42.01174,
+            "longitude": -87.78723
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/8b/a7/4e/facade.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "The Hotel at Midtown",
+          "key": "g35805-d12977182",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d12977182-Reviews-The_Hotel_at_Midtown-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 3.8,
+            "count": 73
+          },
+          "geo": {
+            "latitude": 41.925564,
+            "longitude": -87.67932
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/23/2b/06/40/the-hotel-at-midtown.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "The Villa Toscana",
+          "key": "g35805-d208744",
+          "accommodation_type": "Bed and Breakfast",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d208744-Reviews-The_Villa_Toscana-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 3.8,
+            "count": 128
+          },
+          "geo": {
+            "latitude": 41.94506,
+            "longitude": -87.64904
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2c/f2/8a/32/caption.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Ray's Bucktown Bed and Breakfast",
+          "key": "g35805-d551279",
+          "accommodation_type": "Bed and Breakfast",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d551279-Reviews-Ray_s_Bucktown_Bed_and_Breakfast-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.9,
+            "count": 536
+          },
+          "geo": {
+            "latitude": 41.92133,
+            "longitude": -87.68279
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/25/3c/8a/9e/caption.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "House 5863 Bed & Breakfast",
+          "key": "g35805-d665594",
+          "accommodation_type": "Bed and Breakfast",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d665594-Reviews-House_5863_Bed_Breakfast-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 3.4,
+            "count": 75
+          },
+          "geo": {
+            "latitude": 41.98848,
+            "longitude": -87.66472
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/f7/14/c2/front-of-building.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Chicago Lakeshore Hotel",
+          "key": "g35805-d90922",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d90922-Reviews-Chicago_Lakeshore_Hotel-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 2.8,
+            "count": 178
+          },
+          "geo": {
+            "latitude": 41.805943,
+            "longitude": -87.58564
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/09/81/ff/2d/chicago-lake-shore-hotel.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Chinatown Hotel",
+          "key": "g35805-d488493",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d488493-Reviews-Chinatown_Hotel-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 2.7,
+            "count": 230
+          },
+          "geo": {
+            "latitude": 41.852238,
+            "longitude": -87.63256
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/42/67/56/photo0jpg.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Rodeway Inn",
+          "key": "g35805-d6668939",
+          "accommodation_type": "Motel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d6668939-Reviews-Rodeway_Inn-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 2.8,
+            "count": 66
+          },
+          "geo": {
+            "latitude": 41.989193,
+            "longitude": -87.70598
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0e/0f/14/1e/two-double-room--v15116963.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "The Chicago Hotel Collection Wrigleyville",
+          "key": "g35805-d15023315",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d15023315-Reviews-The_Chicago_Hotel_Collection_Wrigleyville-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 2.7,
+            "count": 145
+          },
+          "geo": {
+            "latitude": 41.94546,
+            "longitude": -87.65492
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/15/85/18/f9/double-queen.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Best Motel By OYO Chicago I-90",
+          "key": "g35805-d31306972",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d31306972-Reviews-Best_Motel_By_OYO_Chicago_I_90-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 1,
+            "count": 1
+          },
+          "geo": {
+            "latitude": 41.775368,
+            "longitude": -87.61536
+          },
+          "image": "",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "The St. Regis Chicago",
+          "key": "g35805-d25315341",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d25315341-Reviews-The_St_Regis_Chicago-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.2,
+            "count": 120
+          },
+          "geo": {
+            "latitude": 41.887287,
+            "longitude": -87.61763
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/64/64/8b/presidential-suite.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "CitizenM Chicago Downtown",
+          "key": "g35805-d24969623",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d24969623-Reviews-CitizenM_Chicago_Downtown-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.3,
+            "count": 546
+          },
+          "geo": {
+            "latitude": 41.886963,
+            "longitude": -87.62505
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/5c/f3/c0/lobby.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Loews Chicago Hotel",
+          "key": "g35805-d7181129",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d7181129-Reviews-Loews_Chicago_Hotel-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.7,
+            "count": 3672
+          },
+          "geo": {
+            "latitude": 41.890205,
+            "longitude": -87.61912
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/60/bf/4b/loews-chicago-hotel-exterior.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Club Quarters Hotel Wacker at Michigan, Chicago",
+          "key": "g35805-d1477545",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d1477545-Reviews-Club_Quarters_Hotel_Wacker_at_Michigan_Chicago-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.2,
+            "count": 3114
+          },
+          "geo": {
+            "latitude": 41.88769,
+            "longitude": -87.62557
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2c/e5/86/08/caption.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Aloft by Marriott Chicago Mag Mile",
+          "key": "g35805-d14920104",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d14920104-Reviews-Aloft_by_Marriott_Chicago_Mag_Mile-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 3.7,
+            "count": 338
+          },
+          "geo": {
+            "latitude": 41.89333,
+            "longitude": -87.62094
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/5c/6a/cc/exterior.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Chicago Athletic Association, The Unbound Collection by Hyatt",
+          "key": "g35805-d1164776",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d1164776-Reviews-Chicago_Athletic_Association_The_Unbound_Collection_by_Hyatt-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.4,
+            "count": 3693
+          },
+          "geo": {
+            "latitude": 41.881767,
+            "longitude": -87.62473
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/61/db/c6/exterior.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Homewood Suites by Hilton Chicago-Downtown",
+          "key": "g35805-d90959",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d90959-Reviews-Homewood_Suites_by_Hilton_Chicago_Downtown-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.4,
+            "count": 3617
+          },
+          "geo": {
+            "latitude": 41.891846,
+            "longitude": -87.62641
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0b/33/d5/78/front-desk.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Hyatt Place Chicago / Wicker Park",
+          "key": "g35805-d19771170",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d19771170-Reviews-Hyatt_Place_Chicago_Wicker_Park-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.5,
+            "count": 492
+          },
+          "geo": {
+            "latitude": 41.91035,
+            "longitude": -87.66728
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1c/10/b0/da/wicker-park.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Hotel Felix",
+          "key": "g35805-d1149495",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d1149495-Reviews-Hotel_Felix-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 3.7,
+            "count": 2285
+          },
+          "geo": {
+            "latitude": 41.89463,
+            "longitude": -87.631584
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/06/c7/af/9c/standard-double-room--v3623633.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Hyatt Place Chicago / River North",
+          "key": "g35805-d3572384",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d3572384-Reviews-Hyatt_Place_Chicago_River_North-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.4,
+            "count": 2997
+          },
+          "geo": {
+            "latitude": 41.890987,
+            "longitude": -87.63069
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0d/42/69/e4/exterior.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Kimpton Gray Hotel by IHG",
+          "key": "g35805-d9807749",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d9807749-Reviews-Kimpton_Gray_Hotel_by_IHG-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.6,
+            "count": 951
+          },
+          "geo": {
+            "latitude": 41.880573,
+            "longitude": -87.631874
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/de/83/4a/front-desk.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Doubletree By Hilton Chicago Midway Airport",
+          "key": "g35805-d1140049",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d1140049-Reviews-Doubletree_By_Hilton_Chicago_Midway_Airport-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.5,
+            "count": 371
+          },
+          "geo": {
+            "latitude": 41.772263,
+            "longitude": -87.74543
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/13/82/56/exterior.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Hyatt Centric Chicago Magnificent Mile",
+          "key": "g35805-d90952",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d90952-Reviews-Hyatt_Centric_Chicago_Magnificent_Mile-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.5,
+            "count": 4055
+          },
+          "geo": {
+            "latitude": 41.89385,
+            "longitude": -87.622375
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/04/3d/66/08/hyatt-chicago-magnificent.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "The Buckingham Hotel",
+          "key": "g35805-d15010512",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d15010512-Reviews-The_Buckingham_Hotel-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.5,
+            "count": 65
+          },
+          "geo": {
+            "latitude": 41.87631,
+            "longitude": -87.63294
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/31/55/f2/29/experience-the-charm.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Hyatt House Chicago Medical/University District",
+          "key": "g35805-d20332633",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d20332633-Reviews-Hyatt_House_Chicago_Medical_University_District-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.5,
+            "count": 352
+          },
+          "geo": {
+            "latitude": 41.873795,
+            "longitude": -87.67295
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/d4/19/a2/university-district.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Pendry Chicago",
+          "key": "g35805-d23228472",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d23228472-Reviews-Pendry_Chicago-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.6,
+            "count": 1413
+          },
+          "geo": {
+            "latitude": 41.8867,
+            "longitude": -87.624794
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1d/29/3c/18/pendry-chicago.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "The Hoxton Chicago",
+          "key": "g35805-d16735403",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d16735403-Reviews-The_Hoxton_Chicago-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.1,
+            "count": 1110
+          },
+          "geo": {
+            "latitude": 41.885902,
+            "longitude": -87.64905
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/16/ab/9a/5e/the-hoxton.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "LIVN Millennium Park Downtown Chicago",
+          "key": "g35805-d34241217",
+          "accommodation_type": "Small Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d34241217-Reviews-LIVN_Millennium_Park_Downtown_Chicago-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.6,
+            "count": 9
+          },
+          "geo": {
+            "latitude": 41.881653,
+            "longitude": -87.6256
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/32/95/e9/9d/comfortable-living-area.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Chicago Marriott Midway",
+          "key": "g35805-d90762",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d90762-Reviews-Chicago_Marriott_Midway-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.2,
+            "count": 511
+          },
+          "geo": {
+            "latitude": 41.774315,
+            "longitude": -87.74215
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/5c/e6/ad/warm-welcomes-await-in.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Park Hyatt Chicago",
+          "key": "g35805-d87632",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d87632-Reviews-Park_Hyatt_Chicago-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.7,
+            "count": 2710
+          },
+          "geo": {
+            "latitude": 41.896885,
+            "longitude": -87.62512
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/25/0f/18/4d/hotel-entrance.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Sonesta ES Suites Chicago Downtown Magnificent Mile - Medical",
+          "key": "g35805-d90955",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d90955-Reviews-Sonesta_ES_Suites_Chicago_Downtown_Magnificent_Mile_Medical-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.1,
+            "count": 958
+          },
+          "geo": {
+            "latitude": 41.899952,
+            "longitude": -87.62146
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/00/11/73/a6/delaware-pantry-a-grocery.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Moxy Chicago Downtown",
+          "key": "g35805-d13967757",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d13967757-Reviews-Moxy_Chicago_Downtown-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.3,
+            "count": 224
+          },
+          "geo": {
+            "latitude": 41.891853,
+            "longitude": -87.63311
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/35/61/36/fa/queen-guest-room.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Kasa Magnificent Mile Chicago",
+          "key": "g35805-d21268572",
+          "accommodation_type": "Limited Service Property",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d21268572-Reviews-Kasa_Magnificent_Mile_Chicago-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.9,
+            "count": 225
+          },
+          "geo": {
+            "latitude": 41.895245,
+            "longitude": -87.629036
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/27/8f/43/0d/kasa-chicago-river-north.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "The Guesthouse Hotel",
+          "key": "g35805-d3644317",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d3644317-Reviews-The_Guesthouse_Hotel-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.9,
+            "count": 557
+          },
+          "geo": {
+            "latitude": 41.970963,
+            "longitude": -87.66788
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/8d/fe/71/the-guesthouse-hotel.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Kasa Lake Shore Chicago",
+          "key": "g35805-d34451964",
+          "accommodation_type": "Condominium",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d34451964-Reviews-Kasa_Lake_Shore_Chicago-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.7,
+            "count": 9
+          },
+          "geo": {
+            "latitude": 41.89366,
+            "longitude": -87.61641
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/33/fe/ea/5e/caption.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Wicker Park Inn",
+          "key": "g35805-d75780",
+          "accommodation_type": "Bed and Breakfast",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d75780-Reviews-Wicker_Park_Inn-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.5,
+            "count": 399
+          },
+          "geo": {
+            "latitude": 41.906654,
+            "longitude": -87.672455
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/24/45/21/06/wicker-park-inn.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Stay One Chicago",
+          "key": "g35805-d33325149",
+          "accommodation_type": "Small Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d33325149-Reviews-Stay_One_Chicago-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 5,
+            "count": 1
+          },
+          "geo": {
+            "latitude": 41.89651,
+            "longitude": -87.628494
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/32/27/3d/8e/stay-one-chicago.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Inn of Chicago Magnificent Mile",
+          "key": "g35805-d87566",
+          "accommodation_type": "Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d87566-Reviews-Inn_of_Chicago_Magnificent_Mile-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 3.2,
+            "count": 2370
+          },
+          "geo": {
+            "latitude": 41.892784,
+            "longitude": -87.62296
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/02/5c/0f/9a/sky-deck.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "The Publishing House Bed and Breakfast",
+          "key": "g35805-d11637350",
+          "accommodation_type": "Bed and Breakfast",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d11637350-Reviews-The_Publishing_House_Bed_and_Breakfast-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 4.9,
+            "count": 280
+          },
+          "geo": {
+            "latitude": 41.883373,
+            "longitude": -87.65572
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/12/46/ad/70/sit-by-the-open-fire.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Motel 6 Chicago, IL - Halsted",
+          "key": "g35805-d33498598",
+          "accommodation_type": "Motel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d33498598-Reviews-Motel_6_Chicago_IL_Halsted-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 1,
+            "count": 2
+          },
+          "geo": {
+            "latitude": 41.71158,
+            "longitude": -87.64328
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/ca/89/79/caption.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Skylark Motel",
+          "key": "g35805-d123216",
+          "accommodation_type": "Motel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d123216-Reviews-Skylark_Motel-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 1.4,
+            "count": 15
+          },
+          "geo": {
+            "latitude": 41.798073,
+            "longitude": -87.74399
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/93/56/4b/skylark-motel.jpg",
+          "mentions": [],
+          "merchandising_labels": [
+            "Breakfast included"
+          ]
+        },
+        {
+          "name": "Saratoga Motel By Capital O Near Midway Airport Chicago IL",
+          "key": "g35805-d8777688",
+          "accommodation_type": "Specialty Hotel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d8777688-Reviews-Saratoga_Motel_By_Capital_O_Near_Midway_Airport_Chicago_IL-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 2.3,
+            "count": 3
+          },
+          "geo": {
+            "latitude": 41.752415,
+            "longitude": -87.74112
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/14/be/dc/5d/saratoga-motel.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        },
+        {
+          "name": "Rodeway Inn Chicago-Evanston",
+          "key": "g35805-d123222",
+          "accommodation_type": "Motel",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d123222-Reviews-Rodeway_Inn_Chicago_Evanston-Chicago_Illinois.html",
+          "review_summary": {
+            "rating": 2.6,
+            "count": 26
+          },
+          "geo": {
+            "latitude": 41.992268,
+            "longitude": -87.71118
+          },
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/c4/86/bb/hotel-exterior.jpg",
+          "mentions": [],
+          "merchandising_labels": []
+        }
+      ]
+    },
+    "timestamp": 1796519470792
+  }
+}

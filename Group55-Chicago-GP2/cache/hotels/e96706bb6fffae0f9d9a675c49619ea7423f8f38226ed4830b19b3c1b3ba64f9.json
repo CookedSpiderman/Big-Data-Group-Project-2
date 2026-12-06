@@ -1,0 +1,38 @@
+{
+  "retrieved_at": "2026-12-06T01:05:45.125403+00:00",
+  "data": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-03-12",
+      "chk_out": "2027-03-14",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 288,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 288,
+          "tax": null
+        },
+        {
+          "code": "Vio",
+          "name": "Vio.com",
+          "rate": 225,
+          "tax": null
+        },
+        {
+          "code": "DerbySoft",
+          "name": "Official Site",
+          "rate": 240,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796519144795
+  }
+}

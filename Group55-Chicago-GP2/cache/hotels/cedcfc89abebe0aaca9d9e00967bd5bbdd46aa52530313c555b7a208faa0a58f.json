@@ -1,0 +1,20 @@
+{
+  "retrieved_at": "2026-12-06T01:13:00.491398+00:00",
+  "data": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-03-12",
+      "chk_out": "2027-03-14",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 142,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796519580199
+  }
+}

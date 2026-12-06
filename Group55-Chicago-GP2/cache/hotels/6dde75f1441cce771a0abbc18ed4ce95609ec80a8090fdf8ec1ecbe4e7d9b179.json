@@ -1,0 +1,13 @@
+{
+  "retrieved_at": "2026-12-06T01:06:21.323747+00:00",
+  "data": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-03-12",
+      "chk_out": "2027-03-14",
+      "currency": "USD",
+      "rates": []
+    },
+    "timestamp": 1796519176689
+  }
+}

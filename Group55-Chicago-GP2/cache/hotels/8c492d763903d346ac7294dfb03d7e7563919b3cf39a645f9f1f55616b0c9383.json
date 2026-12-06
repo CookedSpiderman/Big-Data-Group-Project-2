@@ -1,0 +1,32 @@
+{
+  "retrieved_at": "2026-12-06T01:16:22.816658+00:00",
+  "data": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-03-12",
+      "chk_out": "2027-03-14",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "Siteminder",
+          "name": "Official Site",
+          "rate": 227,
+          "tax": null
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 220,
+          "tax": null
+        },
+        {
+          "code": "Vio",
+          "name": "Vio.com",
+          "rate": 205,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796519782433
+  }
+}

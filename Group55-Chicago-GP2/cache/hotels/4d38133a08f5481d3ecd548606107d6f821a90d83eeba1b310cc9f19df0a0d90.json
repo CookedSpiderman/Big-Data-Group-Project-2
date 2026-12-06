@@ -1,0 +1,38 @@
+{
+  "retrieved_at": "2026-12-06T01:07:37.937976+00:00",
+  "data": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-03-12",
+      "chk_out": "2027-03-14",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 243,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 243,
+          "tax": null
+        },
+        {
+          "code": "Vio",
+          "name": "Vio.com",
+          "rate": 243,
+          "tax": null
+        },
+        {
+          "code": "HiltonImages",
+          "name": "Hilton Garden Inn",
+          "rate": 243,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796519257659
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "retrieved_at": "2026-12-06T01:04:58.199250+00:00",
+  "data": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-03-12",
+      "chk_out": "2027-03-14",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 323,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 299,
+          "tax": null
+        },
+        {
+          "code": "Vio",
+          "name": "Vio.com",
+          "rate": 328,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796519097896
+  }
+}
