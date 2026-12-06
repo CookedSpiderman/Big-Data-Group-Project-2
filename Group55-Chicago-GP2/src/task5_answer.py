@@ -265,19 +265,33 @@ def run_tasks(details):
 # LLM call #2: write the answer from the results
 # ---------------------------------------------------------------------------
 
-ANSWER_INSTRUCTIONS = """You are SafeStay, a trip-planning assistant for Chicago.
-Answer the traveler's request using ONLY the results provided. Start with the direct answer to
-what was asked:
-- cheapest hotel or hotel search: the hotel's name, neighbourhood, booking site, nightly price and total for the stay;
-- best neighbourhood: the rank 1 neighbourhood and why it ranks well (attractions, hotels within budget, median price);
-- places to visit: the top-ranked places;
-- reported incidents by area: the areas in the list that was asked about;
-- best month: the top-ranked months.
-Then mention other useful results briefly. Never start by saying what the data does not contain.
-If a result says "none found" or a count is 0, say so plainly and suggest changing the budget or
-dates. Hotels in a list are only "nearby" if the results give a distance. At most 150 words.
-Do not claim to make bookings; the traveler books on the booking site. Do not list sources;
-the app shows them."""
+ANSWER_BASE = """You are SafeStay, a trip-planning assistant for Chicago.
+Answer the traveler's request using ONLY the results provided.
+Answer only what the traveler asked. Do not add sections or headings for topics they did not ask about.
+{guidance}
+Never start by saying what the data does not contain. If a result says "none found" or a count
+is 0, say so plainly and suggest changing the budget or dates. Hotels are only "nearby" if the
+results give a distance. At most 150 words. Do not claim to make bookings; the traveler books on
+the booking site. Do not list sources; the app shows them."""
+
+# Only the guidance for the kinds of question in this request is sent
+INTENT_GUIDANCE = {
+    "hotels": "Start with the cheapest hotel: its name, neighbourhood, booking site, nightly price "
+              "and total for the stay. If asked to compare booking sites, compare the site prices given.",
+    "nearby": "List the cheapest hotels within 2 km of the place named, with price and distance.",
+    "places": "If the traveler asked which neighbourhood is best, start with the rank 1 neighbourhood "
+              "and why it ranks well (attractions, hotels within budget, median price). Otherwise "
+              "start with the top-ranked places to visit.",
+    "outlook": "Name the areas in the list the traveler asked about (most reported incidents, "
+               "largest seasonal increase, or fewest), with their averages.",
+    "best_month": "Name the top three recommended months with their average temperature and "
+                  "average monthly reported incidents.",
+}
+
+
+def answer_instructions(intents):
+    lines = [f"- {INTENT_GUIDANCE[i]}" for i in intents if i in INTENT_GUIDANCE]
+    return ANSWER_BASE.format(guidance="\n".join(lines))
 
 
 def answer_data_text(message, details, blocks, notes):
@@ -336,7 +350,8 @@ def handle_message(message, pending=None):
         return _finish(response, start), {}
 
     data_text = answer_data_text(message, details, blocks, notes)
-    summary, check = grounded_summary(ANSWER_INSTRUCTIONS, data_text)
+    summary, check = grounded_summary(answer_instructions(details.get("intents") or []),
+                                      data_text)
     response["check"] = check
     response["data_text"] = data_text
     if summary:
