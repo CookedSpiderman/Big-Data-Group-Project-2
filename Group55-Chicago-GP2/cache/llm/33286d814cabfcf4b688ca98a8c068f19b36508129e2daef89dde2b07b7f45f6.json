@@ -1,0 +1,40 @@
+{
+  "retrieved_at": "2026-12-06T02:15:23.518198+00:00",
+  "data": {
+    "id": "chatcmpl-2137bbae-68e5-44c4-aea6-a1b3c5eb842d",
+    "object": "chat.completion",
+    "created": 1796523325,
+    "model": "openai/gpt-oss-120b",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "The neighbourhoods with the biggest seasonal rise in December were:\n\n- North Center \u2013 averaged\u202f127\u202freported incidents.  \n- Archer Heights \u2013 averaged\u202f94\u202freported incidents.  \n- Irving\u202fPark \u2013 averaged\u202f243\u202freported incidents.  \n- Albany\u202fPark \u2013 averaged\u202f214\u202freported incidents.  \n- Kenwood \u2013 averaged\u202f176\u202freported incidents.  \n\nOther useful snapshots: Austin led overall with\u202f967\u202faverage incidents, while Edison\u202fPark had the fewest at\u202f20. If you need more detail on any area, let me know!",
+          "reasoning": "The user asks: \"Which neighbourhoods saw incidents rise the most in December?\" They want neighborhoods with biggest rise. The data includes \"Largest seasonal increase\" list. So answer those neighborhoods: North Center, Archer Heights, Irving Park, Albany Park, Kenwood. Provide the avg_incidents maybe. Must lead with direct answer. Provide brief mention of other useful results (maybe most reported incidents). Must be <=150 words. No tables. Use plain language. No extra facts. Use numbers as given. Provide avg_incidents? The request is about rise, so list neighborhoods with largest seasonal increase and their avg_incidents. Provide that the neighbourhood averaged X reported incidents. Also mention other categories briefly. Let's craft."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "queue_time": 0.173228708,
+      "prompt_tokens": 957,
+      "prompt_time": 0.044775299,
+      "completion_tokens": 266,
+      "completion_time": 0.55447391,
+      "total_tokens": 1223,
+      "total_time": 0.599249209,
+      "completion_tokens_details": {
+        "reasoning_tokens": 144
+      }
+    },
+    "usage_breakdown": null,
+    "system_fingerprint": "fp_c15aa9c1b7",
+    "x_groq": {
+      "id": "req_01m94j4xrke35vxsh43nryw9wx",
+      "seed": 268816901
+    },
+    "service_tier": "on_demand"
+  }
+}

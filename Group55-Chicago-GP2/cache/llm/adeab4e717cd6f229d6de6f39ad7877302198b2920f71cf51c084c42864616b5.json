@@ -1,0 +1,40 @@
+{
+  "retrieved_at": "2026-12-06T02:10:43.497995+00:00",
+  "data": {
+    "id": "chatcmpl-6f4aff0b-34c6-43c5-8566-e1bc321c02a6",
+    "object": "chat.completion",
+    "created": 1796523045,
+    "model": "openai/gpt-oss-120b",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"intents\":[\"hotels\"],\"city\":\"Chicago\",\"check_in\":\"2027-03-12\",\"nights\":2,\"guests\":2,\"max_price_per_night\":150,\"month\":3,\"near\":null,\"preferences\":[\"cheapest\"],\"out_of_scope_reason\":null}",
+          "reasoning": "We need to extract details.\n\nTraveler wants cheapest hotel in Chicago for two nights from 12 March, two adults, under $150 a night.\n\nDate: today is 2026-12-05. \"12 March\" without year: next future occurrence. Since today is Dec 5 2026, the next March 12 is March 12 2027. So check_in = 2027-03-12. Nights = 2. Guests = 2. max_price_per_night = 150. City = Chicago.\n\nIntents: \"hotels\" (find cheapest hotel). Also maybe \"places\"? No. So intents list includes \"hotels\". Not outlook, not nearby, not best_month, not places, not out_of_scope.\n\nPreferences: maybe \"cheapest\". Could include \"cheapest\". The request: \"Cheapest hotel in Chicago for two nights ... under $150 a night\". So preferences could be [\"cheapest\"].\n\nout_of_scope: none.\n\nThus JSON:\n\n{\n \"intents\":[\"hotels\"],\n \"city\":\"Chicago\",\n \"check_in\":\"2027-03-12\",\n \"nights\":2,\n \"guests\":2,\n \"max_price_per_night\":150,\n \"month\":null,\n \"near\":null,\n \"preferences\":[\"cheapest\"],\n \"out_of_scope_reason\":null\n}\n\nCheck month: month of travel as integer? Could fill month=3? The spec: month of travel as integer 1-12, or null. Since we have check_in date, month could be derived? Probably we should fill month=3. The spec: \"month of travel as an integer 1-12, or null\". If we have a date, we can fill month. So month = 3.\n\nThus final JSON."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "queue_time": 0.192982244,
+      "prompt_tokens": 650,
+      "prompt_time": 0.164219498,
+      "completion_tokens": 436,
+      "completion_time": 0.906983024,
+      "total_tokens": 1086,
+      "total_time": 1.071202522,
+      "completion_tokens_details": {
+        "reasoning_tokens": 366
+      }
+    },
+    "usage_breakdown": null,
+    "system_fingerprint": "fp_d577f40f11",
+    "x_groq": {
+      "id": "req_01m94hwbtje11bd49fyvsc9k0g",
+      "seed": 945648865
+    },
+    "service_tier": "on_demand"
+  }
+}

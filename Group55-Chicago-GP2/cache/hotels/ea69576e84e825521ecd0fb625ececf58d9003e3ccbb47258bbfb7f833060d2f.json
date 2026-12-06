@@ -1,0 +1,32 @@
+{
+  "retrieved_at": "2026-12-06T02:13:39.766285+00:00",
+  "data": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-03-12",
+      "chk_out": "2027-03-14",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 320,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 320,
+          "tax": null
+        },
+        {
+          "code": "PreferredHotels1",
+          "name": "Preferred Hotels",
+          "rate": 276,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796523219529
+  }
+}

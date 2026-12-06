@@ -1,0 +1,40 @@
+{
+  "retrieved_at": "2026-12-06T02:15:21.320997+00:00",
+  "data": {
+    "id": "chatcmpl-9911612e-cd21-4a59-a52d-9ef1950ec537",
+    "object": "chat.completion",
+    "created": 1796523323,
+    "model": "openai/gpt-oss-120b",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"intents\":[\"outlook\"],\"city\":null,\"check_in\":null,\"nights\":null,\"guests\":null,\"max_price_per_night\":null,\"month\":12,\"near\":null,\"preferences\":[],\"out_of_scope_reason\":null}",
+          "reasoning": "We need to extract intents. The traveler asks: \"Which neighbourhoods saw incidents rise the most in December?\" This is about incident outlook. So intent \"outlook\". City? They didn't mention city, but SafeStay only covers Chicago. The question about neighbourhoods incidents rise in December likely refers to Chicago. But city not explicitly named. Should we set city null? The instructions: \"city named by the traveler, or null if none named\". They didn't name a city, so null. Check_in etc null. month? They ask about December incidents rise. That's month = 12. So month = 12. Preferences empty. out_of_scope? No, it's within scope (outlook). So out_of_scope false, out_of_scope_reason null.\n\nThus JSON:\n\n{\n \"intents\":[\"outlook\"],\n \"city\":null,\n \"check_in\":null,\n \"nights\":null,\n \"guests\":null,\n \"max_price_per_night\":null,\n \"month\":12,\n \"near\":null,\n \"preferences\":[],\n \"out_of_scope_reason\":null\n}\n\nMake compact."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "queue_time": 0.076890494,
+      "prompt_tokens": 641,
+      "prompt_time": 0.029736864,
+      "completion_tokens": 285,
+      "completion_time": 0.589439172,
+      "total_tokens": 926,
+      "total_time": 0.619176036,
+      "completion_tokens_details": {
+        "reasoning_tokens": 223
+      }
+    },
+    "usage_breakdown": null,
+    "system_fingerprint": "fp_90620edd96",
+    "x_groq": {
+      "id": "req_01m94j4vnzepp9f0t69e6m5rb1",
+      "seed": 616169430
+    },
+    "service_tier": "on_demand"
+  }
+}

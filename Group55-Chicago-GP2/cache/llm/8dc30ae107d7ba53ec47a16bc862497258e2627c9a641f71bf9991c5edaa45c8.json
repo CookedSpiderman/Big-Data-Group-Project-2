@@ -1,0 +1,40 @@
+{
+  "retrieved_at": "2026-12-06T02:14:35.992135+00:00",
+  "data": {
+    "id": "chatcmpl-738a4603-0d88-4595-a508-ed943e8241c9",
+    "object": "chat.completion",
+    "created": 1796523278,
+    "model": "openai/gpt-oss-120b",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Chicago Avenue\u202fInn \u2013 Humboldt\u202fPark \u2013 book on Vio.com \u2013 $80\u202fper night, $160 total for 2 nights.  \n\nIt\u2019s the cheapest hotel overall and also the cheapest option outside the five areas with the most reported incidents this month (Austin, Loop, Near\u202fNorth\u202fSide, Near\u202fWest\u202fSide, South\u202fShore).  \n\nOther nearby choices include Carlton\u202fInn\u202fMidway (Archer\u202fHeights, $105\u202f/night on Trip.com, $210 total), Heart\u202fO'\u202fChicago\u202fHotel (Edgewater, $108\u202f/night on Trip.com, $216 total), Holiday\u202fInn\u202fChicago\u202f\u2013\u202fMidway Airport (West\u202fLawn, $139\u202f/night on Agoda.com, $278 total), and The\u202fCongress\u202fPlaza\u202fHotel\u202f&\u202fConvention\u202fCenter (Loop, $144\u202f/night on Vio.com, $288 total).  \n\nIf you need a different budget or dates, let me know!",
+          "reasoning": "We need to answer with direct answer: hotel name, neighbourhood, booking site, nightly price and total for stay. Use cheapest option. Data shows cheapest hotel is Chicago Avenue Inn, Humboldt Park, Vio.com, nightly 80.0, total 160.0. Also note that it's outside the 5 areas with most reported incidents. Need to mention other useful results briefly. Also mention reported incidents? We have no incident counts in data. Only areas with most reported incidents listed: Austin, Loop, Near North Side, Near West Side, South Shore. No counts. So we can say neighbourhood averaged ... reported incidents? No data. So we cannot provide counts. Probably just mention that it's outside those areas. Also note other hotels: Carlton Inn Midway etc. Must stay under 150 words. No tables. No markdown. Provide direct answer first. Then brief mention of other options. Also note if none found? Not needed.\n\nLet's craft."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "queue_time": 0.139557934,
+      "prompt_tokens": 927,
+      "prompt_time": 0.061452306,
+      "completion_tokens": 404,
+      "completion_time": 0.846544072,
+      "total_tokens": 1331,
+      "total_time": 0.907996378,
+      "completion_tokens_details": {
+        "reasoning_tokens": 193
+      }
+    },
+    "usage_breakdown": null,
+    "system_fingerprint": "fp_64b2f1c926",
+    "x_groq": {
+      "id": "req_01m94j3f2fecdafhwvf78ja1mw",
+      "seed": 1627116883
+    },
+    "service_tier": "on_demand"
+  }
+}

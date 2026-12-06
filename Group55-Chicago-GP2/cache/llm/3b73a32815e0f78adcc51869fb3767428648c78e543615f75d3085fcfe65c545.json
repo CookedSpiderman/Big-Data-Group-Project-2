@@ -1,0 +1,40 @@
+{
+  "retrieved_at": "2026-12-06T02:10:46.169493+00:00",
+  "data": {
+    "id": "chatcmpl-f90c1730-2460-4e48-af81-d7be7c054578",
+    "object": "chat.completion",
+    "created": 1796523048,
+    "model": "openai/gpt-oss-120b",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Heart O' Chicago Hotel \u2013 Edgewater \u2013 book on Vio.com \u2013\u202f$92\u202fper night,\u202f$184\u202ftotal for 2 nights.  \n\nOther budget\u2011friendly choices: Carlton Inn Midway (Archer Heights)\u202f$96\u202f/night,\u202f$192\u202ftotal; Chicago Avenue Inn (Humboldt\u202fPark)\u202f$107\u202f/night,\u202f$214\u202ftotal; Holiday Inn Chicago\u202f\u2013\u202fMidway Airport S (West\u202fLawn)\u202f$119\u202f/night,\u202f$238\u202ftotal; The Congress Plaza Hotel\u202f&\u202fConvention Center (Loop)\u202f$142\u202f/night,\u202f$284\u202ftotal.  \n\nHeart O' Chicago is outside the five neighbourhoods with the most reported incidents this month.",
+          "reasoning": "We need to answer: cheapest hotel under $150 per night for two nights from 12 March, two adults. Data shows cheapest hotel within budget: Heart O' Chicago Hotel, Edgewater, Vio.com, $92 per night, total $184. Also note that it's outside the 5 areas with most reported incidents. Must mention other useful results briefly. Must lead with direct answer: hotel name, neighbourhood, booking site, nightly price and total for stay. Then mention other useful results briefly. Must not exceed 150 words. Must not add any facts not in data. Must not calculate new numbers; we can use given numbers. The total price is $184. Also mention other options: Carlton Inn Midway $96 per night total $192, Chicago Avenue Inn $107 per night total $214, Holiday Inn $119 per night total $238, Congress Plaza $142 per night total $284. Also mention that the neighbourhood averaged ... reported incidents? We have no incident counts in data. The data only lists areas with most reported incidents: Austin, Loop, Near North Side, Near West Side, South Shore. Edgewater is not among them, so we could say the neighbourhood averaged ... but we don't have count. So we should not mention incident counts because not provided. We can just note that Edgewater is outside the 5 areas with most reported incidents. That's allowed. Must not claim bookings. So answer:\n\n\"Heart O' Chicago Hotel, Edgewater, Vio.com, $92 per night, $184 total.\"\n\nThen brief other options. Keep under 150 words."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "queue_time": 0.223247816,
+      "prompt_tokens": 978,
+      "prompt_time": 0.047016391,
+      "completion_tokens": 485,
+      "completion_time": 1.004249532,
+      "total_tokens": 1463,
+      "total_time": 1.051265923,
+      "completion_tokens_details": {
+        "reasoning_tokens": 323
+      }
+    },
+    "usage_breakdown": null,
+    "system_fingerprint": "fp_4727af4560",
+    "x_groq": {
+      "id": "req_01m94hwedweva8nx3jeewzfwgb",
+      "seed": 1886888299
+    },
+    "service_tier": "on_demand"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "retrieved_at": "2026-12-06T02:16:00.642347+00:00",
+  "data": {
+    "id": "chatcmpl-4ace7aa9-4e38-4a65-aef2-adfa5efbba12",
+    "object": "chat.completion",
+    "created": 1796523363,
+    "model": "openai/gpt-oss-120b",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"intents\":[\"places\"],\"city\":null,\"check_in\":null,\"nights\":null,\"guests\":null,\"max_price_per_night\":200.0,\"month\":7,\"near\":null,\"preferences\":[\"museums\"],\"out_of_scope_reason\":null}",
+          "reasoning": "We have a conversation: system gave instructions. The user provides today's date and details so far JSON. The new message is just \"July\". We need to extract trip-planning details.\n\nWe have existing intents: [\"places\"]; max_price_per_night 200.0; preferences [\"museums\"]; other fields presumably null (city, check_in, nights, guests, month, near, etc). The new message \"July\" likely indicates month of travel. So we should set month = 7. Also maybe add intent \"best_month\"? The user just says \"July\". Could be they are specifying month of travel. That is not necessarily \"best_month\" intent; it's specifying month. The intents list currently includes \"places\". Should we add any new intents? The user didn't ask for best month, just gave month. So maybe no new intent. But we could add \"best_month\"? No, that is for asking which month is best. Not applicable. So keep intents as is.\n\nCity: not mentioned, null.\n\nCheck_in: not given.\n\nNights: null.\n\nGuests: null.\n\nMax_price_per_night: already 200.0.\n\nMonth: 7.\n\nNear: null.\n\nPreferences: keep existing [\"museums\"]; maybe add nothing else.\n\nOut_of_scope: none.\n\nThus output JSON with those fields.\n\nMake sure to include all keys: intents, city, check_in, nights, guests, max_price_per_night, month, near, preferences, out_of_scope_reason.\n\nIntents list: keep existing [\"places\"].\n\nCity null.\n\nCheck_in null.\n\nNights null.\n\nGuests null.\n\nmax_price_per_night 200.0.\n\nMonth 7.\n\nNear null.\n\nPreferences [\"museums\"].\n\nout_of_scope_reason null.\n\nReturn compact JSON."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "queue_time": 0.230895067,
+      "prompt_tokens": 657,
+      "prompt_time": 0.025799099,
+      "completion_tokens": 432,
+      "completion_time": 0.903871337,
+      "total_tokens": 1089,
+      "total_time": 0.929670436,
+      "completion_tokens_details": {
+        "reasoning_tokens": 365
+      }
+    },
+    "usage_breakdown": null,
+    "system_fingerprint": "fp_86dc843b12",
+    "x_groq": {
+      "id": "req_01m94j61mwe5j8bgdqkjj3yc7f",
+      "seed": 856293934
+    },
+    "service_tier": "on_demand"
+  }
+}

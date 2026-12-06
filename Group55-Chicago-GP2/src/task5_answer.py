@@ -36,7 +36,8 @@ OUTPUT_DIR = ROOT / "outputs"
 # Count Task 4's API calls too (Task 7 reports API calls per request)
 task4_hotels.cached_request = counted_request
 
-CHAT_HOTELS = 30        # hotels priced per chat search (about 1 minute live)
+CHAT_HOTELS = 20        # hotels priced per chat search; keeps a live search near 1-1.5 minutes
+                        # (the assignment suggests about 20 for the live demo search)
 DEFAULT_PLACES_BUDGET = 200
 DEFAULT_GUESTS = 1
 
@@ -265,11 +266,18 @@ def run_tasks(details):
 # ---------------------------------------------------------------------------
 
 ANSWER_INSTRUCTIONS = """You are SafeStay, a trip-planning assistant for Chicago.
-Answer the traveler's request using ONLY the results provided. Lead with the direct answer
-(for a hotel: its name, neighbourhood, booking site, nightly price and total for the stay).
-Mention other useful results briefly. If a result says "none found", say so plainly and suggest
-changing the budget or dates. At most 150 words. Do not claim to make bookings; the traveler books
-on the booking site. Do not list sources; the app shows them."""
+Answer the traveler's request using ONLY the results provided. Start with the direct answer to
+what was asked:
+- cheapest hotel or hotel search: the hotel's name, neighbourhood, booking site, nightly price and total for the stay;
+- best neighbourhood: the rank 1 neighbourhood and why it ranks well (attractions, hotels within budget, median price);
+- places to visit: the top-ranked places;
+- reported incidents by area: the areas in the list that was asked about;
+- best month: the top-ranked months.
+Then mention other useful results briefly. Never start by saying what the data does not contain.
+If a result says "none found" or a count is 0, say so plainly and suggest changing the budget or
+dates. Hotels in a list are only "nearby" if the results give a distance. At most 150 words.
+Do not claim to make bookings; the traveler books on the booking site. Do not list sources;
+the app shows them."""
 
 
 def answer_data_text(message, details, blocks, notes):
