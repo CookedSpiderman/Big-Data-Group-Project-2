@@ -1,0 +1,329 @@
+{
+  "reference_date": "2026-12-04",
+  "cases": [
+    {
+      "case_id": 1,
+      "request": "Cheapest hotel in Chicago for two nights from 12 March 2027, two adults, under $150 a night.",
+      "expected_action": "answer",
+      "expected_json": {
+        "city": "Chicago",
+        "check_in": "2027-03-12",
+        "nights": 2,
+        "guests": 2,
+        "max_price_per_night": 150,
+        "month": 3,
+        "preferences": [
+          "cheapest"
+        ]
+      }
+    },
+    {
+      "case_id": 2,
+      "request": "I'm visiting Chicago in July. Which areas had the most reported incidents that month?",
+      "expected_action": "answer",
+      "expected_json": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": 7,
+        "preferences": [
+          "most_incidents"
+        ]
+      }
+    },
+    {
+      "case_id": 3,
+      "request": "Find me a hotel near Millennium Park for three nights next weekend, starting December 12, 2026, and show me cheaper ones nearby.",
+      "expected_action": "follow_up",
+      "expected_json": {
+        "city": "Chicago",
+        "check_in": "2026-12-12",
+        "nights": 3,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": 12,
+        "preferences": [
+          "Millennium Park",
+          "nearby_alternatives"
+        ]
+      }
+    },
+    {
+      "case_id": 4,
+      "request": "When is the best month to visit Chicago?",
+      "expected_action": "answer",
+      "expected_json": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": null,
+        "preferences": [
+          "best_month"
+        ]
+      }
+    },
+    {
+      "case_id": 5,
+      "request": "Book me something nice in Chicago.",
+      "expected_action": "follow_up",
+      "expected_json": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": null,
+        "preferences": [
+          "hotel"
+        ]
+      }
+    },
+    {
+      "case_id": 6,
+      "request": "What's the safest hotel in Miami?",
+      "expected_action": "decline",
+      "expected_json": {
+        "city": "Miami",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": null,
+        "preferences": [
+          "safety",
+          "hotel"
+        ]
+      }
+    },
+    {
+      "case_id": 7,
+      "request": "Compare Booking.com and Agoda prices for the cheapest three hotels in my city next month.",
+      "expected_action": "follow_up",
+      "expected_json": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": 1,
+        "preferences": [
+          "Booking.com",
+          "Agoda",
+          "cheapest"
+        ]
+      }
+    },
+    {
+      "case_id": 8,
+      "request": "Which neighbourhoods saw incidents rise the most in December?",
+      "expected_action": "answer",
+      "expected_json": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": 12,
+        "preferences": [
+          "seasonal_increase"
+        ]
+      }
+    },
+    {
+      "case_id": 9,
+      "request": "What are the best places to visit in Chicago in July?",
+      "expected_action": "answer",
+      "expected_json": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": 7,
+        "preferences": [
+          "attractions"
+        ]
+      }
+    },
+    {
+      "case_id": 10,
+      "request": "Which neighbourhood is best to stay in for museums, under $200 a night?",
+      "expected_action": "follow_up",
+      "expected_json": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": 200,
+        "month": null,
+        "preferences": [
+          "museums",
+          "neighbourhoods"
+        ]
+      }
+    },
+    {
+      "case_id": 11,
+      "request": "Which Chicago neighborhoods had the fewest reported incidents in February?",
+      "expected_action": "answer",
+      "expected_json": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": 2,
+        "preferences": [
+          "fewest_incidents"
+        ]
+      }
+    },
+    {
+      "case_id": 12,
+      "request": "Compare crimes against persons and property in Chicago during August.",
+      "expected_action": "answer",
+      "expected_json": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": 8,
+        "preferences": [
+          "incident_categories"
+        ]
+      }
+    },
+    {
+      "case_id": 13,
+      "request": "Find a Chicago hotel for four guests for three nights from April 15, 2027, under $200 per night.",
+      "expected_action": "answer",
+      "expected_json": {
+        "city": "Chicago",
+        "check_in": "2027-04-15",
+        "nights": 3,
+        "guests": 4,
+        "max_price_per_night": 200,
+        "month": 4,
+        "preferences": [
+          "hotel"
+        ]
+      }
+    },
+    {
+      "case_id": 14,
+      "request": "I need a Chicago hotel starting May 10, 2027, for two nights and one guest.",
+      "expected_action": "follow_up",
+      "expected_json": {
+        "city": "Chicago",
+        "check_in": "2027-05-10",
+        "nights": 2,
+        "guests": 1,
+        "max_price_per_night": null,
+        "month": 5,
+        "preferences": [
+          "hotel"
+        ]
+      }
+    },
+    {
+      "case_id": 15,
+      "request": "Find a Chicago hotel under $120 per night.",
+      "expected_action": "follow_up",
+      "expected_json": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": 120,
+        "month": null,
+        "preferences": [
+          "hotel"
+        ]
+      }
+    },
+    {
+      "case_id": 16,
+      "request": "What are the best attractions in Chicago in October?",
+      "expected_action": "answer",
+      "expected_json": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": 10,
+        "preferences": [
+          "attractions"
+        ]
+      }
+    },
+    {
+      "case_id": 17,
+      "request": "Find a hotel in Los Angeles for two guests.",
+      "expected_action": "decline",
+      "expected_json": {
+        "city": "Los Angeles",
+        "check_in": null,
+        "nights": null,
+        "guests": 2,
+        "max_price_per_night": null,
+        "month": null,
+        "preferences": [
+          "hotel"
+        ]
+      }
+    },
+    {
+      "case_id": 18,
+      "request": "Write a Java program that implements quicksort.",
+      "expected_action": "decline",
+      "expected_json": {
+        "city": null,
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": null,
+        "preferences": []
+      }
+    },
+    {
+      "case_id": 19,
+      "request": "What is the most comfortable month to visit Chicago?",
+      "expected_action": "answer",
+      "expected_json": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": null,
+        "preferences": [
+          "best_month"
+        ]
+      }
+    },
+    {
+      "case_id": 20,
+      "request": "Find the cheapest Chicago hotel outside the five areas with the most reported incidents for July. Check in July 10, 2027, for two nights, two guests, under $180 per night.",
+      "expected_action": "answer",
+      "expected_json": {
+        "city": "Chicago",
+        "check_in": "2027-07-10",
+        "nights": 2,
+        "guests": 2,
+        "max_price_per_night": 180,
+        "month": 7,
+        "preferences": [
+          "cheapest",
+          "avoid_top5"
+        ]
+      }
+    }
+  ]
+}
