@@ -1,4 +1,4 @@
 chosen_hotel,hotel,neighbourhood,community_area,distance_km,cheapest_site,cheapest_price_per_night,total_price,price_source
-Rodeway Inn Chicago-Evanston,Rodeway Inn,West Ridge,2,0.55,Booking.com,76.0,152.0,Live (retrieved 2026-12-06 01:12 UTC)
-Rodeway Inn,Rodeway Inn Chicago-Evanston,North Park,13,0.55,Agoda.com,73.0,146.0,Live (retrieved 2026-12-06 01:12 UTC)
-Rodeway Inn,Summit Motel,Lincoln Square,4,1.63,,,,Live (retrieved 2026-12-06 01:13 UTC)
+Rodeway Inn Chicago-Evanston,Rodeway Inn,West Ridge,2,0.55,Booking.com,76.0,152.0,"Cache, 0.2 hours old"
+Rodeway Inn,Rodeway Inn Chicago-Evanston,North Park,13,0.55,Agoda.com,73.0,146.0,"Cache, 0.2 hours old"
+Rodeway Inn,Summit Motel,Lincoln Square,4,1.63,,,,"Cache, 0.2 hours old"

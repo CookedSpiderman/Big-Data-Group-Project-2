@@ -34,6 +34,10 @@ CHICAGO_LOCATION_KEY = "g35805"
 NEARBY_RADIUS_KM = 2.0
 
 
+class HotelServiceUnavailable(RuntimeError):
+    """Xotelo is down and there is no cached hotel list to fall back to."""
+
+
 # ---------------------------------------------------------------------------
 # Small helpers
 # ---------------------------------------------------------------------------
@@ -63,47 +67,61 @@ def describe_source(source, retrieved_at):
 # 1. Hotel list
 # ---------------------------------------------------------------------------
 
-def spread_across_areas(hotels, n_hotels):
+def order_candidates(hotels, n_core):
     """
-    Pick n_hotels round-robin across community areas: the best-ranked hotel
-    in every area first, then the second-best in every area, and so on.
+    Decide the order in which hotels are priced.
 
-    Xotelo's ranking is dominated by downtown hotels (Loop, Near North Side).
-    Taking the first n would leave no hotels outside the Task 2 top-5 areas,
-    so "cheapest hotel in a calmer area" could never be answered.
+    1. Core: the first n_core hotels in Xotelo's best_value order. These are
+       mostly downtown, which gives the 2 km nearby search plenty of hotels.
+    2. Spread: every other hotel, round-robin across community areas (best
+       hotel in each area, then second-best in each area, ...). This adds
+       hotels outside the Task 2 top-5 areas so a "calmer area" option exists.
+
+    search_hotels() walks this order until it has enough priced hotels.
     """
     hotels = hotels.copy()
     hotels["list_rank"] = range(len(hotels))                 # Xotelo order
-    hotels["area_rank"] = hotels.groupby("community_area").cumcount()
-    picked = hotels.sort_values(["area_rank", "list_rank"]).head(n_hotels)
-    return picked.drop(columns=["list_rank", "area_rank"]).reset_index(drop=True)
+    core = hotels.head(n_core)
+    rest = hotels.iloc[n_core:].copy()
+    rest["area_rank"] = rest.groupby("community_area").cumcount()
+    rest = rest.sort_values(["area_rank", "list_rank"]).drop(columns="area_rank")
+    ordered = pd.concat([core, rest])
+    return ordered.drop(columns="list_rank").reset_index(drop=True)
 
 
 def fetch_hotel_list(n_hotels=60, refresh=False):
     """
-    Returns a DataFrame of n_hotels Chicago hotels spread across community
-    areas, plus a dict describing where the list came from.
+    Returns every Xotelo hotel inside Chicago, ordered by order_candidates(),
+    plus a dict describing where the list came from.
 
     One Xotelo call returns up to 100 hotels. We page through the whole
-    Chicago list (about 5 calls, cached after the first run), drop listings
-    outside the 77 community areas, then spread the selection across areas.
+    Chicago list (about 5 calls, cached after the first run) and drop
+    listings outside the 77 community areas.
     """
     rows = []
     offset = 0
     meta = None
 
     while True:
-        result = cached_request(
-            XOTELO_LIST_URL,
-            params={
-                "location_key": CHICAGO_LOCATION_KEY,
-                "limit": 100,
-                "offset": offset,
-                "sort": "best_value",
-            },
-            refresh=refresh,
-            cache_group="hotels",
-        )
+        try:
+            result = cached_request(
+                XOTELO_LIST_URL,
+                params={
+                    "location_key": CHICAGO_LOCATION_KEY,
+                    "limit": 100,
+                    "offset": offset,
+                    "sort": "best_value",
+                },
+                refresh=refresh,
+                cache_group="hotels",
+            )
+        except Exception as exc:
+            if rows:       # later page failed: use the pages we already have
+                break
+            raise HotelServiceUnavailable(
+                "The Xotelo hotel service is not responding and no saved "
+                "hotel list is available, so hotel search cannot run right now."
+            ) from exc
         meta = meta or {"source": result["source"],
                         "retrieved_at": result["retrieved_at"]}
 
@@ -139,7 +157,7 @@ def fetch_hotel_list(n_hotels=60, refresh=False):
     hotels = pd.DataFrame(rows).drop_duplicates("hotel_key")
     meta["hotels_in_chicago"] = len(hotels)
     meta["areas_with_hotels"] = hotels["community_area"].nunique()
-    return spread_across_areas(hotels, n_hotels), meta
+    return order_candidates(hotels, n_core=n_hotels // 2), meta
 
 
 # ---------------------------------------------------------------------------
@@ -193,23 +211,39 @@ def search_hotels(check_in, nights, guests, n_hotels=60, refresh=False,
     status:    counts of live / cached / failed price lookups, used to tell
                the user when the API is down and how old cached prices are.
 
-    progress:  optional callback(i, n) so the web app can show progress.
+    progress:  optional callback(priced_so_far, n_hotels) for a progress bar.
+
+    Walks the candidate order until n_hotels hotels have prices. Hotels
+    with no rates for these dates are kept (price columns empty) but do not
+    count. Stops early after MAX_CONSECUTIVE_FAILURES unreachable hotels so a
+    hung API cannot freeze the app.
     """
+    MAX_CONSECUTIVE_FAILURES = 3
+
     check_in_date = date.fromisoformat(check_in)
     check_out = (check_in_date + timedelta(days=nights)).isoformat()
 
-    hotels, list_meta = fetch_hotel_list(n_hotels, refresh=refresh)
+    candidates, list_meta = fetch_hotel_list(n_hotels, refresh=refresh)
 
     records = []
     sources = []
+    priced = 0
+    consecutive_failures = 0
 
-    for i, h in enumerate(hotels.itertuples(index=False), start=1):
-        if progress:
-            progress(i, len(hotels))
+    for h in candidates.itertuples(index=False):
+        if priced >= n_hotels or len(records) >= 2 * n_hotels:
+            break
+        if consecutive_failures >= MAX_CONSECUTIVE_FAILURES:
+            break  # API is down and these hotels are not cached
 
         rates, source, retrieved_at, error = fetch_rates(
             h.hotel_key, check_in, check_out, guests, refresh=refresh)
         sources.append(source)
+        consecutive_failures = consecutive_failures + 1 if source == "Unavailable" else 0
+        priced += bool(rates)
+
+        if progress:
+            progress(priced, n_hotels)
 
         row = h._asdict()
         row.update({
@@ -271,12 +305,14 @@ def search_hotels(check_in, nights, guests, n_hotels=60, refresh=False,
         "areas_sampled": int(df["community_area"].nunique()),
     }
     status["api_down"] = status["cache_fallback"] + status["failed"] > 0
+    status["stopped_early"] = consecutive_failures >= MAX_CONSECUTIVE_FAILURES
     return df, status
 
 
 def status_message(status):
     """One-line explanation of where prices came from, for the user."""
-    parts = [f"{status['with_prices']} of {status['hotels']} hotels have prices."]
+    parts = [f"{status['with_prices']} of {status['hotels']} hotels checked "
+             f"have prices for these dates."]
     if status["live"]:
         parts.append(f"{status['live']} fetched live from Xotelo.")
     if status["cached"]:
@@ -288,6 +324,9 @@ def status_message(status):
             f"{status['cache_fallback']} fell back to cached prices "
             f"(oldest {status['oldest_cached_hours']} h old), "
             f"{status['failed']} have no price.")
+    if status.get("stopped_early"):
+        parts.append("Stopped checking more hotels because Xotelo is not "
+                     "responding; showing what is cached.")
     return " ".join(parts)
 
 
@@ -394,18 +433,22 @@ def main():
 
     month = check_in.month
 
-    def show(i, n):
-        print(f"\r  prices {i}/{n}", end="", flush=True)
+    def show(priced, n):
+        print(f"\r  hotels with prices: {priced}/{n}", end="", flush=True)
 
     print(f"Searching {args.n_hotels} hotels, {args.check_in}, "
           f"{args.nights} nights, {args.guests} guests ...")
-    hotels, status = search_hotels(args.check_in, args.nights, args.guests,
-                                   args.n_hotels, args.refresh, progress=show)
+    try:
+        hotels, status = search_hotels(args.check_in, args.nights, args.guests,
+                                       args.n_hotels, args.refresh, progress=show)
+    except HotelServiceUnavailable as exc:
+        raise SystemExit(f"\n{exc}")
     print("\n" + status_message(status))
     print("Hotel list:", status["list_source"])
     print(f"{status['hotels_in_chicago']} Xotelo hotels inside Chicago across "
-          f"{status['areas_with_hotels']} community areas; sampled "
-          f"{status['hotels']} hotels from {status['areas_sampled']} areas")
+          f"{status['areas_with_hotels']} community areas; checked "
+          f"{status['hotels']} hotels in {status['areas_sampled']} areas, "
+          f"{status['with_prices']} with prices")
 
     hotels = flag_budget_and_top5(hotels, args.budget, month)
     OUTPUT_DIR.mkdir(exist_ok=True)
