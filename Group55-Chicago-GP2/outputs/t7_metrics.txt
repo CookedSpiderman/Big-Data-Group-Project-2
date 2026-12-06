@@ -1,0 +1,34 @@
+SafeStay Chicago - Task 7 Evaluation
+
+Total requests: 20
+Field extraction accuracy (%): 85.0
+Exact match accuracy (%): 10.0
+Action accuracy (%): 90.0
+Follow-up action accuracy (%): 66.67
+Decline action accuracy (%): 100.0
+Numerical validation rate (%): 100.0
+Answers missing number checks: 0
+Mean response time (seconds): 37.46
+Mean API calls: 7.25
+Total API calls: 145
+Execution errors: 0
+
+Cases requiring review:
+Case 2: incorrect fields=preferences, action=answer, number check=True, error=
+Case 3: incorrect fields=preferences, action=answer, number check=True, error=
+Case 4: incorrect fields=preferences, action=answer, number check=True, error=
+Case 5: incorrect fields=preferences, action=follow_up, number check=None, error=
+Case 6: incorrect fields=preferences, action=decline, number check=None, error=
+Case 7: incorrect fields=city, preferences, action=follow_up, number check=None, error=
+Case 8: incorrect fields=city, preferences, action=answer, number check=True, error=
+Case 9: incorrect fields=preferences, action=answer, number check=True, error=
+Case 10: incorrect fields=city, preferences, action=follow_up, number check=None, error=
+Case 11: incorrect fields=preferences, action=answer, number check=True, error=
+Case 12: incorrect fields=preferences, action=answer, number check=True, error=
+Case 13: incorrect fields=preferences, action=answer, number check=True, error=
+Case 14: incorrect fields=preferences, action=answer, number check=True, error=
+Case 15: incorrect fields=preferences, action=follow_up, number check=None, error=
+Case 16: incorrect fields=preferences, action=answer, number check=True, error=
+Case 17: incorrect fields=preferences, action=decline, number check=None, error=
+Case 19: incorrect fields=preferences, action=answer, number check=True, error=
+Case 20: incorrect fields=preferences, action=answer, number check=True, error=

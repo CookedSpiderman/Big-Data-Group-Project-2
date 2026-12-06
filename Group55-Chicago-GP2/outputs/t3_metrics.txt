@@ -1,0 +1,11 @@
+SafeStay Chicago - Task 3 LLM Comparison
+
+Ratings describe relative reported incident volume, not personal safety.
+Correlation and percentage errors use matched valid neighborhoods only.
+Top-five overlap uses estimated incident counts.
+
+ valid_neighbourhoods  spearman_correlation  top5_overlap  top5_overlap_pct  median_percentage_error  missing_count  invented_count  duplicate_count  invalid_count  schema_passed               model  condition   source
+                   77                0.5753             3              60.0                  68.7665              0               0                0              0           True openai/gpt-oss-120b ungrounded Live API
+                   77                0.9566             5             100.0                  16.9550              0               0                0              0           True    gemini-3.8-flash ungrounded Live API
+                   77                0.9466             5             100.0                   0.0000              0               0                0              0           True openai/gpt-oss-120b   grounded Live API
+                   77                0.9744             5             100.0                   0.0009              0               0                0              0           True    gemini-3.8-flash   grounded Live API

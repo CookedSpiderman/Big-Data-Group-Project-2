@@ -1,0 +1,16 @@
+month,list_type,rank,community_area,neighbourhood,avg_incidents,avg_persons,avg_property,avg_other,baseline_monthly_avg,city_share_pct,seasonal_ratio
+12,Most reported incidents,1,25,Austin,967.3333,298.3333,495.6667,173.3333,1032.6111,4.8542,0.9368
+12,Most reported incidents,2,8,Near North Side,846.6667,190.3333,556.0,100.3333,911.4722,4.2487,0.9289
+12,Most reported incidents,3,28,Near West Side,838.6667,189.3333,568.6667,80.6667,848.4444,4.2086,0.9885
+12,Most reported incidents,4,43,South Shore,673.6667,229.0,366.3333,78.3333,706.9444,3.3806,0.9529
+12,Most reported incidents,5,32,Loop,654.3333,132.6667,438.0,83.6667,717.8889,3.2835,0.9115
+12,Largest seasonal increase,1,5,North Center,127.0,15.3333,101.6667,10.0,116.0556,0.6373,1.0943
+12,Largest seasonal increase,2,57,Archer Heights,94.3333,24.6667,60.6667,9.0,86.8056,0.4734,1.0867
+12,Largest seasonal increase,3,16,Irving Park,243.0,62.6667,150.3333,30.0,224.5833,1.2194,1.082
+12,Largest seasonal increase,4,14,Albany Park,213.6667,64.6667,120.0,29.0,199.1667,1.0722,1.0728
+12,Largest seasonal increase,5,39,Kenwood,175.6667,42.0,116.3333,17.3333,164.3889,0.8815,1.0686
+12,Fewest reported incidents,1,9,Edison Park,19.6667,5.6667,12.6667,1.3333,22.5278,0.0987,0.873
+12,Fewest reported incidents,2,47,Burnside,27.0,7.6667,15.6667,3.6667,26.9444,0.1355,1.0021
+12,Fewest reported incidents,3,74,Mount Greenwood,37.0,10.0,20.6667,6.3333,40.4444,0.1857,0.9148
+12,Fewest reported incidents,4,12,Forest Glen,48.6667,5.0,37.0,6.6667,46.2222,0.2442,1.0529
+12,Fewest reported incidents,5,18,Montclare,50.0,11.6667,34.0,4.3333,54.6667,0.2509,0.9146

@@ -1,0 +1,36 @@
+SafeStay Chicago - Task 1 Summary
+Group 55
+
+Original records: 764137
+
+Cleaning operations:
+Missing incident IDs: before=764137, removed=0, remaining=764137
+Duplicate incident IDs: before=764137, removed=0, remaining=764137
+Missing or invalid dates: before=764137, removed=0, remaining=764137
+Dates outside 2022-2024: before=764137, removed=0, remaining=764137
+Invalid community areas: before=764137, removed=1097, remaining=763040
+Missing or invalid coordinates: before=763040, removed=9450, remaining=753590
+Outside Chicago boundaries: before=753590, removed=2526, remaining=751064
+
+Final cleaned records: 751064
+Total removed: 13073
+Community areas: 77
+Earliest incident: 2022-01-01 00:00:00
+Latest incident: 2024-12-31 23:58:00
+Community area mismatches retained: 17333
+Boundary retrieval time: 2026-12-04T02:55:01.068481+00:00
+
+Category totals:
+other: 107085
+crimes against property: 429275
+crimes against persons: 214704
+
+Offense classification mapping:
+crimes against persons: BATTERY, ASSAULT, HOMICIDE, CRIMINAL SEXUAL ASSAULT, SEX OFFENSE, OFFENSE INVOLVING CHILDREN, STALKING, INTIMIDATION, KIDNAPPING, HUMAN TRAFFICKING
+crimes against property: THEFT, CRIMINAL DAMAGE, MOTOR VEHICLE THEFT, DECEPTIVE PRACTICE, ROBBERY, BURGLARY, ARSON
+other: OTHER OFFENSE, WEAPONS VIOLATION, NARCOTICS, CRIMINAL TRESPASS, PUBLIC PEACE VIOLATION, INTERFERENCE WITH PUBLIC OFFICER, PROSTITUTION, LIQUOR LAW VIOLATION, CONCEALED CARRY LICENSE VIOLATION, OBSCENITY, GAMBLING, PUBLIC INDECENCY, OTHER NARCOTIC VIOLATION, NON-CRIMINAL
+
+Monthly summary rows: 2772
+Aggregated incident total: 751064
+Zero-incident area-months: 0
+Aggregation verification: PASSED
