@@ -4,9 +4,7 @@ Nightly budget: $200
 
 ## Summary (LLM, grounded)
 
-In July, Chicago’s Loop shines with top attractions like the Chicago Riverwalk, Chicago Architecture Center and Millennium Park—all Wikipedia‑listed, each seeing about 915 reported incidents for that month and surrounded by 16‑23 hotels within 1 km. The cheapest nearby option is Warwick Allerton – Chicago at $233, or River Hotel Chicago at $256, just above a $200 nightly budget but offering easy access to the sights.
-
-Near North Side ranks first among neighbourhoods, boasting 49 attractions, 1,090 reported incidents for that month and a budget‑friendly hotel at a median $185. North Park, Norwood Park, North Center and Ashburn each offer a handful of attractions, low incident counts (≈ 83‑194) and at least one hotel under $200 (median $73‑199). These areas give visitors plenty of culture, parks and museum experiences within walking distance.
+July visitors can start at the Chicago Riverwalk (Loop) – a Wikipedia‑listed park with 23 hotels within 1 km and the Warwick Allerton at $233 nightly. Nearby museums such as the Chicago Architecture Center and American Writers Museum also sit in the Loop, each with 20‑21 hotels and cheapest rates $233‑$256. The Near North Side offers the Illinois Holocaust Museum and Richard H. Driehaus Museum; the area averaged 1090 reported incidents and the Warwick Allerton is $233. For stays under $200, Near North Side has one budget hotel at $185, while North Park, Norwood Park, North Center and Ashburn each have one option at $73, $190, $199 and $86 respectively. These neighbourhoods averaged 83, 106, 123 and 194 reported incidents and host 4‑7 attractions each.
 
 Number check: PASSED (attempts: 1, unsupported numbers: [])
 

@@ -4,9 +4,7 @@ Nightly budget: $200
 
 ## Summary (LLM, grounded)
 
-In December, Chicago’s Loop and Near North Side shine. The Chicago Riverwalk (park, Loop) and the McCormick Bridgehouse & Chicago River Museum (museum, Loop) both have Wikipedia pages and are near the Warwick Allerton – Chicago at $76 per night. Nearby, the Illinois Holocaust Museum (museum, Near North Side) and the Chicago Architecture Center (museum, Loop) also sit within a short walk of the same $76 hotel. Millennium Park (park, Loop) and the American Writers Museum (museum, Loop) are close to the Holiday Inn Express on the Magnificent Mile at $96, while the Congress Plaza Hotel offers rooms at $99.
-
-Near North Side leads with 49 attractions, 847 reported incidents for the month, 14 budget hotels (median $134). The Loop follows with 35 attractions, 654 reported incidents, 13 budget hotels (median $159). Lincoln Park offers 53 attractions and a $126 hotel; Forest Glen provides a quieter vibe with 8 attractions and a $70 stay. All options fit a $200 nightly budget.
+December visitors can start at the Chicago Riverwalk in the Loop – a Wikipedia‑listed park with 22 hotels within 1 km; the cheapest is Warwick Allerton at $76/night. Nearby museums such as the Chicago Architecture Center (20 hotels, cheapest $76) and the American Writers Museum (19 hotels, cheapest $96) also have Wikipedia pages. On the Near North Side, the Illinois Holocaust Museum (22 hotels, $76) and the Richard H. Driehaus Museum (18 hotels, $76) are top picks. The Loop averaged 654 reported incidents; Near North Side averaged 847 reported incidents. For stays, Near North Side offers 14 hotels under $200 with a median price $134, and the Loop has 13 hotels at $159 median. Lincoln Park, Forest Glen and Beverly also have options, though Beverly has none within budget.
 
 Number check: PASSED (attempts: 1, unsupported numbers: [])
 
@@ -39,6 +37,6 @@ Number check: PASSED (attempts: 1, unsupported numbers: [])
 
 - Attractions: OpenStreetMap via Overpass API, (c) OpenStreetMap contributors (ODbL). Cache, retrieved 2026-12-06T01:50:17.874557+00:00.
 - Reported incidents: City of Chicago crimes dataset 2022-2024 (Task 1/2), average for December.
-- Hotel prices: Xotelo. 60 of 70 hotels checked have prices for these dates. 70 from our saved cache (oldest 0.1 h old).
+- Hotel prices: Xotelo. 60 of 70 hotels checked have prices for these dates. 70 from our saved cache (oldest 0.2 h old).
 
 Reported incidents describe a whole community area over 2022-2024 and are not a measure of risk to a visitor.

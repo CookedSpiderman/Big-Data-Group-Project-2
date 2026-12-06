@@ -180,7 +180,10 @@ def number_check(text, source_text):
 GROUNDING_RULES = """Rules you must follow:
 - Use ONLY the data provided in the user message. Do not add facts, places, prices or statistics from your own knowledge.
 - Every number you write must appear in the data, copied exactly or rounded to a whole number. Do not calculate new numbers (no differences, percentages or totals that are not in the data).
-- Talk about "reported incidents", never "safe", "unsafe", "dangerous" or "crime-ridden". Do not tell the traveler to avoid any neighbourhood. Reported incidents are not a measure of risk to a visitor.
+- Talk about "reported incidents", never "safe", "unsafe", "dangerous" or "crime-ridden". Do not describe any area as quiet, calm, quieter, calmer, rough or lively. Do not tell the traveler to avoid any neighbourhood. Reported incidents are not a measure of risk to a visitor.
+- Reported incident counts belong to the whole neighbourhood (community area) for that month, not to a single place or hotel. Say "the neighbourhood averaged ... reported incidents".
+- Do not generalise with "all", "every", "each" or "both" unless it is true for every row you refer to. If a value is 0 or empty (for example no hotels within budget), say so plainly.
+- Do not add descriptions that are not in the data (no "plenty of culture", "walking distance", "great views").
 - Be short, friendly and plain. No tables. No markdown headings."""
 
 
