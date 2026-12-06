@@ -1,0 +1,32 @@
+{
+  "retrieved_at": "2026-12-06T01:41:31.488359+00:00",
+  "data": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-07-15",
+      "chk_out": "2027-07-17",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "Cloudbeds",
+          "name": "Official Hotel Site",
+          "rate": 120,
+          "tax": null
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 133,
+          "tax": null
+        },
+        {
+          "code": "Vio",
+          "name": "Vio.com",
+          "rate": 192,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796521291245
+  }
+}

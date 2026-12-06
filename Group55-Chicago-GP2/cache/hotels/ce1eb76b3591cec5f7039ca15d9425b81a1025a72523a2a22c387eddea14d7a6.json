@@ -1,0 +1,32 @@
+{
+  "retrieved_at": "2026-12-06T01:38:27.575788+00:00",
+  "data": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-07-15",
+      "chk_out": "2027-07-17",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 394,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 273,
+          "tax": null
+        },
+        {
+          "code": "TravelClickCPA",
+          "name": "Official Hotel",
+          "rate": 438,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796521107320
+  }
+}

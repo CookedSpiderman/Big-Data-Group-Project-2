@@ -1,0 +1,40 @@
+{
+  "retrieved_at": "2026-12-06T01:34:14.377445+00:00",
+  "data": {
+    "id": "chatcmpl-fcb10b04-ec05-470f-aa6a-93542a10344a",
+    "object": "chat.completion",
+    "created": 1796520856,
+    "model": "openai/gpt-oss-120b",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"intents\":[\"hotels\"],\"city\":\"Chicago\",\"check_in\":null,\"nights\":null,\"guests\":null,\"max_price_per_night\":null,\"month\":null,\"near\":null,\"preferences\":[],\"out_of_scope_reason\":null}",
+          "reasoning": "We need to extract intents. The traveler says \"Book me something nice in Chicago.\" This is a request for hotels. So intent \"hotels\". Also maybe \"places\"? But they want to book a hotel. So \"hotels\". City is Chicago. No dates, nights, guests, price, month, near, preferences. No out_of_scope. So out_of_scope list empty. out_of_scope_reason null.\n\nReturn JSON with keys.\n\nCheck: intents list includes \"hotels\". city \"Chicago\". Others null.\n\nPreferences empty list.\n\nLet's produce compact JSON."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "queue_time": 0.221328203,
+      "prompt_tokens": 637,
+      "prompt_time": 0.027689155,
+      "completion_tokens": 178,
+      "completion_time": 0.368415421,
+      "total_tokens": 815,
+      "total_time": 0.396104576,
+      "completion_tokens_details": {
+        "reasoning_tokens": 116
+      }
+    },
+    "usage_breakdown": null,
+    "system_fingerprint": "fp_27194a498a",
+    "x_groq": {
+      "id": "req_01m94fsjm8ev0aqx87epcftb96",
+      "seed": 1643538235
+    },
+    "service_tier": "on_demand"
+  }
+}

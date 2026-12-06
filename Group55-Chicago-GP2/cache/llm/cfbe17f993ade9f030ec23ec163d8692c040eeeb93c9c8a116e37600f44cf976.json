@@ -1,0 +1,40 @@
+{
+  "retrieved_at": "2026-12-06T01:34:27.378602+00:00",
+  "data": {
+    "id": "chatcmpl-ed0c7882-5e4a-409f-991a-ad4f667f2d71",
+    "object": "chat.completion",
+    "created": 1796520869,
+    "model": "openai/gpt-oss-120b",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"intents\":[\"hotels\"],\"city\":\"Chicago\",\"check_in\":\"2027-03-12\",\"nights\":2,\"guests\":null,\"max_price_per_night\":null,\"month\":3,\"near\":null,\"preferences\":[],\"out_of_scope_reason\":null}",
+          "reasoning": "We need to extract details. Current intents: [\"hotels\"] from details so far. New message: \"March 12 for 2 nights\". Today's date is 2026-12-05. March 12 without year: next future occurrence is March 12, 2027 (since March 12 2026 already passed). So check_in = \"2027-03-12\". Nights = 2. Guests not mentioned -> null. max_price_per_night null. month = 3 (March). city remains Chicago. near null. preferences [] (none). No out_of_scope. So intents remain [\"hotels\"]. out_of_scope_reason null.\n\nReturn JSON compact."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "queue_time": 0.234288609,
+      "prompt_tokens": 650,
+      "prompt_time": 0.135531347,
+      "completion_tokens": 208,
+      "completion_time": 0.429465301,
+      "total_tokens": 858,
+      "total_time": 0.564996648,
+      "completion_tokens_details": {
+        "reasoning_tokens": 141
+      }
+    },
+    "usage_breakdown": null,
+    "system_fingerprint": "fp_5e2577217c",
+    "x_groq": {
+      "id": "req_01m94fsz4fe9qr21sgczfk1hs8",
+      "seed": 338408324
+    },
+    "service_tier": "on_demand"
+  }
+}

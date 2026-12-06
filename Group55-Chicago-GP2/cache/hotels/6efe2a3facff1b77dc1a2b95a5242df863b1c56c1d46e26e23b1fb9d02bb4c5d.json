@@ -1,0 +1,38 @@
+{
+  "retrieved_at": "2026-12-06T01:38:47.396249+00:00",
+  "data": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-07-15",
+      "chk_out": "2027-07-17",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 394,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 313,
+          "tax": null
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 344,
+          "tax": null
+        },
+        {
+          "code": "TravelClickCPA",
+          "name": "Official Hotel",
+          "rate": 387,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796521127179
+  }
+}

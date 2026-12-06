@@ -1,0 +1,40 @@
+{
+  "retrieved_at": "2026-12-06T01:29:16.792376+00:00",
+  "data": {
+    "id": "chatcmpl-2f4e4390-6f3a-4ebf-8ea9-ca16ae4f2c63",
+    "object": "chat.completion",
+    "created": 1796520559,
+    "model": "openai/gpt-oss-120b",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"intents\":[\"out_of_scope\"],\"city\":\"Miami\",\"check_in\":null,\"nights\":null,\"guests\":null,\"max_price_per_night\":null,\"month\":null,\"near\":null,\"preferences\":[],\"out_of_scope_reason\":\"request for a different city\"}",
+          "reasoning": "We need to extract trip-planning details. The traveler asks: \"What's the safest hotel in Miami?\" This is about Miami, not Chicago. The system only covers Chicago. So this is out_of_scope. Intents: out_of_scope. City: Miami (since they mention Miami). But we might set city to \"Miami\". However the system only covers Chicago, so out_of_scope reason: request for another city. Also we keep previous intents? The new message is about a different city, but it's out of scope. According to rules: If out_of_scope, include out_of_scope_reason. The intents list should include \"out_of_scope\". Possibly also keep previous intents? The instruction: \"intents\": list of zero or more of: ... \"out_of_scope\"- anything else (another city, flights, weather forecasts, making a reservation or payment, unrelated topics). So we include \"out_of_scope\". Should we also include \"hotels\"? The request is about hotels, but it's out of scope because it's another city. Probably we only include out_of_scope. The other fields: city: \"Miami\". check_in, nights, guests, max_price_per_night, month, near, preferences: null or empty. Since they didn't mention those. So set null for those. preferences empty list. out_of_scope_reason: \"request for a different city\". Provide JSON compact.\n\nThus:\n\n{\n \"intents\":[\"out_of_scope\"],\n \"city\":\"Miami\",\n \"check_in\":null,\n \"nights\":null,\n \"guests\":null,\n \"max_price_per_night\":null,\n \"month\":null,\n \"near\":null,\n \"preferences\":[],\n \"out_of_scope_reason\":\"request for a different city\"\n}\n\nCheck JSON formatting."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "queue_time": 0.138300766,
+      "prompt_tokens": 701,
+      "prompt_time": 0.027124327,
+      "completion_tokens": 423,
+      "completion_time": 0.875609954,
+      "total_tokens": 1124,
+      "total_time": 0.902734281,
+      "completion_tokens_details": {
+        "reasoning_tokens": 356
+      }
+    },
+    "usage_breakdown": null,
+    "system_fingerprint": "fp_fe269835c7",
+    "x_groq": {
+      "id": "req_01m94fgfkaey6vb6m17mkw9869",
+      "seed": 209121716
+    },
+    "service_tier": "on_demand"
+  }
+}

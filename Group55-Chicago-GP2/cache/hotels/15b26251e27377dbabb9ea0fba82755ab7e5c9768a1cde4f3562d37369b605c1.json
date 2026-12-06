@@ -1,0 +1,32 @@
+{
+  "retrieved_at": "2026-12-06T01:37:28.674212+00:00",
+  "data": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-07-15",
+      "chk_out": "2027-07-17",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "HiltonImages",
+          "name": "Curio",
+          "rate": 509,
+          "tax": null
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 509,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 508,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796521046129
+  }
+}

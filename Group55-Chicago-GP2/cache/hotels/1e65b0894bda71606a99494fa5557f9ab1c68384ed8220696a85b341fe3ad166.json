@@ -1,0 +1,32 @@
+{
+  "retrieved_at": "2026-12-06T01:39:46.601261+00:00",
+  "data": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-07-15",
+      "chk_out": "2027-07-17",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 414,
+          "tax": null
+        },
+        {
+          "code": "Marriott1",
+          "name": "LeMeridien.com",
+          "rate": 420,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 414,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796521186345
+  }
+}

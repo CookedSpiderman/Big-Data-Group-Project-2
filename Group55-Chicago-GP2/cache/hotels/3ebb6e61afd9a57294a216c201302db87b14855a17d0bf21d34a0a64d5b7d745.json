@@ -1,0 +1,38 @@
+{
+  "retrieved_at": "2026-12-06T01:52:14.764113+00:00",
+  "data": {
+    "error": null,
+    "result": {
+      "chk_in": "2026-12-15",
+      "chk_out": "2026-12-17",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 109,
+          "tax": null
+        },
+        {
+          "code": "MyHotelShopWIHP",
+          "name": "Hotel Website",
+          "rate": 68,
+          "tax": null
+        },
+        {
+          "code": "Vio",
+          "name": "Vio.com",
+          "rate": 168,
+          "tax": null
+        },
+        {
+          "code": "TravelClickCPA",
+          "name": "Official Hotel",
+          "rate": 68,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796521934480
+  }
+}

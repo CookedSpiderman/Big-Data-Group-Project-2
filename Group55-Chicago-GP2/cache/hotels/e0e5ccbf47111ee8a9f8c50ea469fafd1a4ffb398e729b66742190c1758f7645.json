@@ -1,0 +1,38 @@
+{
+  "retrieved_at": "2026-12-06T01:41:08.811635+00:00",
+  "data": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-07-15",
+      "chk_out": "2027-07-17",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "Marriott1",
+          "name": "SpringHill Suites",
+          "rate": 190,
+          "tax": null
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 190,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 190,
+          "tax": null
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 190,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796521268424
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "retrieved_at": "2026-12-06T01:28:14.736008+00:00",
+  "data": {
+    "id": "chatcmpl-60ca2869-3eee-493d-8d7d-034857f85809",
+    "object": "chat.completion",
+    "created": 1796520497,
+    "model": "openai/gpt-oss-120b",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"intents\":[\"hotels\"],\"city\":\"Chicago\",\"check_in\":\"2027-03-12\",\"nights\":2,\"guests\":2,\"max_price_per_night\":150,\"month\":3,\"near\":null,\"preferences\":[\"cheapest\"],\"out_of_scope_reason\":null}",
+          "reasoning": "We need to extract details.\n\nTraveler wants cheapest hotel in Chicago for two nights from 12 March, two adults, under $150 a night.\n\nDate: today is 2026-12-05. \"12 March\" without year: next future occurrence. Since today is Dec 5 2026, the next March 12 is March 12 2027. So check_in = 2027-03-12. Nights = 2. Guests = 2. max_price_per_night = 150. City = Chicago.\n\nIntents: hotels (find cheapest hotel). Also maybe \"places\"? No. So intents list includes \"hotels\". Also maybe \"best_month\"? Not asked. So only \"hotels\". Not out_of_scope.\n\nPreferences: maybe \"cheapest\". Could include \"cheapest\". The preferences list: short strings for other wishes. \"cheapest\" is a wish. So include \"cheapest\". Could also include \"two nights\". But that's captured. We'll include \"cheapest\". Also maybe \"under $150\". That's budget. Already captured. So preferences = [\"cheapest\"].\n\nMonth: month of travel as integer: month = 3 (March). So month = 3.\n\nNear: null.\n\nout_of_scope_reason: null.\n\nCheck other fields: city = \"Chicago\". check_in = \"2027-03-12\". nights = 2. guests = 2. max_price_per_night = 150. month = 3. near = null. preferences = [\"cheapest\"].\n\nIntents list: [\"hotels\"].\n\nReturn JSON compact."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "queue_time": 0.198262459,
+      "prompt_tokens": 651,
+      "prompt_time": 0.069242812,
+      "completion_tokens": 400,
+      "completion_time": 0.835197694,
+      "total_tokens": 1051,
+      "total_time": 0.904440506,
+      "completion_tokens_details": {
+        "reasoning_tokens": 330
+      }
+    },
+    "usage_breakdown": null,
+    "system_fingerprint": "fp_420c059a6a",
+    "x_groq": {
+      "id": "req_01m94fejxreqqsn6m00pm1m29t",
+      "seed": 543622636
+    },
+    "service_tier": "on_demand"
+  }
+}

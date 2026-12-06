@@ -1,0 +1,597 @@
+rank,name,category,latitude,longitude,has_wikipedia,community_area,neighbourhood,osm_id,area_avg_incidents,hotels_within_1km,cheapest_hotel_1km,cheapest_price_1km,score
+1,Chicago Riverwalk,park,41.8872333,-87.6258246,True,32,Loop,way/504093803,915.3,23,Warwick Allerton - Chicago,233.0,0.834
+2,McCormick Bridgehouse & Chicago River Museum,museum,41.8884954,-87.6246857,True,32,Loop,node/3572913469,915.3,22,Warwick Allerton - Chicago,233.0,0.821
+3,Illinois Holocaust Museum Presents Experience360,museum,41.8890241,-87.6285862,True,8,Near North Side,way/153291623,1090.0,23,Warwick Allerton - Chicago,233.0,0.813
+4,Chicago Architecture Center,museum,41.8880131,-87.6236228,True,32,Loop,node/6423952898,915.3,21,Warwick Allerton - Chicago,233.0,0.808
+5,American Writers Museum,museum,41.8855608,-87.6249909,True,32,Loop,node/5169949885,915.3,20,River Hotel Chicago,256.0,0.795
+6,Richard H. Driehaus Museum,museum,41.8942846,-87.6265031,True,8,Near North Side,node/4060205627,1090.0,20,Warwick Allerton - Chicago,233.0,0.774
+7,Ogden Plaza,park,41.890282,-87.6199496,True,8,Near North Side,way/1271633426,1090.0,18,Warwick Allerton - Chicago,233.0,0.748
+8,River Esplanade,park,41.8890719,-87.6185269,True,8,Near North Side,relation/17457548,1090.0,18,Warwick Allerton - Chicago,233.0,0.748
+9,Millennium Park,park,41.8826167,-87.6225177,True,32,Loop,way/23888253,915.3,16,River Hotel Chicago,256.0,0.743
+10,Pritzker Military Museum & Library,museum,41.8806197,-87.6246632,True,32,Loop,node/10958109386,915.3,16,River Hotel Chicago,256.0,0.743
+11,Begin Route 66,attraction,41.8796145,-87.6246298,True,32,Loop,node/5401536922,915.3,15,River Hotel Chicago,256.0,0.73
+12,Chinese American Museum of Chicago,museum,41.8512035,-87.6335249,True,34,Armour Square,way/210537354,119.7,3,Jaslin Hotel,213.0,0.716
+13,Legion Park,park,41.9830724,-87.7069092,True,13,North Park,relation/18160483,82.7,1,Rodeway Inn,70.0,0.704
+14,Ping Tom Memorial Park,park,41.8574861,-87.6343804,True,34,Armour Square,relation/5240880,119.7,2,Jaslin Hotel,213.0,0.703
+15,The Art Institute of Chicago,museum,41.8795594,-87.6225683,True,32,Loop,relation/1870546,915.3,13,River Hotel Chicago,256.0,0.703
+16,Brooks Park,park,42.0099008,-87.8088223,True,9,Edison Park,way/24725188,23.3,0,,,0.699
+17,Edison Park,park,42.0039899,-87.8174791,True,9,Edison Park,way/194717593,23.3,0,,,0.699
+18,Monument Park,park,42.0018326,-87.8179857,True,9,Edison Park,way/119622846,23.3,0,,,0.699
+19,Olympia Park,park,41.9989894,-87.816039,True,9,Edison Park,way/119622849,23.3,0,,,0.699
+20,Lorraine Dixon Park,park,41.7321049,-87.60198,True,47,Burnside,relation/5214514,30.3,0,,,0.698
+21,McKiernan Park,park,41.6983524,-87.7029241,True,74,Mount Greenwood,way/32484734,41.0,0,,,0.698
+22,Mount Greenwood Park,park,41.6876864,-87.7152909,True,74,Mount Greenwood,way/131817392,41.0,0,,,0.698
+23,O'Malley Quadrangle,park,41.7075021,-87.7131305,True,74,Mount Greenwood,way/643309347,41.0,0,,,0.698
+24,Ellis Park,park,41.8292065,-87.6107197,True,36,Oakland,way/35332716,98.3,1,McCormick Place Guest House,4000.0,0.697
+25,Ashmore Park,park,41.9686796,-87.7480905,True,12,Forest Glen,way/182197170,49.7,0,,,0.696
+26,DeJulio Playlot Park,park,41.9908096,-87.7537324,True,12,Forest Glen,way/183550233,49.7,0,,,0.696
+27,Edgebrook Park,park,42.0004862,-87.7612538,True,12,Forest Glen,way/24672500,49.7,0,,,0.696
+28,Forest Glen Park,park,41.9774973,-87.754576,True,12,Forest Glen,way/133669541,49.7,0,,,0.696
+29,Jeffery Green Park,park,41.9999482,-87.7663495,True,12,Forest Glen,way/24725006,49.7,0,,,0.696
+30,Loyola University Museum of Art,museum,41.8973289,-87.6250576,True,8,Near North Side,node/3660898208,1090.0,14,Warwick Allerton - Chicago,233.0,0.696
+31,Mary Berkmeier Quinn Park of Trees,park,41.9954317,-87.7705286,True,12,Forest Glen,way/24823660,49.7,0,,,0.696
+32,Sauganash Trail,park,41.9899796,-87.7378407,True,12,Forest Glen,relation/5208374,49.7,0,,,0.696
+33,Wildwood Park,park,42.0073239,-87.7802488,True,12,Forest Glen,way/24672498,49.7,0,,,0.696
+34,Bell Park,park,41.9354287,-87.7962223,True,18,Montclare,way/132533311,67.7,0,,,0.694
+35,Fuller Park,park,41.8114197,-87.6346635,True,37,Fuller Park,way/136336857,62.7,0,,,0.694
+36,Harold Washington Park,park,41.8026153,-87.5833185,True,39,Kenwood,relation/19742302,194.0,3,Chicago Lakeshore Hotel,379.0,0.694
+37,Kenwood Community Park,park,41.8051377,-87.5929309,True,39,Kenwood,way/115807836,194.0,3,Chicago Lakeshore Hotel,379.0,0.694
+38,Madison Park,park,41.8030744,-87.594307,True,39,Kenwood,way/115807770,194.0,3,Chicago Lakeshore Hotel,379.0,0.694
+39,Hoyne Park,park,41.8314871,-87.6783602,True,59,Mckinley Park,way/131817876,82.0,0,,,0.693
+40,Kucinski-Murphy Park,park,41.8329851,-87.6666393,True,59,Mckinley Park,way/131817878,82.0,0,,,0.693
+41,Mann Park,park,41.657333,-87.5507647,True,55,Hegewisch,way/103532286,71.7,0,,,0.693
+42,McKinley Park,park,41.8249048,-87.6796791,True,59,Mckinley Park,way/34854044,82.0,0,,,0.693
+43,William W. Powers State Recreation Area,park,41.6629746,-87.5322686,True,55,Hegewisch,way/229731721,71.7,0,,,0.693
+44,Brynford Park,park,41.9840013,-87.7288157,True,13,North Park,way/194536493,82.7,0,,,0.691
+45,Kiwanis Park,park,41.9732751,-87.7117841,True,13,North Park,way/232085504,82.7,0,,,0.691
+46,Maggie Daley Park,park,41.8827196,-87.6176085,True,32,Loop,way/224231352,915.3,12,River Hotel Chicago,256.0,0.69
+47,Barnard Park,park,41.7033917,-87.6701507,True,72,Beverly,way/136623114,84.3,0,,,0.689
+48,Beverly Park,park,41.7082056,-87.6844229,True,72,Beverly,way/131817707,84.3,0,,,0.689
+49,Cosme Park,park,41.7273256,-87.6680494,True,72,Beverly,way/172244176,84.3,0,,,0.689
+50,Filbert Park,park,41.9535164,-87.6750462,True,5,North Center,way/1329228816,123.0,1,Lyons' Den,199.0,0.689
+51,Graver Park,park,41.7077741,-87.6604522,True,72,Beverly,way/136628353,84.3,0,,,0.689
+52,Hurley Park,park,41.7117446,-87.6697599,True,72,Beverly,way/172476972,84.3,0,,,0.689
+53,Munroe Park,park,41.701763,-87.686653,True,72,Beverly,way/175838554,84.3,0,,,0.689
+54,Ridge Park,park,41.7166369,-87.6681742,True,72,Beverly,way/131817705,84.3,0,,,0.689
+55,Lawler Park,park,41.776723,-87.7510422,True,64,Clearing,way/136511363,91.0,0,,,0.687
+56,Minuteman Park,park,41.7850394,-87.7644839,True,64,Clearing,way/32804158,91.0,0,,,0.687
+57,Valley Forge Park,park,41.7842726,-87.7977162,True,64,Clearing,way/32804424,91.0,0,,,0.687
+58,A. Philip Randolph Pullman Porter Museum,museum,41.7053741,-87.6030693,True,50,Pullman,way/210698577,91.7,0,,,0.686
+59,Arcade Park,park,41.6914596,-87.6088316,True,50,Pullman,way/178132245,91.7,0,,,0.686
+60,Gately Park,park,41.708965,-87.6040605,True,50,Pullman,way/116852700,91.7,0,,,0.686
+61,Pullman Park,park,41.6922797,-87.609583,True,50,Pullman,way/352628963,91.7,0,,,0.686
+62,Bixler Park,park,41.7924135,-87.5931939,True,41,Hyde Park,way/206948780,221.0,3,The Study at University of Chicago,399.0,0.685
+63,Pasteur Park,park,41.7876617,-87.7316053,True,62,West Elsdon,way/43151562,96.0,0,,,0.685
+64,Spruce Park,park,41.798563,-87.5900273,True,41,Hyde Park,way/33782094,221.0,3,Chicago Lakeshore Hotel,379.0,0.685
+65,Strohacker Park,park,41.794052,-87.7323832,True,62,West Elsdon,way/136511753,96.0,0,,,0.685
+66,Austin-Foster Park,park,41.9765828,-87.7788791,True,11,Jefferson Park,way/26195853,100.0,0,,,0.683
+67,Avalon Park,park,41.7422666,-87.5953353,True,45,Avalon Park,way/125811837,100.3,0,,,0.683
+68,Jefferson Memorial Park,park,41.9686493,-87.7636662,True,11,Jefferson Park,way/27861631,100.0,0,,,0.683
+69,Roberts Square Park,park,41.9720178,-87.7589038,True,11,Jefferson Park,way/27861467,100.0,0,,,0.683
+70,Seneca Park,park,41.8972013,-87.6223428,True,8,Near North Side,way/143702456,1090.0,13,Warwick Allerton - Chicago,233.0,0.683
+71,Indian Road Park,park,41.9933677,-87.7784659,True,10,Norwood Park,way/24725017,106.3,0,,,0.681
+72,Mulberry Point Park,park,41.9881555,-87.8026818,True,10,Norwood Park,way/913385276,106.3,0,,,0.681
+73,Myrtle Grove,park,41.9928111,-87.8047966,True,10,Norwood Park,way/119617624,106.3,0,,,0.681
+74,Norwood Circle Park,park,41.9891477,-87.8048347,True,10,Norwood Park,way/166390629,106.3,0,,,0.681
+75,Oriole Park,park,41.9795101,-87.8155929,True,10,Norwood Park,way/32502705,106.3,0,,,0.681
+76,Pleasant Point Park,park,41.9981723,-87.7978014,True,10,Norwood Park,way/119618599,106.3,0,,,0.681
+77,Rosedale Park,park,41.9890603,-87.7857977,True,10,Norwood Park,way/27860626,106.3,0,,,0.681
+78,Carver Park,park,41.6539946,-87.598765,True,54,Riverdale,relation/5208427,119.0,0,,,0.679
+79,Golden Gate Park,park,41.657918,-87.6115303,True,54,Riverdale,way/215326452,119.0,0,,,0.679
+80,Hermosa Park,park,41.9220691,-87.740154,True,20,Hermosa,way/203775693,119.0,0,,,0.679
+81,Kelvyn Park,park,41.9296222,-87.7379608,True,20,Hermosa,way/37614689,119.0,0,,,0.679
+82,Armour Square Park,park,41.8336544,-87.6340047,True,34,Armour Square,way/157657340,119.7,0,,,0.677
+83,Chess Studio,museum,41.8536137,-87.6242192,True,33,Near South Side,way/210537820,249.3,3,Jaslin Hotel,213.0,0.676
+84,Fellger Park,park,41.9398292,-87.6789321,True,5,North Center,way/117150849,123.0,0,,,0.676
+85,Hamlin Park,park,41.9368422,-87.6795028,True,5,North Center,way/28085045,123.0,0,,,0.676
+86,Revere Park,park,41.9530521,-87.6920731,True,5,North Center,way/28043996,123.0,0,,,0.676
+87,Calumet Park,park,41.7155828,-87.5297006,True,52,East Side,way/135887317,134.0,0,,,0.674
+88,Pietrowski Park,park,41.7198608,-87.5380514,True,52,East Side,way/178747280,134.0,0,,,0.674
+89,Rowan Park,park,41.6857918,-87.5382534,True,52,East Side,way/140587974,134.0,0,,,0.674
+90,Wolfe Park,park,41.6982359,-87.5431708,True,52,East Side,way/135887315,134.0,0,,,0.674
+91,Bronzeville Children's Museum,museum,41.7257228,-87.5844938,True,48,Calumet Heights,way/300590195,135.0,0,,,0.673
+92,Dougherty Park,park,41.7251574,-87.5626204,True,48,Calumet Heights,way/135887316,135.0,0,,,0.673
+93,Jesse Owens Park,park,41.7352488,-87.574461,True,48,Calumet Heights,way/125812031,135.0,0,,,0.673
+94,Butternut Playlot Park,park,41.7986599,-87.5970535,True,41,Hyde Park,way/144008998,221.0,2,Hyatt Place Chicago-South/University Medical Center,445.0,0.672
+95,Cornell Park,park,41.7960183,-87.5850359,True,41,Hyde Park,way/142767886,221.0,2,Hyatt Place Chicago-South/University Medical Center,445.0,0.672
+96,David and Alfred Smart Museum of Art,museum,41.7935122,-87.6001865,True,41,Hyde Park,way/152586233,221.0,2,The Study at University of Chicago,399.0,0.672
+97,Hiawatha Park,park,41.944035,-87.8265283,True,17,Dunning,way/32669377,152.0,0,,,0.672
+98,Merrimac Park,park,41.952008,-87.785263,True,17,Dunning,way/34892043,152.0,0,,,0.672
+99,Nichols Park,park,41.7973209,-87.5937925,True,41,Hyde Park,way/217621413,221.0,2,Hyatt Place Chicago-South/University Medical Center,445.0,0.672
+100,Schiller Woods Magic Water Pump,attraction,41.9521189,-87.8439799,True,76,Ohare,node/7294779096,137.7,0,,,0.672
+101,Shabbona Park,park,41.9426478,-87.8001645,True,17,Dunning,way/97057458,152.0,0,,,0.672
+102,Sycamore Park,park,41.801767,-87.5993399,True,41,Hyde Park,way/144008996,221.0,2,Hyatt Place Chicago-South/University Medical Center,445.0,0.672
+103,Bosley Park,park,41.839031,-87.6536806,True,60,Bridgeport,way/126547864,155.3,0,,,0.67
+104,Donovan Park,park,41.8281131,-87.6484621,True,60,Bridgeport,way/131817706,155.3,0,,,0.67
+105,John Wilson Park,park,41.831965,-87.6546362,True,60,Bridgeport,way/167436110,155.3,0,,,0.67
+106,McGuane Park,park,41.8406459,-87.6480024,True,60,Bridgeport,way/157658422,155.3,0,,,0.67
+107,Museum of Contemporary Art,museum,41.8972189,-87.6212206,True,8,Near North Side,way/24800223,1090.0,12,Warwick Allerton - Chicago,233.0,0.67
+108,Ada Park,park,41.6884615,-87.6544138,True,75,Morgan Park,way/138756553,160.0,0,,,0.667
+109,Blackwelder Park,park,41.6833539,-87.6708266,True,75,Morgan Park,way/138757852,160.0,0,,,0.667
+110,Bohn Park,park,41.6926572,-87.6711545,True,75,Morgan Park,way/208987530,160.0,0,,,0.667
+111,Crescent Park,park,41.6972806,-87.6775813,True,75,Morgan Park,way/136624733,160.0,0,,,0.667
+112,Kennedy Park,park,41.6872127,-87.6834788,True,75,Morgan Park,way/117149937,160.0,0,,,0.667
+113,Lamb Park,park,41.6963624,-87.6574819,True,75,Morgan Park,way/208988332,160.0,0,,,0.667
+114,Prospect Gardens Park,park,41.6940381,-87.6688183,True,75,Morgan Park,way/208987532,160.0,0,,,0.667
+115,Balzekas Museum of Lithuanian Culture,museum,41.7746301,-87.7229824,True,65,West Lawn,way/163573566,166.3,0,,,0.666
+116,Park Number 528,park,41.7773302,-87.7361399,True,65,West Lawn,way/162283901,166.3,0,,,0.666
+117,West Lawn Park,park,41.7731344,-87.7286935,True,65,West Lawn,way/136511365,166.3,0,,,0.666
+118,Butler Field,park,41.8796294,-87.6191004,True,32,Loop,way/139013800,915.3,10,The Congress Plaza Hotel & Convention Center,280.0,0.664
+119,Gross Park,park,41.9691051,-87.6966734,True,4,Lincoln Square,way/117150850,174.7,0,,,0.664
+120,Jacob Park,park,41.966561,-87.6981105,True,4,Lincoln Square,way/159920646,174.7,0,,,0.664
+121,Money Museum,museum,41.87833,-87.632568,True,32,Loop,node/2979738790,915.3,10,The Congress Plaza Hotel & Convention Center,280.0,0.664
+122,River Park,park,41.9739508,-87.7037264,True,4,Lincoln Square,relation/3485584,174.7,0,,,0.664
+123,Sunken Gardens Park,park,41.9633281,-87.695059,True,4,Lincoln Square,way/160009410,174.7,0,,,0.664
+124,Vogle Park,park,41.9690018,-87.6818754,True,4,Lincoln Square,way/117085827,174.7,0,,,0.664
+125,Welles Park,park,41.9622584,-87.6862728,True,4,Lincoln Square,way/27862021,174.7,0,,,0.664
+126,Winnemac Park,park,41.9741627,-87.6817463,True,4,Lincoln Square,way/27860785,174.7,0,,,0.664
+127,Field Museum,museum,41.8662111,-87.6168966,True,33,Near South Side,way/24825537,249.3,2,Hilton Chicago,347.0,0.662
+128,Josephine Bradley Park,park,41.7181023,-87.5637479,True,51,South Deering,way/140585241,177.0,0,,,0.662
+129,Luella Park,park,41.712737,-87.5675959,True,51,South Deering,way/218186046,177.0,0,,,0.662
+130,Merrill Park,park,41.7195833,-87.572231,True,51,South Deering,way/178118067,177.0,0,,,0.662
+131,Trumbull Park,park,41.7063323,-87.5644807,True,51,South Deering,way/125809746,177.0,0,,,0.662
+132,Veterans Memorial Park,park,41.7181799,-87.5558502,True,51,South Deering,way/140585237,177.0,0,,,0.662
+133,Algonquin Park,park,41.9352017,-87.6949125,True,21,Avondale,way/203763485,192.0,0,,,0.659
+134,Avondale Park,park,41.9415751,-87.7148385,True,21,Avondale,way/117150848,192.0,0,,,0.659
+135,Brands Park,park,41.941183,-87.6997906,True,21,Avondale,way/232076222,192.0,0,,,0.659
+136,Elston Park,park,41.9444317,-87.7061991,True,21,Avondale,way/117150851,192.0,0,,,0.659
+137,Grape Park,park,41.9335279,-87.699252,True,21,Avondale,way/203763483,192.0,0,,,0.659
+138,Institute for the Study of Ancient Cultures Museum,museum,41.7892146,-87.5974892,True,41,Hyde Park,relation/2054806,221.0,1,The Study at University of Chicago,399.0,0.659
+139,Midway Plaisance,park,41.7866976,-87.5963239,True,41,Hyde Park,relation/19743853,221.0,1,The Study at University of Chicago,399.0,0.659
+140,Nelson Park,park,41.9371213,-87.7020511,True,21,Avondale,way/149599770,192.0,0,,,0.659
+141,Parkview Park,park,41.940583,-87.7232047,True,21,Avondale,way/188675618,192.0,0,,,0.659
+142,Sacramento Park,park,41.9458009,-87.7032456,True,21,Avondale,way/133668571,192.0,0,,,0.659
+143,Stehman School Playground,park,41.9342764,-87.7084937,True,21,Avondale,way/203763484,192.0,0,,,0.659
+144,The Renaissance Society,museum,41.789142,-87.60102,True,41,Hyde Park,node/3629670300,221.0,1,The Study at University of Chicago,399.0,0.659
+145,Chicago Sports Museum,museum,41.8980264,-87.6220778,True,8,Near North Side,node/10873137225,1090.0,11,Warwick Allerton - Chicago,233.0,0.657
+146,Washington Square,park,41.8992626,-87.6305881,True,8,Near North Side,way/130145603,1090.0,11,"Ambassador Gold Coast, The Chicago Hotel Collection",185.0,0.657
+147,Bogan Park,park,41.7468094,-87.7205614,True,70,Ashburn,way/138142836,194.0,0,,,0.655
+148,Dooley Park,park,41.7538141,-87.7078591,True,70,Ashburn,way/138143706,194.0,0,,,0.655
+149,Durkin Park,park,41.7393327,-87.7276471,True,70,Ashburn,way/138740009,194.0,0,,,0.655
+150,Hayes Park,park,41.7406232,-87.6968698,True,70,Ashburn,way/126282698,194.0,0,,,0.655
+151,Jessie 'Ma' Houston Park,park,41.8036147,-87.6053306,True,39,Kenwood,way/34854532,194.0,0,,,0.655
+152,Lee Park,park,41.735267,-87.714466,True,70,Ashburn,way/176109741,194.0,0,,,0.655
+153,Rainey Park,park,41.7503451,-87.7286495,True,70,Ashburn,way/138140588,194.0,0,,,0.655
+154,Scottsdale Park,park,41.741627,-87.7356805,True,70,Ashburn,way/138740010,194.0,0,,,0.655
+155,Senka Park,park,41.7915284,-87.7120314,True,63,Gage Park,way/126548812,202.3,0,,,0.653
+156,Normandy Park,park,41.7983659,-87.7886993,True,56,Garfield Ridge,way/279931550,204.7,0,,,0.652
+157,Stars & Stripes Park,park,41.7991449,-87.7976521,True,56,Garfield Ridge,way/164425257,204.7,0,,,0.652
+158,Vittum Park,park,41.8029919,-87.7485389,True,56,Garfield Ridge,way/136510688,204.7,0,,,0.652
+159,Wentworth Park,park,41.7883878,-87.7804402,True,56,Garfield Ridge,way/32742354,204.7,0,,,0.652
+160,Buffalo Park,park,41.9633096,-87.6982483,True,14,Albany Park,way/116828322,211.3,0,,,0.65
+161,Field (Eugene) Park,park,41.9747639,-87.7232853,True,14,Albany Park,relation/5208052,211.3,0,,,0.65
+162,Gompers Park,park,41.975261,-87.7332078,True,14,Albany Park,relation/5208055,211.3,0,,,0.65
+163,Jensen Park,park,41.9655713,-87.7210899,True,14,Albany Park,way/145592982,211.3,0,,,0.65
+164,North Mayfair Park,park,41.9732715,-87.7421848,True,14,Albany Park,way/197503794,211.3,0,,,0.65
+165,Ravenswood Manor Park,park,41.9656483,-87.700596,True,14,Albany Park,way/116828320,211.3,0,,,0.65
+166,Ronan (George) Park,park,41.970348,-87.7027409,True,14,Albany Park,relation/18157600,211.3,0,,,0.65
+167,Spikings Farm Park,park,41.9667982,-87.7283387,True,14,Albany Park,way/195459459,211.3,0,,,0.65
+168,Edward Kelly Park,park,41.8186266,-87.6928449,True,58,Brighton Park,way/167421717,215.3,0,,,0.649
+169,Drexel Square,park,41.801992,-87.605081,True,41,Hyde Park,way/217619293,221.0,0,,,0.646
+170,Dunbar Park,park,41.8402261,-87.6202766,True,35,Douglas,way/157655064,263.7,1,Chicago South Loop Hotel,346.0,0.646
+171,Griffin Museum of Science and Industry,museum,41.7907605,-87.5829373,True,41,Hyde Park,way/24826230,221.0,0,,,0.646
+172,Park No. 474,park,41.8355094,-87.6275114,True,35,Douglas,way/817967276,263.7,1,McCormick Place Guest House,4000.0,0.646
+173,U-505 Submarine,attraction,41.7918808,-87.5812474,True,41,Hyde Park,node/9764867266,221.0,0,,,0.646
+174,Mather Park,park,41.9894622,-87.7012052,True,2,West Ridge,way/27825812,345.7,2,Rodeway Inn,70.0,0.645
+175,Euclid Park,park,41.7165482,-87.6376408,True,73,Washington Heights,way/138758719,274.3,1,"Motel 6 Chicago, IL - Halsted",110.0,0.644
+176,Fernwood Parkway Park,park,41.7142827,-87.6335737,True,73,Washington Heights,relation/5214527,274.3,1,"Motel 6 Chicago, IL - Halsted",110.0,0.644
+177,Lake Shore Park,park,41.8972399,-87.6195125,True,8,Near North Side,way/203771993,1090.0,10,Warwick Allerton - Chicago,233.0,0.644
+178,DuSable Black History Museum and Education Center,museum,41.7918722,-87.6072653,True,40,Washington Park,way/33769411,235.7,0,,,0.643
+179,Washington (George) Park,park,41.7939811,-87.6111047,True,40,Washington Park,relation/21045112,235.7,0,,,0.643
+180,Athletic Field Park,park,41.9474437,-87.7170268,True,16,Irving Park,way/28044228,239.3,0,,,0.641
+181,Berger Park,park,41.9952878,-87.6549447,True,77,Edgewater,way/173689271,281.3,1,Hampton Inn Chicago North-Loyola Station,278.0,0.641
+182,Gertrud Kolmar Park,park,41.9566431,-87.7414784,True,16,Irving Park,way/36539288,239.3,0,,,0.641
+183,Horner Park,park,41.9576545,-87.6964701,True,16,Irving Park,way/27876231,239.3,0,,,0.641
+184,Independence Park,park,41.9527681,-87.7238971,True,16,Irving Park,way/28044278,239.3,0,,,0.641
+185,Irish American Heritage Center,museum,41.9653234,-87.7445686,True,16,Irving Park,way/162462467,239.3,0,,,0.641
+186,Kilbourn Park,park,41.944387,-87.7384778,True,16,Irving Park,way/28930459,239.3,0,,,0.641
+187,Mayfair Park,park,41.9631584,-87.7419894,True,16,Irving Park,way/27862463,239.3,0,,,0.641
+188,Mellin Park,park,41.9832234,-87.669469,True,77,Edgewater,way/132832304,281.3,1,Heart O' Chicago Hotel,117.0,0.641
+189,Senn Park,park,41.9895225,-87.6686348,True,77,Edgewater,relation/5489951,281.3,1,Heart O' Chicago Hotel,117.0,0.641
+190,Chicago Women's Park and Gardens,park,41.8571868,-87.6215118,True,33,Near South Side,way/150749373,249.3,0,,,0.636
+191,Glessner House Museum,museum,41.8577219,-87.6212227,True,33,Near South Side,relation/2031807,249.3,0,,,0.636
+192,Gold Star Families Park,park,41.8627035,-87.6141141,True,33,Near South Side,relation/17528108,249.3,0,,,0.636
+193,Henry B. Clarke House,museum,41.8570672,-87.6218774,True,33,Near South Side,way/150749377,249.3,0,,,0.636
+194,Leather Archives and Museum,museum,41.9986421,-87.6683357,True,1,Rogers Park,way/209953009,363.7,2,Heart O' Chicago Hotel,117.0,0.636
+195,Northerly Island,park,41.8601992,-87.6091975,True,33,Near South Side,relation/2914325,249.3,0,,,0.636
+196,Shedd Aquarium,aquarium,41.8676159,-87.6136792,True,33,Near South Side,relation/17430414,249.3,0,,,0.636
+197,Obama Presidential Center Museum,museum,41.7862624,-87.5858794,True,42,Woodlawn,way/1434240394,343.0,1,The Study at University of Chicago,399.0,0.634
+198,Groveland Park,park,41.8336575,-87.6102408,True,35,Douglas,way/151464411,263.7,0,,,0.633
+199,Lake Meadows Park,park,41.8375342,-87.6118958,True,35,Douglas,way/136339878,263.7,0,,,0.633
+200,Stephen A. Douglas Monument Park,park,41.8315642,-87.6082173,True,35,Douglas,way/136339880,263.7,0,,,0.633
+201,Emmerson Park,park,41.9945778,-87.6769744,True,2,West Ridge,way/37971813,345.7,1,Heart O' Chicago Hotel,117.0,0.632
+202,Green Briar Park,park,41.9913632,-87.6963868,True,2,West Ridge,way/26228733,345.7,1,Rodeway Inn,70.0,0.632
+203,Brainerd Park,park,41.7277159,-87.6543172,True,73,Washington Heights,way/131817710,274.3,0,,,0.631
+204,Jackie Robinson Park,park,41.7007523,-87.6478121,True,73,Washington Heights,way/116852986,274.3,0,,,0.631
+205,Oakdale Park,park,41.7203085,-87.64867,True,73,Washington Heights,way/38782093,274.3,0,,,0.631
+206,Robichaux Park,park,41.7265779,-87.6343257,True,73,Washington Heights,way/241111284,274.3,0,,,0.631
+207,Wallace Park,park,41.7265414,-87.6388424,True,73,Washington Heights,way/173011818,274.3,0,,,0.631
+208,Andersonville Park,park,41.9771393,-87.6692716,True,77,Edgewater,way/117150852,281.3,0,,,0.628
+209,Bromann Park,park,41.9801648,-87.6603956,True,77,Edgewater,way/207294591,281.3,0,,,0.628
+210,Lane Beach Park,park,41.9898496,-87.654735,True,77,Edgewater,way/222585192,281.3,0,,,0.628
+211,Swedish American Museum,museum,41.9766738,-87.668062,True,77,Edgewater,way/209942973,281.3,0,,,0.628
+212,Harrison Park,park,41.8567858,-87.673507,True,31,Lower West Side,way/168104071,283.3,0,,,0.626
+213,National Museum of Mexican Art,museum,41.8561735,-87.6729928,True,31,Lower West Side,way/202372249,283.3,0,,,0.626
+214,Washtenaw Park,park,41.8458524,-87.6921818,True,30,South Lawndale,way/203778554,362.0,1,La Villita,260.0,0.626
+215,Chopin Park,park,41.9431827,-87.7629734,True,15,Portage Park,way/122546688,296.3,0,,,0.624
+216,Dickinson Park,park,41.9557714,-87.7518216,True,15,Portage Park,way/153641647,296.3,0,,,0.624
+217,Dunham Park,park,41.9658236,-87.7843754,True,15,Portage Park,way/126408506,296.3,0,,,0.624
+218,National Veterans Art Museum,museum,41.9543845,-87.7486367,True,15,Portage Park,node/3988653236,296.3,0,,,0.624
+219,Portage Park,park,41.955066,-87.7645945,True,15,Portage Park,way/208236541,296.3,0,,,0.624
+220,Goldberg (Louis) Park,park,42.0106684,-87.6656931,True,1,Rogers Park,way/191736355,363.7,1,Hampton Inn Chicago North-Loyola Station,278.0,0.623
+221,Hartigan Beach Park,park,42.002605,-87.6572391,True,1,Rogers Park,way/165567815,363.7,1,Hampton Inn Chicago North-Loyola Station,278.0,0.623
+222,Lazarus Park,park,42.0042206,-87.6632005,True,1,Rogers Park,way/207294617,363.7,1,Hampton Inn Chicago North-Loyola Station,278.0,0.623
+223,Loyola Park,park,42.0094858,-87.6593338,True,1,Rogers Park,way/212865601,363.7,1,Hampton Inn Chicago North-Loyola Station,278.0,0.623
+224,Schreiber Park,park,41.9992216,-87.6698667,True,1,Rogers Park,relation/14664580,363.7,1,Hampton Inn Chicago North-Loyola Station,278.0,0.623
+225,Edward H. White Park,park,41.673215,-87.649923,True,53,West Pullman,way/116854443,324.7,0,,,0.622
+226,Kensington Park,park,41.6795032,-87.6151259,True,53,West Pullman,way/172583071,324.7,0,,,0.622
+227,Kiwanis Field,park,41.6674806,-87.6236931,True,53,West Pullman,node/10931028405,324.7,0,,,0.622
+228,Morgan Field Park,park,41.6819275,-87.6475218,True,53,West Pullman,way/116854168,324.7,0,,,0.622
+229,West Pullman Park,park,41.6697309,-87.6317016,True,53,West Pullman,way/116855005,324.7,0,,,0.622
+230,Jackson Park,park,41.7833587,-87.5764609,True,42,Woodlawn,relation/2914324,343.0,0,,,0.621
+231,Chippewa Park,park,42.0040179,-87.7051973,True,2,West Ridge,way/32052701,345.7,0,,,0.619
+232,Indian Boundary Park,park,42.0094793,-87.6932432,True,2,West Ridge,relation/5234440,345.7,0,,,0.619
+233,Korczak Park,park,41.9939349,-87.6888948,True,2,West Ridge,way/134924157,345.7,0,,,0.619
+234,Lerner Park,park,42.0074543,-87.7057286,True,2,West Ridge,way/154972884,345.7,0,,,0.619
+235,Lunt Park,park,42.0083984,-87.6875235,True,2,West Ridge,way/182326415,345.7,0,,,0.619
+236,Rogers Park,park,42.0140946,-87.6949368,True,2,West Ridge,way/209695141,345.7,0,,,0.619
+237,Warren Park,park,42.0025866,-87.6850919,True,2,West Ridge,way/28010738,345.7,0,,,0.619
+238,Mariano Park,park,41.901922,-87.6281538,True,8,Near North Side,way/130145598,1090.0,8,"Ambassador Gold Coast, The Chicago Hotel Collection",185.0,0.617
+239,Mason Park,park,41.8839867,-87.7285153,True,26,West Garfield Park,way/134040639,358.7,0,,,0.617
+240,Tilton Park,park,41.8855669,-87.7351344,True,26,West Garfield Park,way/134040635,358.7,0,,,0.617
+241,Altgeld Park,park,41.8743842,-87.6926113,True,27,East Garfield Park,way/134045254,361.7,0,,,0.615
+242,Garfield Park,park,41.8813141,-87.7160067,True,27,East Garfield Park,relation/20397274,361.7,0,,,0.615
+243,Gladys Park,park,41.8760149,-87.7087739,True,27,East Garfield Park,way/136453623,361.7,0,,,0.615
+244,Horan Park,park,41.875436,-87.7035232,True,27,East Garfield Park,way/136453624,361.7,0,,,0.615
+245,Waller Apartments,attraction,41.8856307,-87.6983895,True,27,East Garfield Park,node/8968057698,361.7,0,,,0.615
+246,Shedd Park,park,41.8502235,-87.7167808,True,30,South Lawndale,way/136508005,362.0,0,,,0.613
+247,SkyDeck Chicago Willis Tower,attraction,41.8785046,-87.6358868,True,32,Loop,node/2311635030,915.3,6,The Allegro Royal Sonesta Hotel Chicago Loop,309.0,0.612
+248,Dubkin Park,park,42.0173639,-87.6707047,True,1,Rogers Park,way/173724877,363.7,0,,,0.61
+249,Fargo Beach Park,park,42.0170758,-87.6632454,True,1,Rogers Park,way/359392252,363.7,0,,,0.61
+250,Howard Beach Park,park,42.0188781,-87.6639589,True,1,Rogers Park,way/317891872,363.7,0,,,0.61
+251,Juneway Terrace Beach Park,park,42.0224357,-87.6652347,True,1,Rogers Park,way/310445425,363.7,0,,,0.61
+252,Langdon Park,park,42.0019152,-87.6748154,True,1,Rogers Park,way/209428141,363.7,0,,,0.61
+253,Leone Beach Park,park,42.0131132,-87.6624488,True,1,Rogers Park,way/140570976,363.7,0,,,0.61
+254,Marion Mahony Griffin Beach Park,park,42.0158873,-87.6627137,True,1,Rogers Park,way/165567625,363.7,0,,,0.61
+255,Matanky Park,park,42.0074064,-87.6807807,True,1,Rogers Park,way/182322336,363.7,0,,,0.61
+256,Paschen Park,park,42.0092183,-87.6796662,True,1,Rogers Park,way/182322073,363.7,0,,,0.61
+257,Pottawattomie Park,park,42.0157903,-87.6776136,True,1,Rogers Park,way/27924666,363.7,0,,,0.61
+258,Rogers Beach Park,park,42.021281,-87.664588,True,1,Rogers Park,way/406361687,363.7,0,,,0.61
+259,Touhy Park,park,42.0148901,-87.673737,True,1,Rogers Park,way/33422970,363.7,0,,,0.61
+260,Chicago History Museum,museum,41.9119908,-87.6315209,True,7,Lincoln Park,way/23987046,380.3,1,"Ambassador Gold Coast, The Chicago Hotel Collection",185.0,0.608
+261,Schaefer Park,park,41.925736,-87.6690804,True,7,Lincoln Park,way/176302845,380.3,1,The Hotel at Midtown,358.0,0.608
+262,Back of the Yards Park,park,41.8043781,-87.6582353,True,61,New City,way/173846464,378.0,0,,,0.605
+263,Cornell Square Park,park,41.8021751,-87.6708937,True,61,New City,way/32599162,378.0,0,,,0.605
+264,Davis Square Park,park,41.8131245,-87.6675236,True,61,New City,way/136336472,378.0,0,,,0.605
+265,Lowe Park,park,41.7989412,-87.6410207,True,61,New City,way/113019942,378.0,0,,,0.605
+266,Micek Park,park,41.7972963,-87.6780305,True,61,New City,way/136335669,378.0,0,,,0.605
+267,Sherman (John) Park,park,41.7968762,-87.6573939,True,61,New City,way/32741850,378.0,0,,,0.605
+268,Taylor-Lauridsen Park,park,41.8182819,-87.6430912,True,61,New City,way/136336725,378.0,0,,,0.605
+269,Wagner Park,park,41.8017842,-87.6497988,True,61,New City,way/136337206,378.0,0,,,0.605
+270,Museum of Broadcast Communications,museum,41.8846038,-87.6393207,True,28,Near West Side,node/13656590196,942.3,6,The Allegro Royal Sonesta Hotel Chicago Loop,309.0,0.603
+271,Buckingham Fountain,attraction,41.8758019,-87.6189721,True,32,Loop,way/561821879,915.3,5,The Congress Plaza Hotel & Convention Center,280.0,0.599
+272,Grant Park,park,41.8765883,-87.6183046,True,32,Loop,relation/19511979,915.3,5,The Congress Plaza Hotel & Convention Center,280.0,0.599
+273,The Museum of Contemporary Photography,museum,41.8742073,-87.6245139,True,32,Loop,node/3744841481,915.3,5,The Congress Plaza Hotel & Convention Center,280.0,0.599
+274,Biograph Theatre,attraction,41.9265205,-87.6498015,True,7,Lincoln Park,way/210321403,380.3,0,,,0.595
+275,Clybourn Park,park,41.9132199,-87.6523116,True,7,Lincoln Park,way/35799002,380.3,0,,,0.595
+276,Jonquil Park,park,41.9285407,-87.6547006,True,7,Lincoln Park,way/28206058,380.3,0,,,0.595
+277,Lincoln Park Zoo,zoo,41.9203762,-87.6335049,True,7,Lincoln Park,relation/5328430,380.3,0,,,0.595
+278,Oz Park,park,41.9206037,-87.6456648,True,7,Lincoln Park,way/28292473,380.3,0,,,0.595
+279,Park West Park,park,41.9288486,-87.6480861,True,7,Lincoln Park,way/203771998,380.3,0,,,0.595
+280,Supera Park,park,41.9280112,-87.6588864,True,7,Lincoln Park,way/176302847,380.3,0,,,0.595
+281,The Peggy Notebaert Nature Museum,museum,41.9267866,-87.6351944,True,7,Lincoln Park,way/23986958,380.3,0,,,0.595
+282,Wendell Smith Park,park,41.7139621,-87.6320549,True,49,Roseland,way/32603791,531.3,2,Imperial Motel Chicago I-57/I-94,86.0,0.595
+283,Wrightwood Park,park,41.9282347,-87.6670247,True,7,Lincoln Park,way/28206546,380.3,0,,,0.595
+284,Sherwood Park,park,41.7900706,-87.6341003,True,68,Englewood,way/131817708,437.7,1,5430 Happy Home-Single Private Rooms,142.0,0.593
+285,Polk Bros Park,park,41.8913122,-87.6116581,True,8,Near North Side,way/273203457,1090.0,6,Hotel Riu Plaza Chicago,334.0,0.591
+286,Churchill Field Park,park,41.9144618,-87.6769432,True,22,Logan Square,way/164852049,452.0,1,The Robey,472.0,0.588
+287,Erhler Park,park,41.9163333,-87.6837183,True,22,Logan Square,way/32827182,452.0,1,The Robey,472.0,0.588
+288,Holstein Park,park,41.9216572,-87.6850993,True,22,Logan Square,way/27038159,452.0,1,The Hotel at Midtown,358.0,0.588
+289,Senior Citizens Memorial Park,park,41.9230397,-87.6855954,True,22,Logan Square,way/27038196,452.0,1,The Hotel at Midtown,358.0,0.588
+290,Dearborn Park,park,41.8709602,-87.6290882,True,32,Loop,way/136341654,915.3,4,The Congress Plaza Hotel & Convention Center,280.0,0.586
+291,Bessemer (Henry) Park,park,41.7318565,-87.557749,True,46,South Chicago,way/125812227,390.3,0,,,0.585
+292,Dinah Washington Park,park,41.7454405,-87.5767268,True,46,South Chicago,way/212506586,390.3,0,,,0.585
+293,Eckersall Park,park,41.7457274,-87.5649296,True,46,South Chicago,way/212506580,390.3,0,,,0.585
+294,Russell Square Park,park,41.7433671,-87.5490985,True,46,South Chicago,way/32700473,390.3,0,,,0.585
+295,Aiello Park,park,41.9190598,-87.7764272,True,19,Belmont Cragin,way/203775687,393.7,0,,,0.584
+296,Blackhawk Park,park,41.9230233,-87.7524081,True,19,Belmont Cragin,way/33059543,393.7,0,,,0.584
+297,Cragin Park,park,41.9282161,-87.7578215,True,19,Belmont Cragin,way/28709401,393.7,0,,,0.584
+298,Riis Park,park,41.9255928,-87.7818434,True,19,Belmont Cragin,way/28708758,393.7,0,,,0.584
+299,Block Park,park,41.706145,-87.6324238,True,49,Roseland,way/172423865,531.3,1,Imperial Motel Chicago I-57/I-94,86.0,0.582
+300,Broncho Billy Playlot Park,park,41.9627768,-87.6605964,True,3,Uptown,way/185490148,409.3,0,,,0.582
+301,Buttercup Park,park,41.9720485,-87.6544823,True,3,Uptown,way/117150853,409.3,0,,,0.582
+302,Byline Bank Aragon Ballroom,attraction,41.9694311,-87.6580259,True,3,Uptown,way/31293839,409.3,0,,,0.582
+303,Fernwood Park,park,41.7039843,-87.6391023,True,49,Roseland,way/116852476,531.3,1,"Motel 6 Chicago, IL - Halsted",110.0,0.582
+304,Gooseberry Park,park,41.966729,-87.6630023,True,3,Uptown,way/218172764,409.3,0,,,0.582
+305,Hickory Park,park,41.970173,-87.6580455,True,3,Uptown,way/134579976,409.3,0,,,0.582
+306,Hamilton Park,park,41.7616921,-87.6370261,True,68,Englewood,way/116953047,437.7,0,,,0.58
+307,Lily Gardens Park,park,41.763453,-87.6397707,True,68,Englewood,relation/5214506,437.7,0,,,0.58
+308,Moran Park,park,41.7896276,-87.6544063,True,68,Englewood,way/136337293,437.7,0,,,0.58
+309,Hermitage Park,park,41.7872155,-87.6680526,True,67,West Englewood,way/32681710,441.0,0,,,0.579
+310,Lindblom Park,park,41.7843323,-87.675022,True,67,West Englewood,way/32681709,441.0,0,,,0.579
+311,Murray Park,park,41.7603266,-87.6679492,True,67,West Englewood,way/116950990,441.0,0,,,0.579
+312,Ogden Park,park,41.7750354,-87.656829,True,67,West Englewood,way/116947603,441.0,0,,,0.579
+313,Bloomingdale Trail Park,park,41.9139596,-87.6940571,True,22,Logan Square,relation/13360336,452.0,0,,,0.575
+314,Haas Park,park,41.9251629,-87.6959759,True,22,Logan Square,way/32563560,452.0,0,,,0.575
+315,Illinois Centennial Monument,attraction,41.9283908,-87.7073273,True,22,Logan Square,way/163901343,452.0,0,,,0.575
+316,Kosciuszko Park,park,41.9309212,-87.7245091,True,22,Logan Square,way/145417159,452.0,0,,,0.575
+317,Logan Square,park,41.9284397,-87.7067713,True,22,Logan Square,relation/19237471,452.0,0,,,0.575
+318,Lucy Flower Park,park,41.9150811,-87.691931,True,22,Logan Square,way/234141695,452.0,0,,,0.575
+319,Maple Park,park,41.9187752,-87.7099211,True,22,Logan Square,way/176300287,452.0,0,,,0.575
+320,Monticello Park,park,41.9142073,-87.7182451,True,22,Logan Square,way/188495639,452.0,0,,,0.575
+321,Mozart Park,park,41.918136,-87.7238109,True,22,Logan Square,way/32561916,452.0,0,,,0.575
+322,Palmer Square Park,park,41.9210891,-87.7046305,True,22,Logan Square,relation/5245173,452.0,0,,,0.575
+323,Unity Park,park,41.9299561,-87.7125946,True,22,Logan Square,way/145389548,452.0,0,,,0.575
+324,Garfield Square,park,41.8897892,-87.716846,True,23,Humboldt Park,relation/14520000,597.3,1,Chicago Avenue Inn,120.0,0.573
+325,Grand Park,park,41.9012745,-87.7149481,True,23,Humboldt Park,way/203775691,597.3,1,Chicago Avenue Inn,120.0,0.573
+326,Kells Park,park,41.8950557,-87.7071551,True,23,Humboldt Park,way/55045703,597.3,1,Chicago Avenue Inn,120.0,0.573
+327,Roosevelt Park,park,41.868083,-87.6298914,True,32,Loop,way/85595093,915.3,3,The Congress Plaza Hotel & Convention Center,280.0,0.573
+328,Sacramento Square,park,41.8907907,-87.7021655,True,23,Humboldt Park,relation/14520001,597.3,1,Chicago Avenue Inn,120.0,0.573
+329,Marquette Park,park,41.7680333,-87.7029016,True,66,Chicago Lawn,way/34318481,460.3,0,,,0.571
+330,Montgomery Park,park,41.7734887,-87.6892577,True,66,Chicago Lawn,way/404274755,460.3,0,,,0.571
+331,Oakley Park,park,41.7763674,-87.6806462,True,66,Chicago Lawn,way/404275566,460.3,0,,,0.571
+332,Tarkington Park,park,41.7650123,-87.7069044,True,66,Chicago Lawn,way/228619425,460.3,0,,,0.571
+333,Abbott Park,park,41.71902,-87.6220942,True,49,Roseland,relation/5249134,531.3,0,,,0.569
+334,Palmer Park,park,41.6908586,-87.6157858,True,49,Roseland,way/116851714,531.3,0,,,0.569
+335,Nat King Cole Park,park,41.7392367,-87.6154197,True,44,Chatham,way/136203936,532.7,0,,,0.568
+336,Sidney Brown Memorial Park,park,41.7387942,-87.6082588,True,44,Chatham,way/172700254,532.7,0,,,0.568
+337,Tuley Park,park,41.7301346,-87.6119168,True,44,Chatham,way/136203215,532.7,0,,,0.568
+338,Adams Park,park,41.7572237,-87.5986853,True,69,Greater Grand Crossing,way/125813080,578.7,0,,,0.566
+339,Auburn Park,park,41.7525842,-87.6365925,True,69,Greater Grand Crossing,way/231345820,578.7,0,,,0.566
+340,Grand Crossing Park,park,41.7549776,-87.6004228,True,69,Greater Grand Crossing,way/125813081,578.7,0,,,0.566
+341,Hoard Park,park,41.7637194,-87.5984866,True,69,Greater Grand Crossing,way/135887314,578.7,0,,,0.566
+342,Memorial Park,park,41.7611062,-87.6293625,True,69,Greater Grand Crossing,way/234331801,578.7,0,,,0.566
+343,Meyering Park,park,41.7645114,-87.6160419,True,69,Greater Grand Crossing,way/131817709,578.7,0,,,0.566
+344,Charnley-Pesky House Museum,museum,41.9076645,-87.627534,True,8,Near North Side,way/210684426,1090.0,4,"Ambassador Gold Coast, The Chicago Hotel Collection",185.0,0.565
+345,Goudy Square Park,park,41.90558,-87.6268534,True,8,Near North Side,way/31009592,1090.0,4,"Ambassador Gold Coast, The Chicago Hotel Collection",185.0,0.565
+346,Dawes Park,park,41.7463639,-87.6754787,True,71,Auburn Gresham,way/234347635,596.0,0,,,0.564
+347,"Dr. Martin Luther King, Jr. Park",park,41.7551019,-87.6551114,True,71,Auburn Gresham,way/135921687,596.0,0,,,0.564
+348,Foster Park,park,41.7412946,-87.6599842,True,71,Auburn Gresham,way/135920780,596.0,0,,,0.564
+349,Marshfield Park,park,41.7354592,-87.6648832,True,71,Auburn Gresham,way/135921494,596.0,0,,,0.564
+350,National Hellenic Museum,museum,41.8770017,-87.6468455,True,28,Near West Side,way/181379030,942.3,3,Crowne Plaza Chicago West Loop by IHG,382.0,0.564
+351,O'Hallaren Park,park,41.7420845,-87.6693087,True,71,Auburn Gresham,way/39169102,596.0,0,,,0.564
+352,Dean Playground,park,41.906912,-87.6708736,True,24,West Town,way/178543471,701.3,1,The Robey,472.0,0.561
+353,National Museum of Puerto Rican Arts & Culture,museum,41.9023107,-87.703187,True,24,West Town,node/3575515095,701.3,1,Chicago Avenue Inn,120.0,0.561
+354,Park 399,park,41.9072896,-87.6887235,True,24,West Town,way/182320996,701.3,1,The Robey,472.0,0.561
+355,Walsh Park,park,41.9136844,-87.6684522,True,24,West Town,way/32827263,701.3,1,The Robey,472.0,0.561
+356,Wicker Park,park,41.9080017,-87.6761743,True,24,West Town,way/5732180,701.3,1,The Robey,472.0,0.561
+357,Augusta Park,park,41.8985507,-87.737826,True,23,Humboldt Park,way/203775688,597.3,0,,,0.56
+358,Beilfuss Park,park,41.912442,-87.723305,True,23,Humboldt Park,way/136455479,597.3,0,,,0.56
+359,Frederick Harding Park,park,41.9024263,-87.7247665,True,23,Humboldt Park,way/203775692,597.3,0,,,0.56
+360,Greenebaum Park,park,41.9124911,-87.7339566,True,23,Humboldt Park,way/136456118,597.3,0,,,0.56
+361,Kedvale Park,park,41.9067018,-87.7300863,True,23,Humboldt Park,way/136456119,597.3,0,,,0.56
+362,Keystone Park,park,41.9115187,-87.7272524,True,23,Humboldt Park,way/203775694,597.3,0,,,0.56
+363,Linden Park,park,41.9019603,-87.7259215,True,23,Humboldt Park,way/203775695,597.3,0,,,0.56
+364,Ohio and Harding Park,park,41.8920213,-87.7244147,True,23,Humboldt Park,way/201141089,597.3,0,,,0.56
+365,Orr Park,park,41.8943321,-87.7279155,True,23,Humboldt Park,way/134040633,597.3,0,,,0.56
+366,Park No. 414,park,41.9028164,-87.7341125,True,23,Humboldt Park,way/554771520,597.3,0,,,0.56
+367,Simons Park,park,41.9113958,-87.71541,True,23,Humboldt Park,way/136455478,597.3,0,,,0.56
+368,Evergreen Park,park,41.9397677,-87.6456817,True,6,Lake View,way/203672733,639.0,0,,,0.556
+369,Gill Park,park,41.9521924,-87.6504129,True,6,Lake View,way/1103063291,639.0,0,,,0.556
+370,Juniper Park,park,41.9486261,-87.6668261,True,6,Lake View,way/167794073,639.0,0,,,0.556
+371,Sheil Park,park,41.9456725,-87.6636137,True,6,Lake View,way/203672734,639.0,0,,,0.556
+372,Weisman Park,park,41.9351493,-87.6518398,True,6,Lake View,way/202623966,639.0,0,,,0.556
+373,Wieboldt Park,park,41.9366426,-87.6729267,True,6,Lake View,way/176302844,639.0,0,,,0.556
+374,Douglass (Anna and Frederick) Park,park,41.8609632,-87.6993812,True,29,North Lawndale,relation/20712250,656.7,0,,,0.555
+375,Franklin Park,park,41.8614743,-87.7323776,True,29,North Lawndale,way/136507374,656.7,0,,,0.555
+376,Independence Square,park,41.8625744,-87.7196395,True,29,North Lawndale,way/34852611,656.7,0,,,0.555
+377,Chicago Children's Museum,museum,41.891472,-87.6092029,True,8,Near North Side,node/7874287865,1090.0,3,Embassy Suites by Hilton Chicago Downtown Magnificent Mile,373.0,0.552
+378,Bickerdike Square Park,park,41.8922949,-87.6647373,True,24,West Town,way/31557365,701.3,0,,,0.548
+379,Commercial Club Park,park,41.8966339,-87.673643,True,24,West Town,way/174049287,701.3,0,,,0.548
+380,Eckhart Park,park,41.897099,-87.6611927,True,24,West Town,way/5732023,701.3,0,,,0.548
+381,Humboldt (Alexander Von) Park,park,41.9042451,-87.7019325,True,24,West Town,relation/5207506,701.3,0,,,0.548
+382,Intuit Art Museum,museum,41.8953748,-87.6546037,True,24,West Town,way/210308110,701.3,0,,,0.548
+383,Maplewood Park,park,41.9114406,-87.6912726,True,24,West Town,way/203771995,701.3,0,,,0.548
+384,Polish Museum of America,museum,41.8996737,-87.66105,True,24,West Town,node/3652936567,701.3,0,,,0.548
+385,Pulaski Park,park,41.9061202,-87.663305,True,24,West Town,way/32827284,701.3,0,,,0.548
+386,Smith Park,park,41.8926594,-87.6904468,True,24,West Town,way/126431895,701.3,0,,,0.548
+387,Superior Park,park,41.8946904,-87.6797536,True,24,West Town,way/174049278,701.3,0,,,0.548
+388,Ukrainian Institute of Modern Art,museum,41.8959798,-87.6851652,True,24,West Town,way/209389536,701.3,0,,,0.548
+389,Ukrainian National Museum,museum,41.894607,-87.6840067,True,24,West Town,node/8520355484,701.3,0,,,0.548
+390,Western Park,park,41.8980055,-87.6865674,True,24,West Town,way/174049282,701.3,0,,,0.548
+391,Hodes Park,park,41.7621266,-87.5854526,True,43,South Shore,way/1219583504,775.7,0,,,0.541
+392,Rainbow Beach Park,park,41.7567829,-87.5494417,True,43,South Shore,way/161614499,775.7,0,,,0.541
+393,Rosenblum Park,park,41.7579394,-87.5791412,True,43,South Shore,way/125812563,775.7,0,,,0.541
+394,South Shore Cultural Center,park,41.7698051,-87.5629577,True,43,South Shore,way/1447211880,775.7,0,,,0.541
+395,Stony Island Arts Bank,museum,41.77169,-87.586656,True,43,South Shore,way/211174717,775.7,0,,,0.541
+396,Woodhull Park,park,41.7618484,-87.5842986,True,43,South Shore,way/170960319,775.7,0,,,0.541
+397,International Museum of Surgical Science,museum,41.9102188,-87.6267398,True,8,Near North Side,way/210686215,1090.0,2,"Ambassador Gold Coast, The Chicago Hotel Collection",185.0,0.539
+398,Milton Lee Olive Park,park,41.8944583,-87.6106976,True,8,Near North Side,way/211039472,1090.0,2,Embassy Suites by Hilton Chicago Downtown Magnificent Mile,373.0,0.539
+399,Seward Park,park,41.902452,-87.6387978,True,8,Near North Side,way/31009493,1090.0,2,"Ambassador Gold Coast, The Chicago Hotel Collection",185.0,0.539
+400,Jane Addams Hull-House Museum,museum,41.8716506,-87.647398,True,28,Near West Side,way/148902944,942.3,1,Holiday Inn & Suites Chicago-downtown By IHG,401.0,0.538
+401,Centennial Wheel,attraction,41.8917017,-87.607475,True,8,Near North Side,way/686996484,1090.0,1,"Sable at Navy Pier Chicago, Curio Collection by Hilton",383.0,0.526
+402,Durso Park,park,41.898232,-87.6396142,True,8,Near North Side,way/31659120,1090.0,1,The Godfrey Hotel Chicago,313.0,0.526
+403,Navy Pier,attraction,41.8917312,-87.6041467,True,8,Near North Side,way/24800238,1090.0,1,"Sable at Navy Pier Chicago, Curio Collection by Hilton",383.0,0.526
+404,Arrigo (Victor) Park,park,41.8716954,-87.659877,True,28,Near West Side,way/134017011,942.3,0,,,0.525
+405,Campbell Park,park,41.8725818,-87.6825384,True,28,Near West Side,node/354097497,942.3,0,,,0.525
+406,Claremont Park,park,41.8732573,-87.6854139,True,28,Near West Side,way/173529681,942.3,0,,,0.525
+407,Garibaldi Park,park,41.8723391,-87.6653046,True,28,Near West Side,way/134017012,942.3,0,,,0.525
+408,Jane Addams Park,park,41.8624552,-87.6627126,True,28,Near West Side,way/219051931,942.3,0,,,0.525
+409,National Public Housing Museum,museum,41.869699,-87.6597812,True,28,Near West Side,way/210259386,942.3,0,,,0.525
+410,Park No. 489,park,41.878941,-87.6872059,True,28,Near West Side,way/136453896,942.3,0,,,0.525
+411,Sheridan Park,park,41.8708385,-87.6548101,True,28,Near West Side,way/151428223,942.3,0,,,0.525
+412,Skinner Park,park,41.8796169,-87.6617247,True,28,Near West Side,way/31557401,942.3,0,,,0.525
+413,Touhy-Herbert Park,park,41.8793431,-87.6793645,True,28,Near West Side,way/136454291,942.3,0,,,0.525
+414,Union Park,park,41.8838595,-87.665184,True,28,Near West Side,relation/20437366,942.3,0,,,0.525
+415,Stanton Park,park,41.9057057,-87.6453911,True,8,Near North Side,way/173876971,1090.0,0,,,0.513
+416,Austin Town Hall Park,park,41.8885148,-87.7657918,True,25,Austin,way/179219615,1124.7,0,,,0.502
+417,Clark Park,park,41.8764248,-87.741096,True,25,Austin,way/186397474,1124.7,0,,,0.502
+418,Columbus Park,park,41.8744167,-87.769558,True,25,Austin,way/5950954,1124.7,0,,,0.502
+419,Cottonwood Park,park,41.8834217,-87.7525462,True,25,Austin,way/203775696,1124.7,0,,,0.502
+420,De George Park,park,41.9111453,-87.7494943,True,25,Austin,way/203775690,1124.7,0,,,0.502
+421,Galewood Park,park,41.9123298,-87.7686637,True,25,Austin,way/126416595,1124.7,0,,,0.502
+422,Henry Austin Park,park,41.8877164,-87.7712849,True,25,Austin,relation/20376721,1124.7,0,,,0.502
+423,Hubbard Park,park,41.8889066,-87.7500625,True,25,Austin,way/32598617,1124.7,0,,,0.502
+424,LaFollette Park,park,41.9049946,-87.753389,True,25,Austin,way/32706211,1124.7,0,,,0.502
+425,Levin Park,park,41.8882977,-87.7618564,True,25,Austin,way/32598408,1124.7,0,,,0.502
+426,Maragaret Davis Park,park,41.9019206,-87.7621818,True,25,Austin,way/203775689,1124.7,0,,,0.502
+427,Moore Park,park,41.8780577,-87.7524021,True,25,Austin,way/38357505,1124.7,0,,,0.502
+428,Ohio Park,park,41.891661,-87.7443627,True,25,Austin,way/182197169,1124.7,0,,,0.502
+429,Rutherford Sayre Park,park,41.9198028,-87.7969696,True,25,Austin,way/132532601,1124.7,0,,,0.502
+430,Sweet Clover Park,park,41.8928568,-87.7546473,True,25,Austin,way/203775697,1124.7,0,,,0.502
+431,Wendella Tours - Dock 3,attraction,41.8891219,-87.6256125,False,8,Near North Side,node/10951815619,1090.0,22,Warwick Allerton - Chicago,233.0,0.3
+432,Wendella Tours - Dock 4,attraction,41.8889311,-87.6259394,False,8,Near North Side,node/10951815620,1090.0,22,Warwick Allerton - Chicago,233.0,0.3
+433,Wendella Tours - Michigan Avenue,attraction,41.8892215,-87.6246397,False,8,Near North Side,node/10951815621,1090.0,21,Warwick Allerton - Chicago,233.0,0.287
+434,Museum of Ice Cream,attraction,41.8903401,-87.6228616,False,8,Near North Side,node/11163553579,1090.0,20,Warwick Allerton - Chicago,233.0,0.274
+435,Expo 72,gallery,41.8846303,-87.6253558,False,32,Loop,node/6179056467,915.3,18,River Hotel Chicago,256.0,0.269
+436,Museum of Illusions,museum,41.8830605,-87.626843,False,32,Loop,node/8978674855,915.3,17,River Hotel Chicago,256.0,0.256
+437,Odyssey Chicago River,attraction,41.8889774,-87.6216288,False,8,Near North Side,node/11810082267,1090.0,18,Warwick Allerton - Chicago,233.0,0.248
+438,Shoreline Sightseeing,attraction,41.8891445,-87.6225172,False,8,Near North Side,node/20217109,1090.0,18,Warwick Allerton - Chicago,233.0,0.248
+439,Iarca,gallery,41.8801592,-87.6246747,False,32,Loop,node/10958109344,915.3,16,River Hotel Chicago,256.0,0.243
+440,Chinatown Gate,attraction,41.852604,-87.6320183,False,34,Armour Square,way/867019724,119.7,3,Jaslin Hotel,213.0,0.216
+441,Dr. Sun Yat Sen Museum,museum,41.8515309,-87.6318577,False,34,Armour Square,node/14103710907,119.7,3,Jaslin Hotel,213.0,0.216
+442,Ogilvie Pertl Gallery,gallery,41.8909373,-87.6164093,False,8,Near North Side,node/4222717944,1090.0,15,Warwick Allerton - Chicago,233.0,0.209
+443,Alsdorf Gallaries,gallery,41.8795829,-87.6226844,False,32,Loop,way/1425661249,915.3,13,River Hotel Chicago,256.0,0.203
+444,"Arts of the Greek, Roman, Byzantine Worlds",gallery,41.8795961,-87.6218547,False,32,Loop,relation/19536647,915.3,13,River Hotel Chicago,256.0,0.203
+445,Contemporary,gallery,41.8804799,-87.6217021,False,32,Loop,way/1425669060,915.3,13,River Hotel Chicago,256.0,0.203
+446,Film and Media,gallery,41.879959,-87.6220275,False,32,Loop,way/1425669061,915.3,13,River Hotel Chicago,256.0,0.203
+447,Special Exibitions,gallery,41.8801143,-87.6223172,False,32,Loop,way/1425669059,915.3,13,River Hotel Chicago,256.0,0.203
+448,North Park Village Nature Center,museum,41.9879654,-87.7243931,False,13,North Park,way/164021897,82.7,0,,,0.191
+449,Arts of the Americas,gallery,41.8789192,-87.6221416,False,32,Loop,way/765296573,915.3,12,River Hotel Chicago,256.0,0.19
+450,City Mini Golf,attraction,41.8821791,-87.619914,False,32,Loop,way/318276050,915.3,12,River Hotel Chicago,256.0,0.19
+451,Sculpture Court,gallery,41.8791104,-87.6221463,False,32,Loop,way/1425669062,915.3,12,River Hotel Chicago,256.0,0.19
+452,Weather Bell,attraction,41.8806113,-87.6307011,False,32,Loop,node/4839412823,915.3,12,River Hotel Chicago,256.0,0.19
+453,Ridge Historical Society,museum,41.7002983,-87.6721123,False,72,Beverly,way/209606172,84.3,0,,,0.189
+454,Vanderpoel Art Museum,museum,41.7187453,-87.6678158,False,72,Beverly,node/3574822039,84.3,0,,,0.189
+455,Historic Pullman Foundation Exhibit Hall,museum,41.6913457,-87.6096951,False,50,Pullman,way/210693248,91.7,0,,,0.186
+456,Obama Kissing Rock,attraction,41.7996231,-87.5916871,False,41,Hyde Park,node/6477619616,221.0,3,Chicago Lakeshore Hotel,379.0,0.185
+457,Ed Paschke Art Center,gallery,41.9685131,-87.7621518,False,11,Jefferson Park,way/162713318,100.0,0,,,0.183
+458,Norwood Park Historical Society,museum,41.9835968,-87.7959941,False,10,Norwood Park,node/3785693441,106.3,0,,,0.181
+459,Walt Disney Birthplace House,museum,41.9206229,-87.733074,False,20,Hermosa,way/162389116,119.0,0,,,0.179
+460,Hyde Park Historical Society Museum,museum,41.7942738,-87.5875619,False,41,Hyde Park,way/147249816,221.0,2,Hyatt Place Chicago-South/University Medical Center,445.0,0.172
+461,360 Chicago,viewpoint,41.8989798,-87.6231763,False,8,Near North Side,node/2250380156,1090.0,12,"Ambassador Gold Coast, The Chicago Hotel Collection",185.0,0.17
+462,Chicago Maritime Museum,museum,41.8315361,-87.6566736,False,60,Bridgeport,node/12282038373,155.3,0,,,0.17
+463,Chicago Skyline,viewpoint,41.8427775,-87.647911,False,60,Bridgeport,node/14235963101,155.3,0,,,0.17
+464,Heritage Museum of Asian Art,museum,41.8305279,-87.6512007,False,60,Bridgeport,node/13201205528,155.3,0,,,0.17
+465,Stearns Quarry,viewpoint,41.8436921,-87.6498254,False,60,Bridgeport,node/14235963201,155.3,0,,,0.17
+466,Chicago Board of Trade Building Museum,museum,41.8779887,-87.6320684,False,32,Loop,node/12990167037,915.3,10,The Congress Plaza Hotel & Convention Center,280.0,0.164
+467,National Cambodian Heritage Museum,museum,41.9683467,-87.6999538,False,4,Lincoln Square,way/209476241,174.7,0,,,0.164
+468,Ford Calumet Environmental Center (FCEC),museum,41.6855199,-87.5732467,False,51,South Deering,way/938718508,177.0,0,,,0.162
+469,South Asia Institute,gallery,41.8558929,-87.623635,False,33,Near South Side,node/9111624405,249.3,2,Jaslin Hotel,213.0,0.162
+470,Night Club,gallery,41.941733,-87.7271053,False,21,Avondale,node/4217839176,192.0,0,,,0.159
+471,African American Firefighters Museum,museum,41.7966895,-87.6237368,False,40,Washington Park,way/210523789,235.7,1,5430 Happy Home-Single Private Rooms,142.0,0.156
+472,Fire Museum of Greater Chicago,museum,41.7987005,-87.6845337,False,63,Gage Park,way/165144292,202.3,0,,,0.153
+473,Japanese Garden,attraction,41.7863805,-87.58275,False,41,Hyde Park,way/125657819,221.0,0,,,0.146
+474,Carl Hammer Gallery,gallery,41.8959859,-87.6344572,False,8,Near North Side,way/210680271,1090.0,10,Warwick Allerton - Chicago,233.0,0.144
+475,Perimeter Gallery,gallery,41.8958663,-87.6349157,False,8,Near North Side,way/210680486,1090.0,10,Warwick Allerton - Chicago,233.0,0.144
+476,Color Club,gallery,41.9560508,-87.7229503,False,16,Irving Park,node/11926344869,239.3,0,,,0.141
+477,Ruschman,gallery,41.9561052,-87.7229748,False,16,Irving Park,node/11926786464,239.3,0,,,0.141
+478,Beluga,attraction,41.8673317,-87.6130031,False,33,Near South Side,node/7159005309,249.3,0,,,0.136
+479,Doane Observatory,attraction,41.8663733,-87.6059114,False,33,Near South Side,way/91526195,249.3,0,,,0.136
+480,Dolphin,attraction,41.867919,-87.6130245,False,33,Near South Side,node/7159005308,249.3,0,,,0.136
+481,Penguins,attraction,41.8675992,-87.6132033,False,33,Near South Side,node/7159005312,249.3,0,,,0.136
+482,Rice Amplitheater & Abbott Oceanarium,aquarium,41.8676175,-87.6130862,False,33,Near South Side,way/766511383,249.3,0,,,0.136
+483,Sea Lion,attraction,41.8674176,-87.6132257,False,33,Near South Side,node/7159005310,249.3,0,,,0.136
+484,Sea Otter,attraction,41.8678633,-87.6132034,False,33,Near South Side,node/7159005311,249.3,0,,,0.136
+485,345 Gallery,gallery,41.8877965,-87.706096,False,27,East Garfield Park,node/5794649453,361.7,1,Chicago Avenue Inn,120.0,0.128
+486,Edgewater Historical Society,museum,41.9796801,-87.6700187,False,77,Edgewater,way/209943355,281.3,0,,,0.128
+487,Julius Caesar Chicago,gallery,41.8872905,-87.7093796,False,27,East Garfield Park,node/12279089891,361.7,1,Chicago Avenue Inn,120.0,0.128
+488,Chicago Art Department,gallery,41.8559404,-87.6467837,False,31,Lower West Side,node/9950117758,283.3,0,,,0.126
+489,Children's Museum of Art and Social Justice,museum,41.8550932,-87.6463776,False,31,Lower West Side,node/12060493283,283.3,0,,,0.126
+490,Gallager,attraction,41.85296,-87.7097748,False,30,South Lawndale,node/5646264021,362.0,1,La Villita,260.0,0.126
+491,Little Village Arch,attraction,41.8445498,-87.7033179,False,30,South Lawndale,way/482724491,362.0,1,La Villita,260.0,0.126
+492,Mana Contemporary,gallery,41.8507188,-87.658207,False,31,Lower West Side,node/11246804737,283.3,0,,,0.126
+493,Pilsen Art House,gallery,41.8560624,-87.6708003,False,31,Lower West Side,way/209783172,283.3,0,,,0.126
+494,Prospectus Art Gallery,gallery,41.8580724,-87.6569435,False,31,Lower West Side,node/6125250112,283.3,0,,,0.126
+495,Gallery Guichard,gallery,41.8095479,-87.6148147,False,38,Grand Boulevard,node/6332297187,340.7,0,,,0.121
+496,Ivory Gate Gallery,gallery,41.9025711,-87.6266011,False,8,Near North Side,node/12786492801,1090.0,8,"Ambassador Gold Coast, The Chicago Hotel Collection",185.0,0.117
+497,Color Factory,museum,41.8783753,-87.6358062,False,32,Loop,node/10945307458,915.3,6,The Allegro Royal Sonesta Hotel Chicago Loop,309.0,0.112
+498,Paris Metro Entryway (Metra),attraction,41.8769791,-87.6239462,False,32,Loop,way/765779257,915.3,6,The Congress Plaza Hotel & Convention Center,280.0,0.112
+499,The Ledge,attraction,41.8788896,-87.636323,False,32,Loop,node/10945307447,915.3,6,The Allegro Royal Sonesta Hotel Chicago Loop,309.0,0.112
+500,Gruen Gallery,gallery,41.8958631,-87.6351366,False,8,Near North Side,way/210679152,1090.0,7,Warwick Allerton - Chicago,233.0,0.104
+501,AT&T Endangered Species Carousel,attraction,41.9214927,-87.6323957,False,7,Lincoln Park,way/210686222,380.3,0,,,0.095
+502,Aardvark,attraction,41.9234314,-87.6341953,False,7,Lincoln Park,way/761732464,380.3,0,,,0.095
+503,African Painted Dog,attraction,41.9224842,-87.6339268,False,7,Lincoln Park,way/758464552,380.3,0,,,0.095
+504,African Penguin,attraction,41.9232246,-87.6334023,False,7,Lincoln Park,way/758363115,380.3,0,,,0.095
+505,American Beaver,attraction,41.9209022,-87.6350031,False,7,Lincoln Park,way/760586273,380.3,0,,,0.095
+506,Baby Eastern Black Rhinoceros,attraction,41.9230321,-87.6343074,False,7,Lincoln Park,way/758464550,380.3,0,,,0.095
+507,Bactrian Camel,attraction,41.9187472,-87.6323183,False,7,Lincoln Park,way/759759786,380.3,0,,,0.095
+508,Black Bear,attraction,41.9206455,-87.6351602,False,7,Lincoln Park,way/760586281,380.3,0,,,0.095
+509,Chacoan Peccary,attraction,41.9189646,-87.6320664,False,7,Lincoln Park,way/759759785,380.3,0,,,0.095
+510,Chicken,attraction,41.9172444,-87.6339636,False,7,Lincoln Park,way/760594102,380.3,0,,,0.095
+511,Chilean Flamingo,attraction,41.9201301,-87.6336391,False,7,Lincoln Park,way/759767368,380.3,0,,,0.095
+512,Chimpanzee,attraction,41.9199731,-87.6321681,False,7,Lincoln Park,way/759759780,380.3,0,,,0.095
+513,Cow,attraction,41.9175678,-87.6334071,False,7,Lincoln Park,way/760594109,380.3,0,,,0.095
+514,Diana Monkey,attraction,41.9228315,-87.6339071,False,7,Lincoln Park,way/761732456,380.3,0,,,0.095
+515,Dwarf Crocodile,attraction,41.9229477,-87.6339882,False,7,Lincoln Park,node/7116974105,380.3,0,,,0.095
+516,Eastern Black Rhinoceros,attraction,41.9237225,-87.6343738,False,7,Lincoln Park,way/758464547,380.3,0,,,0.095
+517,Farm-in-the-Zoo,zoo,41.917271,-87.633631,False,7,Lincoln Park,way/758343794,380.3,0,,,0.095
+518,"Giraffe, Plains Zebra",attraction,41.9234417,-87.6338645,False,7,Lincoln Park,way/758363116,380.3,0,,,0.095
+519,Goat,attraction,41.9176703,-87.6338134,False,7,Lincoln Park,way/760594110,380.3,0,,,0.095
+520,Grevy's Zebra,attraction,41.9196084,-87.6324104,False,7,Lincoln Park,way/759759782,380.3,0,,,0.095
+521,Japanese Macaque,attraction,41.9222331,-87.6343438,False,7,Lincoln Park,way/758246155,380.3,0,,,0.095
+522,Klipspringer,attraction,41.9232763,-87.6340967,False,7,Lincoln Park,node/7116974131,380.3,0,,,0.095
+523,Lincoln Park Passerelle Viewpoint,viewpoint,41.9153431,-87.6275402,False,7,Lincoln Park,node/9136544117,380.3,0,,,0.095
+524,Meerkat,attraction,41.9233825,-87.6341888,False,7,Lincoln Park,way/761732463,380.3,0,,,0.095
+525,Muscovy Duck,attraction,41.9194202,-87.6328167,False,7,Lincoln Park,way/759759790,380.3,0,,,0.095
+526,Ostrich,attraction,41.9191951,-87.6327148,False,7,Lincoln Park,way/759759789,380.3,0,,,0.095
+527,Patagonian Cavy,attraction,41.9190307,-87.632587,False,7,Lincoln Park,way/759759788,380.3,0,,,0.095
+528,Pig,attraction,41.9171894,-87.6332596,False,7,Lincoln Park,way/760594108,380.3,0,,,0.095
+529,Polar Bears,attraction,41.9239559,-87.6335974,False,7,Lincoln Park,way/758363132,380.3,0,,,0.095
+530,Pony,attraction,41.9167617,-87.6332505,False,7,Lincoln Park,way/760594107,380.3,0,,,0.095
+531,Pritzker Family Children's Zoo,zoo,41.9210569,-87.6351427,False,7,Lincoln Park,way/760586278,380.3,0,,,0.095
+532,Père David's Deer,attraction,41.9196467,-87.6330263,False,7,Lincoln Park,way/759759796,380.3,0,,,0.095
+533,Rabbit,attraction,41.9175218,-87.6339704,False,7,Lincoln Park,way/760594101,380.3,0,,,0.095
+534,Red Kangaroo,attraction,41.9188071,-87.6325602,False,7,Lincoln Park,way/759759787,380.3,0,,,0.095
+535,Red River Hog,attraction,41.9226891,-87.6337633,False,7,Lincoln Park,way/758464551,380.3,0,,,0.095
+536,Red Wolf,attraction,41.9213824,-87.6352652,False,7,Lincoln Park,way/760586277,380.3,0,,,0.095
+537,Richardson Art Gallery,gallery,41.9249194,-87.6551572,False,7,Lincoln Park,node/13265441628,380.3,0,,,0.095
+538,River Otter,attraction,41.9213285,-87.634963,False,7,Lincoln Park,way/760586268,380.3,0,,,0.095
+539,Seal,attraction,41.9215049,-87.6343962,False,7,Lincoln Park,way/758343800,380.3,0,,,0.095
+540,Trumpeter Swan,attraction,41.9208034,-87.6338593,False,7,Lincoln Park,way/759762319,380.3,0,,,0.095
+541,Western Lowland Gorilla,attraction,41.920249,-87.6324234,False,7,Lincoln Park,way/759759779,380.3,0,,,0.095
+542,gallery 1871,gallery,41.9152208,-87.6553058,False,7,Lincoln Park,node/13574784342,380.3,0,,,0.095
+543,Graveface Chicago / Terror Vision,museum,41.9146751,-87.6838536,False,22,Logan Square,node/10263353682,452.0,1,The Robey,472.0,0.088
+544,Married... w/ Children View,attraction,41.8751434,-87.6185132,False,32,Loop,node/14349265736,915.3,4,The Congress Plaza Hotel & Convention Center,280.0,0.086
+545,Montrose Moonrise Observation Point,viewpoint,41.959505,-87.6391257,False,3,Uptown,node/13046958064,409.3,0,,,0.082
+546,The Haitian American Museum of Chicago,museum,41.9620679,-87.6662477,False,3,Uptown,node/12187064588,409.3,0,,,0.082
+547,Zolla/Libermann Gallery,gallery,41.8946075,-87.6365944,False,8,Near North Side,node/12941177780,1090.0,5,Kinzie Hotel,273.0,0.078
+548,All Star Press,gallery,41.9316462,-87.7113805,False,22,Logan Square,node/6872477634,452.0,0,,,0.075
+549,Busy Beaver Button Museum,museum,41.9171899,-87.7122707,False,22,Logan Square,node/4541428858,452.0,0,,,0.075
+550,Central Observatory,viewpoint,41.9137516,-87.7114252,False,22,Logan Square,node/3599147225,452.0,0,,,0.075
+551,M. LeBlanc,gallery,41.924802,-87.7152147,False,22,Logan Square,node/12163830601,452.0,0,,,0.075
+552,St.Louis Overlook,viewpoint,41.9139209,-87.7134304,False,22,Logan Square,node/13032579940,452.0,0,,,0.075
+553,Chicago Center for Green Technology,museum,41.8896579,-87.7008645,False,23,Humboldt Park,way/206336182,597.3,1,Chicago Avenue Inn,120.0,0.073
+554,Glass Curtain Gallery,gallery,41.8689142,-87.6261147,False,32,Loop,node/11165334205,915.3,3,The Congress Plaza Hotel & Convention Center,280.0,0.073
+555,Al Capone's House,attraction,41.762502,-87.6187848,False,69,Greater Grand Crossing,node/8968009470,578.7,0,,,0.066
+556,Theaster Gates Studio,gallery,41.7638728,-87.5936588,False,69,Greater Grand Crossing,way/211176110,578.7,0,,,0.066
+557,Adds Donna,gallery,41.9103467,-87.7089028,False,23,Humboldt Park,way/163885103,597.3,0,,,0.06
+558,Castle Car Wash,attraction,41.8523211,-87.7200512,False,29,North Lawndale,node/11694516370,656.7,0,,,0.055
+559,Flyover,attraction,41.8919035,-87.6090681,False,8,Near North Side,node/12629162901,1090.0,3,Embassy Suites by Hilton Chicago Downtown Magnificent Mile,373.0,0.052
+560,The Butterfly House,attraction,41.892395,-87.6106469,False,8,Near North Side,way/1308482808,1090.0,3,Embassy Suites by Hilton Chicago Downtown Magnificent Mile,373.0,0.052
+561,Jane Byrne Interchange and BSB,viewpoint,41.8739039,-87.6509272,False,28,Near West Side,node/14235963001,942.3,2,Crowne Plaza Chicago West Loop by IHG,382.0,0.051
+562,WNDR Museum,museum,41.880525,-87.6559982,False,28,Near West Side,node/12083308239,942.3,2,Crowne Plaza Chicago West Loop by IHG,382.0,0.051
+563,A very Serious Gallery,gallery,41.8939321,-87.6515368,False,24,West Town,node/11262787237,701.3,0,,,0.048
+564,ARC Gallery,gallery,41.8959329,-87.6648065,False,24,West Town,node/14148527447,701.3,0,,,0.048
+565,Andrew Rafacz,gallery,41.8958365,-87.6719039,False,24,West Town,node/14148938903,701.3,0,,,0.048
+566,Chicago Truborn,gallery,41.8956138,-87.6715187,False,24,West Town,node/14148938902,701.3,0,,,0.048
+567,El Schomburg,gallery,41.9031441,-87.6910829,False,24,West Town,node/14278276194,701.3,0,,,0.048
+568,Fulton Street Collective,gallery,41.8889734,-87.672837,False,24,West Town,node/14143416201,701.3,0,,,0.048
+569,Marianne Ibrahim Gallery,gallery,41.8900345,-87.669421,False,24,West Town,node/7862544202,701.3,0,,,0.048
+570,McCormick Gallery,gallery,41.8905372,-87.6838145,False,24,West Town,way/209381154,701.3,0,,,0.048
+571,Patient Info,gallery,41.8977496,-87.6871153,False,24,West Town,node/13004372864,701.3,0,,,0.048
+572,Patron Gallery,gallery,41.8962527,-87.6679627,False,24,West Town,node/10067042360,701.3,0,,,0.048
+573,Point Blank,gallery,41.8959014,-87.666475,False,24,West Town,node/11230141539,701.3,0,,,0.048
+574,Rhona Hoffman Gallery,gallery,41.8958971,-87.6702858,False,24,West Town,node/6776086443,701.3,0,,,0.048
+575,Roots & Culture Contemporary Art Center,gallery,41.9005796,-87.6623699,False,24,West Town,node/3652936565,701.3,0,,,0.048
+576,SECRIST / BEACH,gallery,41.8896198,-87.6722325,False,24,West Town,node/12942506201,701.3,0,,,0.048
+577,Vertical Gallery,gallery,41.8962012,-87.6774213,False,24,West Town,node/14149516141,701.3,0,,,0.048
+578,Western Exhibitions,gallery,41.8958968,-87.670213,False,24,West Town,node/6776061424,701.3,0,,,0.048
+579,Young Chicago Authors,gallery,41.9030806,-87.66633,False,24,West Town,node/7118225610,701.3,0,,,0.048
+580,Michelle Obama's Childhood Home,attraction,41.7595916,-87.577683,False,43,South Shore,node/12472638251,775.7,0,,,0.041
+581,Carousel,attraction,41.8914188,-87.6078872,False,8,Near North Side,way/427537787,1090.0,2,Embassy Suites by Hilton Chicago Downtown Magnificent Mile,373.0,0.039
+582,Pier Park Mini-Golf,attraction,41.8916833,-87.6080807,False,8,Near North Side,way/752899871,1090.0,2,Embassy Suites by Hilton Chicago Downtown Magnificent Mile,373.0,0.039
+583,Wave Swinger,attraction,41.8916962,-87.6078904,False,8,Near North Side,way/741288434,1090.0,2,Embassy Suites by Hilton Chicago Downtown Magnificent Mile,373.0,0.039
+584,Wooden Alley,attraction,41.9103151,-87.6282477,False,8,Near North Side,way/220301292,1090.0,2,"Ambassador Gold Coast, The Chicago Hotel Collection",185.0,0.039
+585,Kavi Gupta Gallery,gallery,41.8861536,-87.6585504,False,28,Near West Side,node/11230141538,942.3,1,Nobu Hotel Chicago,451.0,0.038
+586,Dreihaus Gallery of Stained Glass,museum,41.8914645,-87.6013562,False,8,Near North Side,node/5062541126,1090.0,1,"Sable at Navy Pier Chicago, Curio Collection by Hilton",383.0,0.026
+587,Drop Tower,attraction,41.8918644,-87.6078707,False,8,Near North Side,way/1188467601,1090.0,1,"Sable at Navy Pier Chicago, Curio Collection by Hilton",383.0,0.026
+588,Light Tower,attraction,41.8919789,-87.6078558,False,8,Near North Side,way/752901101,1090.0,1,"Sable at Navy Pier Chicago, Curio Collection by Hilton",383.0,0.026
+589,North Overlook,viewpoint,41.8924242,-87.6007671,False,8,Near North Side,node/6939664345,1090.0,1,"Sable at Navy Pier Chicago, Curio Collection by Hilton",383.0,0.026
+590,Pier Park,theme_park,41.891616,-87.6072418,False,8,Near North Side,way/741288432,1090.0,1,"Sable at Navy Pier Chicago, Curio Collection by Hilton",383.0,0.026
+591,South Overlook,viewpoint,41.8911103,-87.6007425,False,8,Near North Side,node/7042425243,1090.0,1,"Sable at Navy Pier Chicago, Curio Collection by Hilton",383.0,0.026
+592,Tea Cups,attraction,41.8915731,-87.6078265,False,8,Near North Side,way/1188467603,1090.0,1,"Sable at Navy Pier Chicago, Curio Collection by Hilton",383.0,0.026
+593,The Wave Wall,attraction,41.8912454,-87.6075786,False,8,Near North Side,node/5062541128,1090.0,1,"Sable at Navy Pier Chicago, Curio Collection by Hilton",383.0,0.026
+594,Corbett vs. Dempsey,gallery,41.8868372,-87.6815231,False,28,Near West Side,node/8910095375,942.3,0,,,0.025
+595,DragonFLY Gallert & Creative Spaces,gallery,41.8813155,-87.6878952,False,28,Near West Side,node/11158104313,942.3,0,,,0.025
+596,Legendary Art Gallery,gallery,41.8809718,-87.6869509,False,28,Near West Side,node/11158104112,942.3,0,,,0.025

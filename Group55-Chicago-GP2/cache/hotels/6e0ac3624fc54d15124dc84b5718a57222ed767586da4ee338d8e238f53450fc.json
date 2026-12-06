@@ -1,0 +1,44 @@
+{
+  "retrieved_at": "2026-12-06T01:52:32.693278+00:00",
+  "data": {
+    "error": null,
+    "result": {
+      "chk_in": "2026-12-15",
+      "chk_out": "2026-12-17",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 169,
+          "tax": null
+        },
+        {
+          "code": "Cendyn",
+          "name": "Official Site",
+          "rate": 179,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 124,
+          "tax": null
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 151,
+          "tax": null
+        },
+        {
+          "code": "Vio",
+          "name": "Vio.com",
+          "rate": 146,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796521952423
+  }
+}

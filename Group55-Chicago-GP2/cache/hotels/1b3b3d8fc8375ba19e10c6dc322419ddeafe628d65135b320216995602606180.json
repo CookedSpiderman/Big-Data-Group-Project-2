@@ -1,0 +1,38 @@
+{
+  "retrieved_at": "2026-12-06T01:55:11.343557+00:00",
+  "data": {
+    "error": null,
+    "result": {
+      "chk_in": "2026-12-15",
+      "chk_out": "2026-12-17",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 251,
+          "tax": null
+        },
+        {
+          "code": "WIHP",
+          "name": "Official Site",
+          "rate": 230,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 251,
+          "tax": null
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 272,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796522108831
+  }
+}

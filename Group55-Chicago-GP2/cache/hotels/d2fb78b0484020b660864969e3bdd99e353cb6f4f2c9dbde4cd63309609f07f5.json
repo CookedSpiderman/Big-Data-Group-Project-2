@@ -1,0 +1,38 @@
+{
+  "retrieved_at": "2026-12-06T01:51:56.231296+00:00",
+  "data": {
+    "error": null,
+    "result": {
+      "chk_in": "2026-12-15",
+      "chk_out": "2026-12-17",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 228,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 268,
+          "tax": null
+        },
+        {
+          "code": "Vio",
+          "name": "Vio.com",
+          "rate": 102,
+          "tax": null
+        },
+        {
+          "code": "Accor",
+          "name": "Swissotel",
+          "rate": 229,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796521915959
+  }
+}

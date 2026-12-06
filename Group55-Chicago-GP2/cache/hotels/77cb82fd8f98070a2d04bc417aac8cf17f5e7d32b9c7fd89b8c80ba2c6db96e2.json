@@ -1,0 +1,44 @@
+{
+  "retrieved_at": "2026-12-06T01:38:09.472539+00:00",
+  "data": {
+    "error": null,
+    "result": {
+      "chk_in": "2027-07-15",
+      "chk_out": "2027-07-17",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 424,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 424,
+          "tax": null
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 373,
+          "tax": null
+        },
+        {
+          "code": "HiltonImages",
+          "name": "Embassy",
+          "rate": 424,
+          "tax": null
+        },
+        {
+          "code": "Vio",
+          "name": "Vio.com",
+          "rate": 429,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796521089062
+  }
+}

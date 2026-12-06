@@ -1,0 +1,40 @@
+{
+  "retrieved_at": "2026-12-06T01:29:49.556116+00:00",
+  "data": {
+    "id": "chatcmpl-9cce2910-6d1c-4d86-9d44-21d6108a0c73",
+    "object": "chat.completion",
+    "created": 1796520591,
+    "model": "openai/gpt-oss-120b",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"intents\":[\"hotels\"],\"city\":\"Chicago\",\"check_in\":null,\"nights\":null,\"guests\":null,\"max_price_per_night\":null,\"month\":null,\"near\":null,\"preferences\":[],\"out_of_scope_reason\":null}",
+          "reasoning": "We need to extract trip-planning details for SafeStay (Chicago only). The previous details indicate out_of_scope because city Miami. New message: \"Book me something nice in Chicago.\" This changes city to Chicago, and likely intent is hotels (booking something nice). Also maybe \"out_of_scope\" should be removed because now within scope. Intents: hotels (maybe also \"places\"? but request is to book something nice, i.e., find hotels). So intents list should include \"hotels\". No other info given: check_in null, nights null, guests null, max_price_per_night null, month null, near null, preferences maybe \"nice\" but that's not a defined preference; we could ignore. preferences empty list. out_of_scope removed, so out_of_scope_reason null.\n\nThus JSON:\n\n{\n \"intents\":[\"hotels\"],\n \"city\":\"Chicago\",\n \"check_in\":null,\n \"nights\":null,\n \"guests\":null,\n \"max_price_per_night\":null,\n \"month\":null,\n \"near\":null,\n \"preferences\":[],\n \"out_of_scope_reason\":null\n}\n\nMake compact."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "queue_time": 0.849234748,
+      "prompt_tokens": 715,
+      "prompt_time": 0.200882182,
+      "completion_tokens": 293,
+      "completion_time": 0.615304054,
+      "total_tokens": 1008,
+      "total_time": 0.816186236,
+      "completion_tokens_details": {
+        "reasoning_tokens": 231
+      }
+    },
+    "usage_breakdown": null,
+    "system_fingerprint": "fp_69334c0be3",
+    "x_groq": {
+      "id": "req_01m94fheybe92r53yve2a61rzx",
+      "seed": 745361226
+    },
+    "service_tier": "on_demand"
+  }
+}

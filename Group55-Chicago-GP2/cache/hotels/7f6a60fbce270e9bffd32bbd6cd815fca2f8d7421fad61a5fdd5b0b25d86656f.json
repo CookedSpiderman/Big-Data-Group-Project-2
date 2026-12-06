@@ -1,0 +1,32 @@
+{
+  "retrieved_at": "2026-12-06T01:53:35.517493+00:00",
+  "data": {
+    "error": null,
+    "result": {
+      "chk_in": "2026-12-15",
+      "chk_out": "2026-12-17",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 123,
+          "tax": null
+        },
+        {
+          "code": "IHG",
+          "name": "IHG",
+          "rate": 125,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 123,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796522015282
+  }
+}

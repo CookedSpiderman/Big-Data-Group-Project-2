@@ -1,0 +1,44 @@
+{
+  "retrieved_at": "2026-12-06T01:54:26.263620+00:00",
+  "data": {
+    "error": null,
+    "result": {
+      "chk_in": "2026-12-15",
+      "chk_out": "2026-12-17",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 288,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 288,
+          "tax": null
+        },
+        {
+          "code": "PreferredHotels1",
+          "name": "Preferred Hotels",
+          "rate": 250,
+          "tax": null
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 261,
+          "tax": null
+        },
+        {
+          "code": "Vio",
+          "name": "Vio.com",
+          "rate": 252,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796522065977
+  }
+}

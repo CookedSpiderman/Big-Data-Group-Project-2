@@ -1,0 +1,40 @@
+{
+  "retrieved_at": "2026-12-06T01:31:32.177218+00:00",
+  "data": {
+    "id": "chatcmpl-a90e7793-9dc0-490c-b6a5-449e12ee8287",
+    "object": "chat.completion",
+    "created": 1796520694,
+    "model": "openai/gpt-oss-120b",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"intents\":[\"places\"],\"city\":null,\"check_in\":null,\"nights\":null,\"guests\":null,\"max_price_per_night\":200,\"month\":null,\"near\":null,\"preferences\":[\"museums\"],\"out_of_scope_reason\":null}",
+          "reasoning": "We need to extract intents, city, etc. The traveler asks: \"Which neighbourhood is best to stay in for museums, under $200 a night?\" This is about places (neighbourhoods) and also price constraint. Intents: \"places\". Possibly also \"hotels\"? They ask best neighbourhood to stay in for museums, under $200 a night. That's about places, maybe also hotels but they ask neighbourhood. So include \"places\". No city mentioned explicitly, but we are only covering Chicago. The user didn't mention city, but SafeStay only covers Chicago. Should we set city null? The instructions: city named by traveler, or null if none named. So null.\n\nCheck-in, nights, guests, month, near: none.\n\nmax_price_per_night: $200 a night => 200.\n\npreferences: include \"museums\". Also maybe \"under $200 a night\" but that's captured by max_price_per_night. So preferences list: [\"museums\"].\n\nout_of_scope: none.\n\nThus JSON:\n\n{\n \"intents\":[\"places\"],\n \"city\":null,\n \"check_in\":null,\n \"nights\":null,\n \"guests\":null,\n \"max_price_per_night\":200,\n \"month\":null,\n \"near\":null,\n \"preferences\":[\"museums\"],\n \"out_of_scope_reason\":null\n}\n\nMake compact."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "queue_time": 0.162450577,
+      "prompt_tokens": 646,
+      "prompt_time": 0.026882382,
+      "completion_tokens": 346,
+      "completion_time": 0.723278017,
+      "total_tokens": 992,
+      "total_time": 0.750160399,
+      "completion_tokens_details": {
+        "reasoning_tokens": 281
+      }
+    },
+    "usage_breakdown": null,
+    "system_fingerprint": "fp_e5b4e54fbb",
+    "x_groq": {
+      "id": "req_01m94fmm0deara6hdqs7csxddz",
+      "seed": 943165670
+    },
+    "service_tier": "on_demand"
+  }
+}

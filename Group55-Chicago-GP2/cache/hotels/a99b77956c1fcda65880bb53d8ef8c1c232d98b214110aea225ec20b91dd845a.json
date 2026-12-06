@@ -1,0 +1,50 @@
+{
+  "retrieved_at": "2026-12-06T01:52:00.771559+00:00",
+  "data": {
+    "error": null,
+    "result": {
+      "chk_in": "2026-12-15",
+      "chk_out": "2026-12-17",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 130,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 130,
+          "tax": null
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 99,
+          "tax": null
+        },
+        {
+          "code": "TravelClickCPA",
+          "name": "CongressPlazaHotel",
+          "rate": 104,
+          "tax": null
+        },
+        {
+          "code": "WIHP",
+          "name": "Official Site",
+          "rate": 104,
+          "tax": null
+        },
+        {
+          "code": "Vio",
+          "name": "Vio.com",
+          "rate": 102,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796521920457
+  }
+}

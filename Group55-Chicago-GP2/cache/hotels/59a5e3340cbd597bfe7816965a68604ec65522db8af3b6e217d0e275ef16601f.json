@@ -1,0 +1,26 @@
+{
+  "retrieved_at": "2026-12-06T01:54:35.197486+00:00",
+  "data": {
+    "error": null,
+    "result": {
+      "chk_in": "2026-12-15",
+      "chk_out": "2026-12-17",
+      "currency": "USD",
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 249,
+          "tax": null
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 249,
+          "tax": null
+        }
+      ]
+    },
+    "timestamp": 1796522074978
+  }
+}
